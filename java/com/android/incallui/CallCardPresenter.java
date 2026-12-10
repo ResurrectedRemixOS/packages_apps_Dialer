@@ -702,7 +702,7 @@ public class CallCardPresenter
             call.getTelecomCallDetails().getAccountHandle());
     CarrierCallIdentity platform =
         CarrierCallIdentityProvider.get(context).identify(context, call.getTelecomCallDetails());
-    return stored.merge(platform);
+    return platform.merge(stored);
   }
 
   private static boolean shouldShowLocationAsLabel(

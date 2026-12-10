@@ -38,11 +38,15 @@ public final class CarrierCallIdentityStore {
     String key = key(handle, account);
     // Screening callbacks can omit one of the values. Do not let an unknown update erase a
     // value learned from an earlier callback.
-    CarrierCallIdentity merged =
+    CarrierCallIdentity stored =
         new CarrierCallIdentity(
-                prefs.getInt(key + SPAM_SUFFIX, CarrierCallIdentity.SPAM_UNKNOWN),
-                prefs.getInt(key + VERIFICATION_SUFFIX, CarrierCallIdentity.VERIFICATION_UNKNOWN))
-            .merge(identity);
+            prefs.getInt(key + SPAM_SUFFIX, CarrierCallIdentity.SPAM_UNKNOWN),
+            prefs.getInt(key + VERIFICATION_SUFFIX, CarrierCallIdentity.VERIFICATION_UNKNOWN));
+    CarrierCallIdentity merged = identity.merge(stored);
+    if (merged.getSpamStatus() == stored.getSpamStatus()
+        && merged.getVerificationStatus() == stored.getVerificationStatus()) {
+      return;
+    }
     prefs.edit()
         .putInt(key + SPAM_SUFFIX, merged.getSpamStatus())
         .putInt(key + VERIFICATION_SUFFIX, merged.getVerificationStatus())
