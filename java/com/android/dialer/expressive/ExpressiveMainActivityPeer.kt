@@ -66,6 +66,7 @@ class ExpressiveMainActivityPeer(private val activity: MainActivity) : MainActiv
     private var hiddenNavItems by mutableStateOf<Set<String>>(emptySet())
     private var speedDial by mutableStateOf<Map<Int, SpeedDialEntry>>(emptyMap())
     private var job: Job? = null
+    private var refreshQueued = false
     private var observing = false
     private var photoNumber: String? = null
     private val photos = CallerPhotoStore(activity)
@@ -237,10 +238,13 @@ class ExpressiveMainActivityPeer(private val activity: MainActivity) : MainActiv
         }
     }
     private fun refresh() {
-        job?.cancel()
+        if (job?.isActive == true) { refreshQueued = true; return }
         job = activity.lifecycleScope.launch {
-            try { data = repository.load(); error = false } catch (e: CancellationException) { throw e } catch (_: Exception) { error = true }
-            finally { loading = false }
+            do {
+                refreshQueued = false
+                try { data = repository.load(); error = false } catch (e: CancellationException) { throw e } catch (_: Exception) { error = true }
+                finally { loading = false }
+            } while (refreshQueued)
         }
     }
     override fun onActivityResume() {
