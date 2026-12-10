@@ -754,7 +754,9 @@ public class InCallPresenter implements CallList.Listener, AudioModeProvider.Aud
     boolean autoAnswered = maybeAutoAnswerOnExternalAudio(call, newState);
     if (!autoAnswered && callerNameAnnouncement != null) callerNameAnnouncement.start(call);
 
-    if (newState.isIncoming() && mAccelerometerListener != null) {
+    if (newState.isIncoming() && mAccelerometerListener != null
+        && PreferenceManager.getDefaultSharedPreferences(context)
+            .getBoolean("button_smart_mute", false)) {
         mAccelerometerListener.enable(true);
     }
 
