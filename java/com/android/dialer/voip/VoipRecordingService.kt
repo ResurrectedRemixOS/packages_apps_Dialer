@@ -65,17 +65,17 @@ class VoipRecordingService : Service() {
             return START_NOT_STICKY
         }
         if (recorder != null) return START_NOT_STICKY
-        if (state.value.busy) { stopSelf(); return START_NOT_STICKY }
+        if (state.value.busy) { abandonStart(); return START_NOT_STICKY }
         val automatic = intent?.action == START_AUTOMATIC
         if (automatic && !VoipCalls.autoRecordingEnabled(this)) {
-            stopSelf()
+            abandonStart()
             return START_NOT_STICKY
         }
         val token = intent?.getStringExtra(VoipNotificationListener.EXTRA_TOKEN)
         val call = VoipCalls.find(token)
         if (call == null || !canRecord(this, call, automatic)) {
             mutableState.value = VoipRecordingState(token = token, message = R.string.voip_cannot_record)
-            stopSelf()
+            abandonStart()
             return START_NOT_STICKY
         }
         try {
@@ -143,6 +143,19 @@ class VoipRecordingService : Service() {
             }
         }, "VoipRecording").start()
         return START_NOT_STICKY
+    }
+
+    private fun abandonStart() {
+        try {
+            startForeground(NOTIFICATION_ID, Notification.Builder(this, CHANNEL)
+                .setSmallIcon(R.drawable.ic_ms_fiber_manual_record_24)
+                .setContentTitle(getString(R.string.voip_recording_title)).build(),
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE)
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Cannot enter the foreground before stopping", e)
+        }
+        stopForeground(STOP_FOREGROUND_REMOVE)
+        stopSelf()
     }
 
     private fun updateNotification(saving: Boolean) {
