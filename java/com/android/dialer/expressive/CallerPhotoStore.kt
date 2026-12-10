@@ -30,6 +30,7 @@ import android.os.Looper
 import android.provider.ContactsContract
 import android.telephony.PhoneNumberUtils
 import android.telephony.TelephonyManager
+import android.util.LruCache
 import androidx.compose.runtime.*
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
@@ -49,20 +50,84 @@ import kotlinx.coroutines.withContext
 
 internal data class CallerPhotoState(val image: ImageBitmap? = null, val hasOverride: Boolean = false)
 
+private const val CACHED_PHOTO_MAX_SIZE = 256
+
+private object CallerPhotoCache {
+    private val keys = LruCache<String, String>(1024)
+    private val photos = object : LruCache<String, CallerPhotoState>(6 * 1024) {
+        override fun sizeOf(key: String, value: CallerPhotoState): Int =
+            1 + (value.image?.let { it.width * it.height * 4 / 1024 } ?: 0)
+    }
+    private val contactsObserver = object : ContentObserver(Handler(Looper.getMainLooper())) {
+        override fun onChange(selfChange: Boolean) { invalidate() }
+    }
+    private val preferencesListener = SharedPreferences.OnSharedPreferenceChangeListener { _, _ -> invalidate() }
+    private var watching = false
+    private var observers = 0
+    private var observing = false
+    var epoch by mutableIntStateOf(0)
+        private set
+
+    fun key(id: String, compute: () -> String): String? =
+        (keys.get(id) ?: compute().also { keys.put(id, it) }).ifEmpty { null }
+
+    fun watch(preferences: SharedPreferences) {
+        if (watching) return
+        watching = true
+        preferences.registerOnSharedPreferenceChangeListener(preferencesListener)
+    }
+
+    fun invalidate() {
+        photos.evictAll()
+        epoch++
+    }
+
+    fun observeContacts(context: Context) {
+        observers++
+        if (!observing) observing = try {
+            context.contentResolver.registerContentObserver(ContactsContract.AUTHORITY_URI, true, contactsObserver)
+            true
+        } catch (_: SecurityException) { false }
+    }
+
+    fun stopObservingContacts(context: Context) {
+        if (--observers > 0) return
+        if (observing) context.contentResolver.unregisterContentObserver(contactsObserver)
+        observing = false
+        photos.evictAll()
+    }
+
+    fun get(key: String, maxSize: Int, contactsAllowed: Boolean): CallerPhotoState? =
+        if (maxSize > CACHED_PHOTO_MAX_SIZE) null else photos.get("$key|$maxSize|$contactsAllowed")
+
+    fun put(key: String, maxSize: Int, contactsAllowed: Boolean, state: CallerPhotoState) {
+        if (maxSize > CACHED_PHOTO_MAX_SIZE || contactsAllowed && !observing) return
+        photos.put("$key|$maxSize|$contactsAllowed", state)
+    }
+}
+
 class CallerPhotoStore(context: Context) {
     private val context = context.applicationContext
     internal val preferences = this.context.getSharedPreferences("caller_photos", Context.MODE_PRIVATE)
     private val directory get() = File(context.filesDir, "caller_photos")
 
+    init { CallerPhotoCache.watch(preferences) }
+
     internal fun key(number: String): String? {
-        val network = PhoneNumberUtils.normalizeNumber(PhoneNumberUtils.extractNetworkPortion(number))
-        if (network.isBlank()) return null
-        val country = context.getSystemService(TelephonyManager::class.java)?.simCountryIso
-            ?.takeIf { it.isNotBlank() } ?: Locale.getDefault().country
-        val canonical = PhoneNumberUtils.formatNumberToE164(network, country.uppercase(Locale.ROOT)) ?: network
-        return MessageDigest.getInstance("SHA-256").digest(canonical.toByteArray())
-            .joinToString("") { "%02x".format(it) }
+        val country = (context.getSystemService(TelephonyManager::class.java)?.simCountryIso
+            ?.takeIf { it.isNotBlank() } ?: Locale.getDefault().country).uppercase(Locale.ROOT)
+        return CallerPhotoCache.key("$country|$number") {
+            val network = PhoneNumberUtils.normalizeNumber(PhoneNumberUtils.extractNetworkPortion(number))
+            if (network.isBlank()) "" else {
+                val canonical = PhoneNumberUtils.formatNumberToE164(network, country) ?: network
+                MessageDigest.getInstance("SHA-256").digest(canonical.toByteArray())
+                    .joinToString("") { "%02x".format(it) }
+            }
+        }
     }
+
+    internal fun observeContacts() = CallerPhotoCache.observeContacts(context)
+    internal fun stopObservingContacts() = CallerPhotoCache.stopObservingContacts(context)
 
     suspend fun save(number: String, uri: Uri) = withContext(Dispatchers.IO) {
         val key = requireNotNull(key(number))
@@ -158,39 +223,33 @@ internal fun rememberCallerPhotoState(number: String, maxSize: Int = 1600): Call
     val context = LocalContext.current
     val store = remember(context) { CallerPhotoStore(context) }
     val key = remember(store, number) { store.key(number) }
-    var revision by remember { mutableIntStateOf(0) }
     var contactsAllowed by remember(store) { mutableStateOf(store.canReadContacts()) }
     val lifecycleOwner = LocalView.current.findViewTreeLifecycleOwner()
     DisposableEffect(store, lifecycleOwner) {
+        var attached = false
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_RESUME) {
                 contactsAllowed = store.canReadContacts()
-                revision++
+                if (attached) CallerPhotoCache.invalidate()
             }
         }
         lifecycleOwner?.lifecycle?.addObserver(observer)
+        attached = true
         onDispose { lifecycleOwner?.lifecycle?.removeObserver(observer) }
     }
-    DisposableEffect(store, key) {
-        val listener = SharedPreferences.OnSharedPreferenceChangeListener { _, changed ->
-            if (changed == key) revision++
-        }
-        store.preferences.registerOnSharedPreferenceChangeListener(listener)
-        onDispose { store.preferences.unregisterOnSharedPreferenceChangeListener(listener) }
+    DisposableEffect(store, key, contactsAllowed) {
+        val observing = key != null && contactsAllowed
+        if (observing) store.observeContacts()
+        onDispose { if (observing) store.stopObservingContacts() }
     }
-    DisposableEffect(context, key, contactsAllowed) {
-        val observer = object : ContentObserver(Handler(Looper.getMainLooper())) {
-            override fun onChange(selfChange: Boolean) { revision++ }
-        }
-        val registered = if (key != null && contactsAllowed) try {
-            context.contentResolver.registerContentObserver(ContactsContract.AUTHORITY_URI, true, observer)
-            true
-        } catch (_: SecurityException) { false } else false
-        onDispose { if (registered) context.contentResolver.unregisterContentObserver(observer) }
+    val epoch = CallerPhotoCache.epoch
+    var photo by remember(store, key, maxSize, contactsAllowed) {
+        mutableStateOf(key?.let { CallerPhotoCache.get(it, maxSize, contactsAllowed) } ?: CallerPhotoState())
     }
-    var photo by remember(store, key, maxSize, contactsAllowed) { mutableStateOf(CallerPhotoState()) }
-    LaunchedEffect(store, number, key, revision, maxSize, contactsAllowed) {
-        photo = key?.let { store.load(number, it, maxSize) } ?: CallerPhotoState()
+    LaunchedEffect(store, number, key, epoch, maxSize, contactsAllowed) {
+        photo = if (key == null) CallerPhotoState()
+            else CallerPhotoCache.get(key, maxSize, contactsAllowed)
+                ?: store.load(number, key, maxSize).also { CallerPhotoCache.put(key, maxSize, contactsAllowed, it) }
     }
     return photo
 }
