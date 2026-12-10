@@ -94,9 +94,16 @@ fun DialerHome(
     var expandedGroup by rememberSaveable { mutableStateOf<Long?>(null) }
     var missedOnly by rememberSaveable { mutableStateOf(false) }
     val groups = remember(data.recentGroups, query, missedOnly) {
-        data.recentGroups.filter { group ->
+        val search = SearchQuery(query)
+        if (search.isEmpty && !missedOnly) data.recentGroups else data.recentGroups.filter { group ->
             group.calls.any { (!missedOnly || it.type == Calls.MISSED_TYPE) &&
-                matches(it.name + " " + it.voipAppName.orEmpty(), it.number, query) }
+                search.matches(it.name + " " + it.voipAppName.orEmpty(), it.number) }
+        }
+    }
+    val groupDays = remember(groups) {
+        val now = System.currentTimeMillis()
+        groups.map { group ->
+            DateUtils.getRelativeTimeSpanString(group.latest.date, now, DateUtils.DAY_IN_MILLIS).toString()
         }
     }
     val recentContactMatches = remember(data.people, data.contactsAllowed, query, missedOnly) {
@@ -201,7 +208,11 @@ fun DialerHome(
                     (fadeOut(pageEffects) + slideOutHorizontally(pageSpatial) { if (targetState > initialState) -it / 8 else it / 8 })
             }, label = "page") { page ->
                 val contacts = remember(data.people, query, page) {
-                    searchPeople(if (page == 2) data.people.filter { it.starred } else data.people, query)
+                    when (page) {
+                        2 -> searchPeople(data.people.filter { it.starred }, query)
+                        3 -> searchPeople(data.people, query)
+                        else -> emptyList()
+                    }
                 }
                 val displayedContacts = if (page == 2) contacts.distinctBy { it.id } else contacts
                 val contactNameGroups = remember(contacts, page, groupContactsByName) {
@@ -246,10 +257,7 @@ fun DialerHome(
                                 EmptyDialerState(DialerSymbol.History, stringResource(R.string.expressive_no_calls),
                                     stringResource(if (query.isBlank()) R.string.expressive_no_calls_body else R.string.expressive_no_results))
                             }
-                            val now = System.currentTimeMillis()
-                            val days = groups.map { group ->
-                                DateUtils.getRelativeTimeSpanString(group.latest.date, now, DateUtils.DAY_IN_MILLIS).toString()
-                            }
+                            val days = groupDays
                             groups.forEachIndexed { index, group ->
                                 val call = group.latest
                                 val first = index == 0 || days[index - 1] != days[index]
@@ -387,7 +395,9 @@ fun DialerHome(
     } }
     recent?.let { selectedGroup ->
         val selected = selectedGroup.latest
-        val contact = data.people.firstOrNull { PhoneNumberUtils.compare(it.number, selected.number) }
+        val contact = remember(data.people, selected.number) {
+            data.people.firstOrNull { PhoneNumberUtils.compare(it.number, selected.number) }
+        }
         if (selected.callable) NumberActionsDialog(selected.displayName(), selected.number, contact?.starred == true, contact != null,
             onDismiss = { recent = null }, onCall = { recent = null; onCall(selected.number) },
             onVideo = { recent = null; onVideo(selected.number) }, onMessage = { recent = null; onMessage(selected.number) },
