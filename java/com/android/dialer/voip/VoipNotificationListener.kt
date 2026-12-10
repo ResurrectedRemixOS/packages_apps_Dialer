@@ -75,13 +75,19 @@ class VoipNotificationListener : NotificationListenerService() {
         clearCalls()
     }
     override fun onNotificationPosted(sbn: StatusBarNotification) {
-        if (VoipCalls.enabled(this) && sbn.packageName in VoipCalls.apps) refresh(true)
+        if (!VoipCalls.enabled(this) || sbn.packageName !in VoipCalls.apps) return
+        if (VoipCalls.calls.value.isEmpty() && !isCall(sbn)) return
+        refresh(true)
     }
     override fun onNotificationRemoved(sbn: StatusBarNotification) {
-        if (VoipCalls.enabled(this) && sbn.packageName in VoipCalls.apps) {
+        if (VoipCalls.enabled(this) && sbn.packageName in VoipCalls.apps &&
+            VoipCalls.calls.value.isNotEmpty()) {
             refresh(false)
         }
     }
+
+    private fun isCall(sbn: StatusBarNotification) =
+        try { VoipCalls.parse(this, sbn) != null } catch (_: RuntimeException) { false }
 
     private fun refresh(allowAlert: Boolean, syncHistory: Boolean = false) {
         if (!connected || !VoipCalls.enabled(this)) {
