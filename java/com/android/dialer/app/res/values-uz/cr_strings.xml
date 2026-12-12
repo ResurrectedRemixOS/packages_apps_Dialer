@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Boshqa sozlamalar"</string>
+    <string name="call_recording_autostart_title">Qo‘ng‘iroqni avtomatik yozib olishni boshlash</string>
+    <string name="call_recording_autostart_mode_title">Avtomatik yozib olish rejimi</string>
+    <string name="call_recording_autostart_mode_summary">%s. Har bir kontakt uchun sozlamalar ustunlikka ega.</string>
+    <string name="call_recording_autostart_mode_all">Barcha qo‘ng‘iroqlar</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Saqlangan kontaktlar</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Noma’lum raqamlar (saqlanmagan)</string>
+    <string name="disable_proximity_sensor_title">Yaqinlik sensorini o‘chirish</string>
+    <string name="disable_proximity_sensor_summary">Yaqinlik sensoriga ko‘ra qo‘ng‘iroq paytida sensorli ekran va displeyni o‘chirmaslik</string>
+    <string name="auto_answer_external_audio_title">Tashqi audioda avtojavob</string>
+    <string name="auto_answer_external_audio_summary">Bluetooth, simli yoki USB audio ulanganda kiruvchi qo‘ng‘iroqlarga avtomatik javob berish</string>
+    <string name="smart_category_title">"Boshqa variantlar"</string>
+    <string name="smart_mute_title">Aqlli ovozsizlantirish</string>
+    <string name="smart_mute_summary">Qurilmani ag‘darib kiruvchi qo‘ng‘iroqni ovozsiz qilish</string>
+    <string name="fullscreen_caller_photo_title">To‘liq ekranli qo‘ng‘iroq qiluvchi</string>
+    <string name="fullscreen_caller_photo_summary">To‘liq ekranli qo‘ng‘iroq qiluvchi surati yoki avatardan foydalaning. Qo‘ng‘iroq qiluvchi ismi va raqami ustida yumaloq avatarni ko‘rsatish uchun o‘chiring.</string>
+    <string name="hide_call_status_bar_title">Qo‘ng‘iroq ekranida holat qatorini yashirish</string>
+    <string name="hide_call_status_bar_summary">Qo‘ng‘iroqlar paytida holat qatori ko‘rinib turishi uchun o‘chiring</string>
+    <string name="enable_post_call_title">Qo‘ng‘iroqdan keyingi snackbar</string>
+    <string name="enable_post_call_summary">Qo‘ng‘iroqdan keyingi bildirishnomalarni ekranning pastki qismida yoqish</string>
+</resources>

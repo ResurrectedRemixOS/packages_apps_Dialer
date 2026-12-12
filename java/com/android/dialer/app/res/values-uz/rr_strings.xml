@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Qo‘ng‘iroq ekrani uslubi</string>
+    <string name="caller_screen_style_fullscreen">"Butun ekran"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS uslubi</string>
+    <string name="rounded_call_screen_controls_title">Qo‘ng‘iroq ekrani boshqaruv interfeysi</string>
+    <string name="rounded_call_screen_controls_summary">Istalgan qo‘ng‘iroq ekrani uslubi bilan yumaloq boshqaruvlar va tugmachalar paneldan foydalaning.</string>
+    <string name="caller_name_announcement_title">Qo‘ng‘iroq qiluvchi nomini e’lon qilish</string>
+    <string name="caller_name_announcement_summary">Kiruvchi qo‘ng‘iroq qiluvchilarning nomlarini ovoz chiqarib ayting. Jim, tebranish va Bezovta qilinmasin rejimlari hisobga olinadi.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Saqlangan kontakt nomidan foydalanish</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Tarmoq yuborgan qo‘ng‘iroq qiluvchi nomi o‘rniga Kontaktlardagi saqlangan nomni e’lon qilish.</string>
+    <string name="caller_announcement_incoming">%1$s dan kiruvchi qo‘ng‘iroq</string>
+    <string name="caller_announcement_unknown">Noma’lum qo‘ng‘iroq qiluvchidan kiruvchi qo‘ng‘iroq</string>
+    <string name="caller_announcement_private">Yashirin qo‘ng‘iroq qiluvchidan kiruvchi qo‘ng‘iroq</string>
+    <string name="call_history_backup_title">Qo‘ng‘iroqlar tarixini zaxiralash</string>
+    <string name="call_history_backup_summary">Kontaktlarni o‘zgartirmasdan qo‘ng‘iroqlar tarixini import qilish yoki eksport qilish</string>
+    <string name="export_call_history_title">Qo‘ng‘iroqlar tarixini eksport qilish</string>
+    <string name="export_call_history_summary">So‘nggi qo‘ng‘iroqlarni JSON zaxira faylga saqlash</string>
+    <string name="import_call_history_title">Qo‘ng‘iroqlar tarixini import qilish</string>
+    <string name="import_call_history_summary">Kontakt yaratmasdan qo‘ng‘iroqlarni JSON zaxira faylidan tiklash</string>
+    <string name="call_history_permission_required">Qo‘ng‘iroqlar jurnaliga ruxsat kerak</string>
+    <string name="call_history_export_complete">Qo‘ng‘iroqlar tarixi eksport qilindi</string>
+    <string name="call_history_export_failed">Qo‘ng‘iroqlar tarixini eksport qilib bo‘lmadi</string>
+    <string name="call_history_import_complete">%1$d ta qo‘ng‘iroq import qilindi</string>
+    <string name="call_history_import_failed">Qo‘ng‘iroqlar tarixini import qilib bo‘lmadi</string>
+    <string name="compact_floating_bar_title">Ixcham suzuvchi navigatsiya paneli</string>
+    <string name="compact_floating_bar_summary">Suzuvchi navigatsiya panelida faqat belgilarni ko‘rsatish</string>
+    <string name="hidden_nav_items_title">Navigatsiya paneli belgilarini yashirish</string>
+    <string name="hidden_nav_items_summary">Navigatsiya panelidan yashirish uchun 2 tagacha belgini tanlang</string>
+    <string name="hidden_nav_items_max_limit_toast">Ko‘pi bilan 2 ta belgini yashirish mumkin</string>
+    <string name="hide_keyboard_on_scroll_title">Aylantirganda klaviaturani yashirish</string>
+    <string name="hide_keyboard_on_scroll_summary">Natijalarni ko‘rishda qidiruv klaviaturasini avtomatik yashirish</string>
+    <string name="group_contacts_by_name_title">Kontaktlarni ism bo‘yicha guruhlash</string>
+    <string name="group_contacts_by_name_summary">Bir xil nomli kontaktlarni barcha telefon raqamlari bilan birga ko‘rsatish</string>
+</resources>

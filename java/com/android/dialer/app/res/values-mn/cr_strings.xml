@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Бусад тохиргоо"</string>
+    <string name="call_recording_autostart_title">Дуудлагыг автоматаар бичих</string>
+    <string name="call_recording_autostart_mode_title">Автомат бичлэгийн горим</string>
+    <string name="call_recording_autostart_mode_summary">%s. Харилцагч тус бүрийн тохиргоо илүү давуу эрхтэй.</string>
+    <string name="call_recording_autostart_mode_all">Бүх дуудлага</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Хадгалагдсан харилцагчид</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Үл мэдэгдэх дугаарууд (хадгалаагүй)</string>
+    <string name="disable_proximity_sensor_title">Ойрын мэдрэгчийг идэвхгүй болгох</string>
+    <string name="disable_proximity_sensor_summary">Дуудлагын үед ойрын мэдрэгчээр дэлгэц болон хүрэлтийн дэлгэцийг унтраахгүй</string>
+    <string name="auto_answer_external_audio_title">Гадаад аудиогоор автоматаар хариулах</string>
+    <string name="auto_answer_external_audio_summary">Bluetooth, утастай эсвэл USB аудио холбогдсон үед ирж буй дуудлагад автоматаар хариулах</string>
+    <string name="smart_category_title">"Бусад сонголтууд"</string>
+    <string name="smart_mute_title">Ухаалаг дуу хаах</string>
+    <string name="smart_mute_summary">Төхөөрөмжөө хойш нь эргүүлэн ирж буй дуудлагын дууг хаах</string>
+    <string name="fullscreen_caller_photo_title">Бүтэн дэлгэцийн дуудагч</string>
+    <string name="fullscreen_caller_photo_summary">Бүтэн дэлгэцийн дуудагчийн зураг эсвэл аватар ашиглана. Унтраавал дуудагчийн нэр, дугаарын дээр дугуй аватар харуулна.</string>
+    <string name="hide_call_status_bar_title">Дуудлагын дэлгэцэн дээр статус самбарыг нуух</string>
+    <string name="hide_call_status_bar_summary">Дуудлагын үед статус самбарыг харагдуулах бол унтраана уу</string>
+    <string name="enable_post_call_title">Дуудлагын дараах мэдэгдэл</string>
+    <string name="enable_post_call_summary">Дэлгэцийн доод талд дуудлагын дараах мэдэгдлийг идэвхжүүлэх</string>
+</resources>

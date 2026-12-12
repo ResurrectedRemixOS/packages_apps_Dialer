@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">ຮູບແບບໜ້າຈໍສາຍໂທ</string>
+    <string name="caller_screen_style_fullscreen">"ເຕັມຈໍ"</string>
+    <string name="caller_screen_style_cookie">ຄຸກກີ້</string>
+    <string name="caller_screen_style_hyperos">ຮູບແບບ HyperOS</string>
+    <string name="rounded_call_screen_controls_title">ສ່ວນຄວບຄຸມໜ້າຈໍສາຍໂທ</string>
+    <string name="rounded_call_screen_controls_summary">ໃຊ້ປຸ່ມມົນ ແລະ ແປ້ນກົດໄດ້ກັບຮູບແບບໜ້າຈໍສາຍໂທທຸກແບບ.</string>
+    <string name="caller_name_announcement_title">ປະກາດຊື່ຜູ້ໂທ</string>
+    <string name="caller_name_announcement_summary">ອ່ານຊື່ຜູ້ໂທເຂົ້າອອກດັງໆ. ຈະເຄົາລົບໂໝດງຽບ, ສັ່ນ ແລະ ຫ້າມລົບກວນ.</string>
+    <string name="caller_name_announcement_use_contact_name_title">ໃຊ້ຊື່ທີ່ບັນທຶກໃນລາຍຊື່ຜູ້ຕິດຕໍ່</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ປະກາດຊື່ທີ່ບັນທຶກໄວ້ໃນລາຍຊື່ຜູ້ຕິດຕໍ່ແທນຊື່ທີ່ເຄືອຂ່າຍສົ່ງມາ.</string>
+    <string name="caller_announcement_incoming">ສາຍໂທເຂົ້າຈາກ %1$s</string>
+    <string name="caller_announcement_unknown">ສາຍໂທເຂົ້າຈາກຜູ້ໂທທີ່ບໍ່ຮູ້ຈັກ</string>
+    <string name="caller_announcement_private">ສາຍໂທເຂົ້າຈາກຜູ້ໂທທີ່ບໍ່ເປີດເຜີຍເບີ</string>
+    <string name="call_history_backup_title">ສຳຮອງປະຫວັດການໂທ</string>
+    <string name="call_history_backup_summary">ນຳເຂົ້າ ຫຼື ສົ່ງອອກປະຫວັດການໂທໂດຍບໍ່ປ່ຽນລາຍຊື່ຜູ້ຕິດຕໍ່</string>
+    <string name="export_call_history_title">ສົ່ງອອກປະຫວັດການໂທ</string>
+    <string name="export_call_history_summary">ບັນທຶກການໂທຫຼ້າສຸດເປັນໄຟລ໌ສຳຮອງ JSON</string>
+    <string name="import_call_history_title">ນຳເຂົ້າປະຫວັດການໂທ</string>
+    <string name="import_call_history_summary">ກູ້ຄືນການໂທຈາກໄຟລ໌ສຳຮອງ JSON ໂດຍບໍ່ສ້າງລາຍຊື່ຜູ້ຕິດຕໍ່</string>
+    <string name="call_history_permission_required">ຕ້ອງອະນຸຍາດເຂົ້າເຖິງບັນທຶກການໂທ</string>
+    <string name="call_history_export_complete">ສົ່ງອອກປະຫວັດການໂທແລ້ວ</string>
+    <string name="call_history_export_failed">ບໍ່ສາມາດສົ່ງອອກປະຫວັດການໂທໄດ້</string>
+    <string name="call_history_import_complete">ນຳເຂົ້າການໂທ %1$d ສາຍແລ້ວ</string>
+    <string name="call_history_import_failed">ບໍ່ສາມາດນຳເຂົ້າປະຫວັດການໂທໄດ້</string>
+    <string name="compact_floating_bar_title">ແຖບນຳທາງລອຍກະທັດຮັດ</string>
+    <string name="compact_floating_bar_summary">ສະແດງສະເພາະໄອຄອນໃນແຖບນຳທາງລອຍ</string>
+    <string name="hidden_nav_items_title">ເຊື່ອງໄອຄອນແຖບນຳທາງ</string>
+    <string name="hidden_nav_items_summary">ເລືອກໄດ້ສູງສຸດ 2 ໄອຄອນເພື່ອເຊື່ອງຈາກແຖບນຳທາງ</string>
+    <string name="hidden_nav_items_max_limit_toast">ເຊື່ອງໄດ້ສູງສຸດ 2 ໄອຄອນເທົ່ານັ້ນ</string>
+    <string name="hide_keyboard_on_scroll_title">ເຊື່ອງແປ້ນພິມເມື່ອເລື່ອນ</string>
+    <string name="hide_keyboard_on_scroll_summary">ເຊື່ອງແປ້ນພິມຄົ້ນຫາອັດຕະໂນມັດເມື່ອເບິ່ງຜົນລັບ</string>
+    <string name="group_contacts_by_name_title">ຈັດກຸ່ມລາຍຊື່ຜູ້ຕິດຕໍ່ຕາມຊື່</string>
+    <string name="group_contacts_by_name_summary">ສະແດງລາຍຊື່ທີ່ມີຊື່ຄືກັນຮ່ວມກັນພ້ອມເບີໂທທັງໝົດ</string>
+</resources>

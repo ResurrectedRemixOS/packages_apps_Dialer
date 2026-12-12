@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Štýl obrazovky volania</string>
+    <string name="caller_screen_style_fullscreen">"Celá obrazovka"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Štýl HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Ovládanie obrazovky hovoru</string>
+    <string name="rounded_call_screen_controls_summary">Pri ľubovoľnom štýle obrazovky volania používajte zaoblené ovládacie prvky a klávesnicu.</string>
+    <string name="caller_name_announcement_title">Oznamovanie mena volajúceho</string>
+    <string name="caller_name_announcement_summary">Nahlas oznamovať mená prichádzajúcich volajúcich. Rešpektuje sa režim tichý, vibrácie a Režim bez vyrušení.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Použiť uložené meno kontaktu</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Oznamovať meno uložené v Kontaktoch namiesto mena, ktoré poskytla sieť.</string>
+    <string name="caller_announcement_incoming">Prichádzajúci hovor od %1$s</string>
+    <string name="caller_announcement_unknown">Prichádzajúci hovor od neznámeho volajúceho</string>
+    <string name="caller_announcement_private">Prichádzajúci hovor od skrytého volajúceho</string>
+    <string name="call_history_backup_title">Záloha histórie hovorov</string>
+    <string name="call_history_backup_summary">Importovať alebo exportovať históriu hovorov bez zmeny kontaktov</string>
+    <string name="export_call_history_title">Exportovať históriu hovorov</string>
+    <string name="export_call_history_summary">Uložiť nedávne hovory do zálohovacieho súboru JSON</string>
+    <string name="import_call_history_title">Importovať históriu hovorov</string>
+    <string name="import_call_history_summary">Obnoviť hovory zo zálohy JSON bez vytvárania kontaktov</string>
+    <string name="call_history_permission_required">Vyžaduje sa povolenie na prístup k zoznamu hovorov</string>
+    <string name="call_history_export_complete">História hovorov bola exportovaná</string>
+    <string name="call_history_export_failed">Históriu hovorov sa nepodarilo exportovať</string>
+    <string name="call_history_import_complete">Importovaný počet hovorov: %1$d</string>
+    <string name="call_history_import_failed">Históriu hovorov sa nepodarilo importovať</string>
+    <string name="compact_floating_bar_title">Kompaktný plávajúci navigačný panel</string>
+    <string name="compact_floating_bar_summary">Zobraziť v plávajúcom navigačnom paneli iba ikony</string>
+    <string name="hidden_nav_items_title">Skryť ikony navigačného panela</string>
+    <string name="hidden_nav_items_summary">Vyberte až 2 ikony, ktoré sa skryjú z navigačného panela</string>
+    <string name="hidden_nav_items_max_limit_toast">Skryť môžete najviac 2 ikony</string>
+    <string name="hide_keyboard_on_scroll_title">Skryť klávesnicu pri posúvaní</string>
+    <string name="hide_keyboard_on_scroll_summary">Automaticky skryť klávesnicu vyhľadávania pri prezeraní výsledkov</string>
+    <string name="group_contacts_by_name_title">Zoskupiť kontakty podľa mena</string>
+    <string name="group_contacts_by_name_summary">Zobraziť kontakty s rovnakým menom spolu so všetkými ich telefónnymi číslami</string>
+</resources>

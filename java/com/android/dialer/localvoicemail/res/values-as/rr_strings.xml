@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 ছেকেণ্ড (ডিফ\'ল্ট)</item>
+        <item>"১৫ ছেকেণ্ড"</item>
+        <item>২০ ছেকেণ্ড</item>
+        <item>"৩০ ছেকেণ্ড"</item>
+        <item>৪৫ ছেকেণ্ড</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"৩০ ছেকেণ্ড"</item>
+        <item>60 ছেকেণ্ড (ডিফ\'ল্ট)</item>
+        <item>90 ছেকেণ্ড</item>
+        <item>120 ছেকেণ্ড</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>সকলো আগন্তুক কল</item>
+        <item>কেৱল সংৰক্ষিত সম্পৰ্ক</item>
+        <item>কেৱল অজ্ঞাত নম্বৰ</item>
+    </string-array>
+    <string name="local_voicemail_title">স্থানীয় ভইচমেইল</string>
+    <string name="local_voicemail_summary">কেৰিয়াৰ সেৱা অবিহনে আপোনাৰ ডিভাইচত স্থানীয়ভাৱে আগন্তুক কলৰ উত্তৰ দিয়ক</string>
+    <string name="local_voicemail_enable_title">ডিভাইচ-ভিত্তিক ভইচমেইল সক্ৰিয় কৰক</string>
+    <string name="local_voicemail_enable_summary">কিছু সময় পিছত আগন্তুক কলৰ স্বয়ংক্ৰিয়ভাৱে উত্তৰ দিয়ে আৰু কলকাৰীৰ বাৰ্তা সোঁফালে ষ্ট\'ৰেজত লিখি থয়</string>
+    <string name="local_voicemail_ring_delay_title">উত্তৰ দিয়াৰ আগতে ৰিং বিলম্ব</string>
+    <string name="local_voicemail_ring_delay_summary">%s। আপোনাৰ কেৰিয়াৰৰ উত্তৰ নোপোৱা কলৰ সময়সীমাতকৈ কম বিলম্ব বাছনি কৰক।</string>
+    <string name="local_voicemail_save_pending">ভইচমেইল আপোনাৰ ইনবক্সত যোগ কৰিব পৰা নগ\'ল। পুনৰ চেষ্টাৰ বাবে ৰেকৰ্ডিং ৰখা হৈছে।</string>
+    <string name="local_voicemail_max_duration_title">সৰ্বাধিক ৰেকৰ্ডিং সময়সীমা</string>
+    <string name="local_voicemail_filter_title">এইবিলাকৰ পৰা অহা কলৰ উত্তৰ দিয়ক</string>
+    <string name="local_voicemail_greeting_title">ভইচমেইল অভিবাদন</string>
+    <string name="local_voicemail_greeting_summary">কলকাৰীসকলক অভিবাদন প্ৰম্পট বজাওক</string>
+    <string name="local_voicemail_greeting_play">ডিফ\'ল্ট অভিবাদন পূৰ্বদৰ্শন কৰক</string>
+    <string name="local_voicemail_greeting_record">কাষ্টম অভিবাদন ৰেকৰ্ড কৰক</string>
+    <string name="local_voicemail_greeting_reset">ডিফ\'ল্ট অভিবাদনলৈ পুনৰ স্থাপন কৰক</string>
+    <string name="local_voicemail_greeting_recorded_toast">কাষ্টম অভিবাদন সংৰক্ষিত হৈছে</string>
+    <string name="local_voicemail_send_to_voicemail">"ভইচমেইললৈ পঠিয়াওক"</string>
+    <string name="local_voicemail_recording_notification_title">স্থানীয় ভইচমেইল ৰেকৰ্ড কৰা হৈছে</string>
+    <string name="local_voicemail_recording_notification_text">কলকাৰীয়ে বাৰ্তা এটা এৰি যাইছে</string>
+    <string name="local_voicemail_notification_channel_name">স্থানীয় ভইচমেইল</string>
+    <string name="local_voicemail_pick_up">তুলি লওক</string>
+    <string name="local_voicemail_ending_call">ভইচমেইল কল শেষ কৰা হৈছে</string>
+    <string name="local_voicemail_playing_greeting">ভইচমেইল অভিবাদন বজোৱা হৈছে</string>
+    <string name="local_voicemail_failed">স্থানীয় ভইচমেইলে কলৰ শব্দ অভিগম কৰিব পৰা নাই</string>
+    <string name="local_voicemail_unsupported">স্থানীয় ভইচমেইলৰ বাবে সমৰ্থিত ম\'বাইল কলৰ শব্দ আৰু মাইক্ৰ\'ফ\'ন অনুমতি প্ৰয়োজন। ইয়াক কনফিগাৰ কৰিবলৈ আপোনাৰ ফ\'ন আনলক কৰক।</string>
+    <string name="local_voicemail_greeting_recording">অভিবাদন ৰেকৰ্ড কৰি আছে…</string>
+    <string name="local_voicemail_greeting_recording_body">আপোনাৰ অভিবাদন কওক, তাৰ পিছত সংৰক্ষণ কৰক। ৩০ ছেকেণ্ডৰ পিছত ৰেকৰ্ডিং বন্ধ হ\'ব। কলকাৰীসকলৰ বাবে এটা বীপ যোগ কৰা হ\'ব।</string>
+    <string name="local_voicemail_greeting_record_failed">আপোনাৰ অভিবাদন ৰেকৰ্ড কৰিব পৰা নগ\'ল</string>
+    <string name="local_voicemail_greeting_save">অভিবাদন সংৰক্ষণ কৰক</string>
+    <string name="local_voicemail_greeting_reset_done">ডিফ\'ল্ট অভিবাদন পুনৰ্স্থাপন কৰা হ\'ল</string>
+</resources>

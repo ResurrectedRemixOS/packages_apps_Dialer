@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>१० सेकेन्ड (पूर्वनिर्धारित)</item>
+        <item>"१५ सेकेन्ड"</item>
+        <item>२० सेकेन्ड</item>
+        <item>"३० सेकेन्ड"</item>
+        <item>४५ सेकेन्ड</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"३० सेकेन्ड"</item>
+        <item>६० सेकेन्ड (पूर्वनिर्धारित)</item>
+        <item>९० सेकेन्ड</item>
+        <item>१२० सेकेन्ड</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>सबै आउने कलहरू</item>
+        <item>सेभ गरिएका सम्पर्कहरू मात्र</item>
+        <item>अज्ञात नम्बरहरू मात्र</item>
+    </string-array>
+    <string name="local_voicemail_title">स्थानीय भ्वाइसमेल</string>
+    <string name="local_voicemail_summary">क्यारियर सेवाबिना तपाईंको यन्त्रमै आउने कलहरूको जवाफ दिनुहोस्</string>
+    <string name="local_voicemail_enable_title">यन्त्रमै भ्वाइसमेल सक्षम गर्नुहोस्</string>
+    <string name="local_voicemail_enable_summary">केही समयपछि आउने कलहरूको स्वतः जवाफ दिन्छ र कलरका सन्देशहरू सिधै भण्डारणमा रेकर्ड गर्छ</string>
+    <string name="local_voicemail_ring_delay_title">उत्तर दिनुअघिको घन्टी ढिलाइ</string>
+    <string name="local_voicemail_ring_delay_summary">%s। तपाईंको क्यारियरको उत्तर नदिइएका कल समय सीमाभन्दा छोटो ढिलाइ छान्नुहोस्।</string>
+    <string name="local_voicemail_save_pending">भ्वाइसमेल तपाईंको इनबक्समा थप्न सकिएन। पुनः प्रयासका लागि रेकर्डिङ सुरक्षित छ।</string>
+    <string name="local_voicemail_max_duration_title">अधिकतम रेकर्डिङ अवधि</string>
+    <string name="local_voicemail_filter_title">यस्ता कलको जवाफ दिनुहोस्</string>
+    <string name="local_voicemail_greeting_title">भ्वाइस मेलको अभिभावदन</string>
+    <string name="local_voicemail_greeting_summary">कलरहरूलाई स्वागत सन्देश सुनाउनुहोस्</string>
+    <string name="local_voicemail_greeting_play">पूर्वनिर्धारित अभिवादन पूर्वावलोकन गर्नुहोस्</string>
+    <string name="local_voicemail_greeting_record">आफ्नो अभिवादन रेकर्ड गर्नुहोस्</string>
+    <string name="local_voicemail_greeting_reset">पूर्वनिर्धारित अभिवादनमा फर्काउनुहोस्</string>
+    <string name="local_voicemail_greeting_recorded_toast">अनुकूल अभिवादन सेभ भयो</string>
+    <string name="local_voicemail_send_to_voicemail">"भ्वाइस मेलमा पठाउनुहोस्"</string>
+    <string name="local_voicemail_recording_notification_title">स्थानीय भ्वाइसमेल रेकर्ड गर्दै</string>
+    <string name="local_voicemail_recording_notification_text">कल गर्ने व्यक्ति सन्देश छोड्दै छ</string>
+    <string name="local_voicemail_notification_channel_name">स्थानीय भ्वाइसमेल</string>
+    <string name="local_voicemail_pick_up">उठाउनुहोस्</string>
+    <string name="local_voicemail_ending_call">भ्वाइसमेल कल समाप्त गर्दै</string>
+    <string name="local_voicemail_playing_greeting">भ्वाइसमेल अभिवादन बजाउँदै</string>
+    <string name="local_voicemail_failed">स्थानीय भ्वाइसमेलले कलको अडियोमा पहुँच पाएन</string>
+    <string name="local_voicemail_unsupported">स्थानीय भ्वाइसमेलका लागि समर्थित सेलुलर कल अडियो र माइक्रोफोन अनुमति चाहिन्छ। यसलाई कन्फिगर गर्न आफ्नो फोन अनलक गर्नुहोस्।</string>
+    <string name="local_voicemail_greeting_recording">अभिवादन रेकर्ड गर्दै…</string>
+    <string name="local_voicemail_greeting_recording_body">आफ्नो अभिवादन बोल्नुहोस्, त्यसपछि सेभ गर्नुहोस्। ३० सेकेन्डपछि रेकर्डिङ रोकिन्छ। कल गर्नेका लागि बीप थपिन्छ।</string>
+    <string name="local_voicemail_greeting_record_failed">तपाईंको अभिवादन रेकर्ड गर्न सकिएन</string>
+    <string name="local_voicemail_greeting_save">अभिवादन सेभ गर्नुहोस्</string>
+    <string name="local_voicemail_greeting_reset_done">पूर्वनिर्धारित स्वागत सन्देश पुनर्स्थापना गरियो</string>
+</resources>

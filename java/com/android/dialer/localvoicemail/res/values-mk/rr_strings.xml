@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 секунди (стандардно)</item>
+        <item>"15 секунди"</item>
+        <item>20 секунди</item>
+        <item>"30 секунди"</item>
+        <item>45 секунди</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 секунди"</item>
+        <item>60 секунди (стандардно)</item>
+        <item>90 секунди</item>
+        <item>120 секунди</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Сите дојдовни повици</item>
+        <item>Само зачувани контакти</item>
+        <item>Само непознати броеви</item>
+    </string-array>
+    <string name="local_voicemail_title">Локална говорна пошта</string>
+    <string name="local_voicemail_summary">Одговарај на дојдовни повици локално на уредот без услуги на operatorot</string>
+    <string name="local_voicemail_enable_title">Овозможи говорна пошта на уредот</string>
+    <string name="local_voicemail_enable_summary">Автоматски одговара на дојдовни повици по задоцнување и ги снима порака�ите на повикувачите директно во меморијата</string>
+    <string name="local_voicemail_ring_delay_title">Задоцнување на ѕвонење пред одговор</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Изберете задоцнување пократко од временското ограничување на неодговорени повици на вашиот оператор.</string>
+    <string name="local_voicemail_save_pending">Говорната пошта не можеше да се додаде во вашето сандаче. Снимката се чува за повторен обид.</string>
+    <string name="local_voicemail_max_duration_title">Максимално времетраење на снимање</string>
+    <string name="local_voicemail_filter_title">Одговарај на повици од</string>
+    <string name="local_voicemail_greeting_title">Поздрав за говорната пошта</string>
+    <string name="local_voicemail_greeting_summary">Пушти поздравна порака до повикувачите</string>
+    <string name="local_voicemail_greeting_play">Пушти стандардна поздравна порака</string>
+    <string name="local_voicemail_greeting_record">Сними прилагодена поздравна порака</string>
+    <string name="local_voicemail_greeting_reset">Врати стандардна поздравна порака</string>
+    <string name="local_voicemail_greeting_recorded_toast">Прилагодената поздравна порака е зачувана</string>
+    <string name="local_voicemail_send_to_voicemail">"Испрати во говорната пошта"</string>
+    <string name="local_voicemail_recording_notification_title">Снимање локална говорна пошта</string>
+    <string name="local_voicemail_recording_notification_text">Повикувачот оставя порака</string>
+    <string name="local_voicemail_notification_channel_name">Локална говорна пошта</string>
+    <string name="local_voicemail_pick_up">Јави се</string>
+    <string name="local_voicemail_ending_call">Завршување на повик за говорна пошта</string>
+    <string name="local_voicemail_playing_greeting">Пуштање поздравна порака на говорна пошта</string>
+    <string name="local_voicemail_failed">Локалната говорна пошта не можеше да пристапи до аудио на повикот</string>
+    <string name="local_voicemail_unsupported">Локалната говорна пошта бара поддржано аудио на мобилен повик и дозвола за микрофон. Отклучете го телефонот за да ја конфигурирате.</string>
+    <string name="local_voicemail_greeting_recording">Снимање поздрав…</string>
+    <string name="local_voicemail_greeting_recording_body">Изговорете го поздравот, па зачувајте го. Снимањето запира по 30 секунди. За повикувачите се додава сигнал.</string>
+    <string name="local_voicemail_greeting_record_failed">Поздравот не можеше да се сними</string>
+    <string name="local_voicemail_greeting_save">Зачувај поздрав</string>
+    <string name="local_voicemail_greeting_reset_done">Стандардниот поздрав е вратен</string>
+</resources>

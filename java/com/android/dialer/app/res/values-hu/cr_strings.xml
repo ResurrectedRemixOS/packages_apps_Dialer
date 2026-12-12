@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Egyéb beállítások"</string>
+    <string name="call_recording_autostart_title">Hívásrögzítés automatikus indítása</string>
+    <string name="call_recording_autostart_mode_title">Automatikus felvétel módja</string>
+    <string name="call_recording_autostart_mode_summary">%s. A névjegyenkénti beállítások élveznek elsőbbséget.</string>
+    <string name="call_recording_autostart_mode_all">Az összes híváshoz</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Mentett névjegyek</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Ismeretlen számok (nincs mentve)</string>
+    <string name="disable_proximity_sensor_title">Közelségi érzékelő kikapcsolása</string>
+    <string name="disable_proximity_sensor_summary">Ne kapcsolja ki az érintő képernyőt és a képernyőt a közelségi érzékelőn alapuló híváson</string>
+    <string name="auto_answer_external_audio_title">Automatikus fogadás külső hangeszközön</string>
+    <string name="auto_answer_external_audio_summary">Bejövő hívások automatikus fogadása, ha Bluetooth-, vezetékes vagy USB-hangeszköz csatlakozik</string>
+    <string name="smart_category_title">"Egyéb beállítások"</string>
+    <string name="smart_mute_title">Okos némítás</string>
+    <string name="smart_mute_summary">Csörgés némítása a telefon megfordításával</string>
+    <string name="fullscreen_caller_photo_title">Teljes képernyős fotó</string>
+    <string name="fullscreen_caller_photo_summary">Teljes képernyős fotó használata kimenő és bejövő hívásokhoz</string>
+    <string name="hide_call_status_bar_title">Állapotsor elrejtése a hívásképernyőn</string>
+    <string name="hide_call_status_bar_summary">Kikapcsolva az állapotsor híváskor is látható marad</string>
+    <string name="enable_post_call_title">Hívás utáni cím</string>
+    <string name="enable_post_call_summary">A hívás utáni értesítések bekapcsolása a képernyő aljára</string>
+</resources>

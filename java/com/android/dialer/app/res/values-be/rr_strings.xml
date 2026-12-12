@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Стыль экрана выкліку</string>
+    <string name="caller_screen_style_fullscreen">"На ўвесь экран"</string>
+    <string name="caller_screen_style_cookie">Печыва</string>
+    <string name="caller_screen_style_hyperos">Стыль HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Інтэрфейс кіравання экранам выкліку</string>
+    <string name="rounded_call_screen_controls_summary">Выкарыстоўваць закругленыя элементы кіравання і клавіятуру з любым стылем экрана выкліку.</string>
+    <string name="caller_name_announcement_title">Аб\'яўленне імя абанента</string>
+    <string name="caller_name_announcement_summary">Гучна агучваць імёны абанентаў пры ўваходных выкліках. Рэжымы «без гуку», «вібрацыя» і «Не турбаваць» улічваюцца.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Выкарыстоўваць імя з кантактаў</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Агучваць імя, захаванае ў Кантактах, замест імя, якое перадаецца сеткай.</string>
+    <string name="caller_announcement_incoming">Уваходны выклік ад %1$s</string>
+    <string name="caller_announcement_unknown">Уваходны выклік ад невядомага абанента</string>
+    <string name="caller_announcement_private">Уваходны выклік ад схаванага абанента</string>
+    <string name="call_history_backup_title">Рэзервовае капіраванне гісторыі выклікаў</string>
+    <string name="call_history_backup_summary">Імпартаваць або экспартаваць гісторыю выклікаў без змены кантактаў</string>
+    <string name="export_call_history_title">Экспартаваць гісторыю выклікаў</string>
+    <string name="export_call_history_summary">Захаваць нядаўнія выклікі ў рэзервовы файл JSON</string>
+    <string name="import_call_history_title">Імпартаваць гісторыю выклікаў</string>
+    <string name="import_call_history_summary">Аднавіць выклікі з рэзервовага файла JSON без стварэння кантактаў</string>
+    <string name="call_history_permission_required">Патрэбны дазвол на доступ да журналу выклікаў</string>
+    <string name="call_history_export_complete">Гісторыя выклікаў экспартавана</string>
+    <string name="call_history_export_failed">Не ўдалося экспартаваць гісторыю выклікаў</string>
+    <string name="call_history_import_complete">Імпартавана выклікаў: %1$d</string>
+    <string name="call_history_import_failed">Не ўдалося імпартаваць гісторыю выклікаў</string>
+    <string name="compact_floating_bar_title">Кампактная плавучая панэль навігацыі</string>
+    <string name="compact_floating_bar_summary">Паказваць толькі значкі ў плавучай панэлі навігацыі</string>
+    <string name="hidden_nav_items_title">Схаваць значкі панэлі навігацыі</string>
+    <string name="hidden_nav_items_summary">Абярыце не больш за 2 значкі для схавання з панэлі навігацыі</string>
+    <string name="hidden_nav_items_max_limit_toast">Можна схаваць не больш за 2 значкі</string>
+    <string name="hide_keyboard_on_scroll_title">Хаваць клавіятуру пры пракрутцы</string>
+    <string name="hide_keyboard_on_scroll_summary">Аўтаматычна хаваць клавіятуру пошуку пры прагляданні вынікаў</string>
+    <string name="group_contacts_by_name_title">Групаваць кантакты па імені</string>
+    <string name="group_contacts_by_name_summary">Паказваць кантакты з аднолькавым імем разам з усімі іх нумарамі тэлефонаў</string>
+</resources>

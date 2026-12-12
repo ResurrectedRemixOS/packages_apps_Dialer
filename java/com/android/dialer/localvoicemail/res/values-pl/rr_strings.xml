@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekund (domyślnie)</item>
+        <item>"15 sekund"</item>
+        <item>20 sekund</item>
+        <item>"30 sekund"</item>
+        <item>45 sekund</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekund"</item>
+        <item>60 sekund (domyślnie)</item>
+        <item>90 sekund</item>
+        <item>120 sekund</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Wszystkie połączenia przychodzące</item>
+        <item>Tylko zapisane kontakty</item>
+        <item>Tylko nieznane numery</item>
+    </string-array>
+    <string name="local_voicemail_title">Lokalna poczta głosowa</string>
+    <string name="local_voicemail_summary">Odbieraj połączenia lokalnie na urządzeniu, bez usług operatora</string>
+    <string name="local_voicemail_enable_title">Włącz pocztę głosową na urządzeniu</string>
+    <string name="local_voicemail_enable_summary">Automatycznie odbiera połączenia przychodzące po opóźnieniu i zapisuje wiadomości dzwoniących bezpośrednio w pamięci</string>
+    <string name="local_voicemail_ring_delay_title">Opóźnienie dzwonienia przed odebraniem</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Wybierz opóźnienie krótsze niż limit czasu nieodebranych połączeń operatora.</string>
+    <string name="local_voicemail_save_pending">Nie udało się dodać poczty głosowej do skrzynki odbiorczej. Nagranie zostało zachowane do ponowienia.</string>
+    <string name="local_voicemail_max_duration_title">Maksymalny czas nagrania</string>
+    <string name="local_voicemail_filter_title">Odpowiadaj na połączenia od</string>
+    <string name="local_voicemail_greeting_title">Powitanie w poczcie głosowej</string>
+    <string name="local_voicemail_greeting_summary">Odtwarzaj dzwoniącym komunikat powitalny</string>
+    <string name="local_voicemail_greeting_play">Podgląd domyślnego powitania</string>
+    <string name="local_voicemail_greeting_record">Nagraj własne powitanie</string>
+    <string name="local_voicemail_greeting_reset">Przywróć domyślne powitanie</string>
+    <string name="local_voicemail_greeting_recorded_toast">Zapisano własne powitanie</string>
+    <string name="local_voicemail_send_to_voicemail">"Przekieruj do poczty głosowej"</string>
+    <string name="local_voicemail_recording_notification_title">Nagrywanie lokalnej poczty głosowej</string>
+    <string name="local_voicemail_recording_notification_text">Dzwoniący zostawia wiadomość</string>
+    <string name="local_voicemail_notification_channel_name">Lokalna poczta głosowa</string>
+    <string name="local_voicemail_pick_up">Odbierz</string>
+    <string name="local_voicemail_ending_call">Kończenie połączenia z pocztą głosową</string>
+    <string name="local_voicemail_playing_greeting">Odtwarzanie powitania poczty głosowej</string>
+    <string name="local_voicemail_failed">Lokalna poczta głosowa nie ma dostępu do dźwięku połączenia</string>
+    <string name="local_voicemail_unsupported">Lokalna poczta głosowa wymaga obsługiwanego dźwięku połączeń komórkowych i uprawnienia do mikrofonu. Odblokuj telefon, aby ją skonfigurować.</string>
+    <string name="local_voicemail_greeting_recording">Nagrywanie powitania…</string>
+    <string name="local_voicemail_greeting_recording_body">Powiedz powitanie, a potem je zapisz. Nagrywanie zatrzymuje się po 30 sekundach. Dzwoniącym dodawany jest sygnał dźwiękowy.</string>
+    <string name="local_voicemail_greeting_record_failed">Nie udało się nagrać powitania</string>
+    <string name="local_voicemail_greeting_save">Zapisz powitanie</string>
+    <string name="local_voicemail_greeting_reset_done">Przywrócono domyślne powitanie</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Այլ կարգավորումներ"</string>
+    <string name="call_recording_autostart_title">Autostart call recording → Զանգերի ավտոմատ ձայնագրում</string>
+    <string name="call_recording_autostart_mode_title">Auto recording mode → Ավտոմատ ձայնագրման ռեժիմ</string>
+    <string name="call_recording_autostart_mode_summary">%s։ Կոնտակտի կարգավորումները առաջնահերթ են։</string>
+    <string name="call_recording_autostart_mode_all">Բոլոր զանգերը</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Saved contacts → Պահված կոնտակտներ</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Unknown numbers (not saved) → Անհայտ համարներ (չպահված)</string>
+    <string name="disable_proximity_sensor_title">Disable proximity sensor → Անջատել մոտիկության սենսորը</string>
+    <string name="disable_proximity_sensor_summary">Do not turn off touchscreen and display in call based on proximity sensor → Զանգի ընթացքում մոտիկության սենսորով չանջատել snertazgayi էկրանը և դիսփլեյը</string>
+    <string name="auto_answer_external_audio_title">Auto-answer on external audio → Ավտոմատ պատասխանել արտաքին ձայնով</string>
+    <string name="auto_answer_external_audio_summary">Automatically answer incoming calls when Bluetooth, wired, or USB audio is connected → Ավտոմատ պատասխանել մուտքային զանգերին, երբ միացված է Bluetooth, լարային կամ USB ձայնը</string>
+    <string name="smart_category_title">"Այլ ընտրանքներ"</string>
+    <string name="smart_mute_title">Smart mute → Խելացի անձայնացում</string>
+    <string name="smart_mute_summary">Mute the incoming call by flipping the device → Անձայնացնել մուտքային զանգը սարքը շրջելով</string>
+    <string name="fullscreen_caller_photo_title">Full Screen Caller → Լիաէկրան զանգահարող</string>
+    <string name="fullscreen_caller_photo_summary">Use a full-screen caller photo or avatar. Turn off to show a rounded avatar above the caller name and number. → Օգտագործել լիաէկրան զանգահարողի լուսանկար կամ ավատար։ Անջատեք՝ կլորացված ավատարը զանգահարողի անվան և համարի վերևում ցուցադրելու համար։</string>
+    <string name="hide_call_status_bar_title">Hide status bar on call screen → Թաքցնել կարգավիճակի գոտին զանգի էկրանին</string>
+    <string name="hide_call_status_bar_summary">Turn off to keep the status bar visible during calls → Անջատեք, որ զանգերի ընթացքում կարգավիճակի գոտին մնա տեսանելի</string>
+    <string name="enable_post_call_title">Զանգից հետո ծանուցում</string>
+    <string name="enable_post_call_summary">Enable post call notifications at the bottom of screen → Միացնել զանգից հետո ծանուցումները էկրանի ներքևում</string>
+</resources>

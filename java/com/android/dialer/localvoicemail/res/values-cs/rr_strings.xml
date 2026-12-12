@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekund (výchozí)</item>
+        <item>"15 sekund"</item>
+        <item>20 sekund</item>
+        <item>"30 sekund"</item>
+        <item>45 sekund</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekund"</item>
+        <item>60 sekund (výchozí)</item>
+        <item>90 sekund</item>
+        <item>120 sekund</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Všechny příchozí hovory</item>
+        <item>Pouze uložené kontakty</item>
+        <item>Pouze neznámá čísla</item>
+    </string-array>
+    <string name="local_voicemail_title">Místní záznamník</string>
+    <string name="local_voicemail_summary">Přijímat příchozí hovory lokálně v zařízení bez služeb operátora</string>
+    <string name="local_voicemail_enable_title">Zapnout záznamník v zařízení</string>
+    <string name="local_voicemail_enable_summary">Po zpoždění automaticky přijme příchozí hovory a zaznamenává zprávy volajících přímo do úložiště</string>
+    <string name="local_voicemail_ring_delay_title">Zpoždění zvonění před přijetím</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Zvolte kratší zpoždění, než je časový limit operátora pro nepřijaté hovory.</string>
+    <string name="local_voicemail_save_pending">Hlasovou zprávu nelze přidat do vaší schránky. Nahrávka se ponechá pro další pokus.</string>
+    <string name="local_voicemail_max_duration_title">Maximální délka nahrávání</string>
+    <string name="local_voicemail_filter_title">Reagovat na hovory od</string>
+    <string name="local_voicemail_greeting_title">Pozdrav v hlasové schránce</string>
+    <string name="local_voicemail_greeting_summary">Přehrát volajícím uvítací hlášku</string>
+    <string name="local_voicemail_greeting_play">Náhled výchozí uvítací hlášky</string>
+    <string name="local_voicemail_greeting_record">Nahrát vlastní uvítání</string>
+    <string name="local_voicemail_greeting_reset">Obnovit výchozí uvítání</string>
+    <string name="local_voicemail_greeting_recorded_toast">Vlastní uvítání uloženo</string>
+    <string name="local_voicemail_send_to_voicemail">"Odeslat do hlasové schránky"</string>
+    <string name="local_voicemail_recording_notification_title">Nahrávání místního záznamníku</string>
+    <string name="local_voicemail_recording_notification_text">Volající zanechává zprávu</string>
+    <string name="local_voicemail_notification_channel_name">Místní záznamník</string>
+    <string name="local_voicemail_pick_up">Přijmout</string>
+    <string name="local_voicemail_ending_call">Ukončování hovoru do záznamníku</string>
+    <string name="local_voicemail_playing_greeting">Přehrává se uvítací hláška záznamníku</string>
+    <string name="local_voicemail_failed">Místní záznamník nemá přístup ke zvuku hovoru</string>
+    <string name="local_voicemail_unsupported">Místní záznamník vyžaduje podporovaný zvuk mobilního hovoru a oprávnění k mikrofonu. Pro nastavení odemkněte telefon.</string>
+    <string name="local_voicemail_greeting_recording">Nahrávání uvítání…</string>
+    <string name="local_voicemail_greeting_recording_body">Namluvte uvítání a uložte jej. Nahrávání se zastaví po 30 sekundách. Volajícím se přidá pípnutí.</string>
+    <string name="local_voicemail_greeting_record_failed">Uvítání se nepodařilo nahrát</string>
+    <string name="local_voicemail_greeting_save">Uložit uvítání</string>
+    <string name="local_voicemail_greeting_reset_done">Výchozí uvítání obnoveno</string>
+</resources>

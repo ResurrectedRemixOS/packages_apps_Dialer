@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">కాలర్ స్క్రీన్ శైలి</string>
+    <string name="caller_screen_style_fullscreen">"ఫుల్-స్క్రీన్"</string>
+    <string name="caller_screen_style_cookie">కుకీ</string>
+    <string name="caller_screen_style_hyperos">HyperOS శైలి</string>
+    <string name="rounded_call_screen_controls_title">కాల్ స్క్రీన్ కంట్రోల్ UI</string>
+    <string name="rounded_call_screen_controls_summary">ఏ కాలర్ స్క్రీన్ శైలితోనైనా రౌండెడ్ కంట్రోల్స్ మరియు కీప్యాడ్‌ను ఉపయోగించండి.</string>
+    <string name="caller_name_announcement_title">కాలర్ పేరు ప్రకటన</string>
+    <string name="caller_name_announcement_summary">ఇన్‌కమింగ్ కాలర్ పేర్లను బిగ్గరగా చదవండి. సైలెంట్, వైబ్రేట్ మరియు డిస్టర్బ్ చేయవద్దు మోడ్‌లు గౌరవించబడతాయి.</string>
+    <string name="caller_name_announcement_use_contact_name_title">సేవ్ చేసిన కాంటాక్ట్ పేరును ఉపయోగించండి</string>
+    <string name="caller_name_announcement_use_contact_name_summary">నెట్‌వర్క్ అందించిన కాలర్ పేరుకు బదులుగా కాంటాక్ట్స్‌లో సేవ్ చేసిన పేరును ప్రకటించండి.</string>
+    <string name="caller_announcement_incoming">%1$s నుండి ఇన్‌కమింగ్ కాల్</string>
+    <string name="caller_announcement_unknown">తెలియని కాలర్ నుండి ఇన్‌కమింగ్ కాల్</string>
+    <string name="caller_announcement_private">ప్రైవేట్ కాలర్ నుండి ఇన్‌కమింగ్ కాల్</string>
+    <string name="call_history_backup_title">కాల్ హిస్టరీ బ్యాకప్</string>
+    <string name="call_history_backup_summary">కాంటాక్ట్‌లను మార్చకుండా కాల్ హిస్టరీని దిగుమతి లేదా ఎగుమతి చేయండి</string>
+    <string name="export_call_history_title">కాల్ హిస్టరీని ఎగుమతి చేయండి</string>
+    <string name="export_call_history_summary">మీ ఇటీవలి కాల్స్‌ను JSON బ్యాకప్ ఫైల్‌కు సేవ్ చేయండి</string>
+    <string name="import_call_history_title">కాల్ హిస్టరీని దిగుమతి చేయండి</string>
+    <string name="import_call_history_summary">కాంటాక్ట్‌లను సృష్టించకుండా JSON బ్యాకప్ నుండి కాల్స్‌ను పునరుద్ధరించండి</string>
+    <string name="call_history_permission_required">కాల్ లాగ్ అనుమతి అవసరం</string>
+    <string name="call_history_export_complete">కాల్ హిస్టరీ ఎగుమతి చేయబడింది</string>
+    <string name="call_history_export_failed">కాల్ హిస్టరీని ఎగుమతి చేయలేకపోయాం</string>
+    <string name="call_history_import_complete">%1$d కాల్(ల)ను దిగుమతి చేసాం</string>
+    <string name="call_history_import_failed">కాల్ హిస్టరీని దిగుమతి చేయలేకపోయాం</string>
+    <string name="compact_floating_bar_title">కాంపాక్ట్ ఫ్లోటింగ్ నావిగేషన్ బార్</string>
+    <string name="compact_floating_bar_summary">ఫ్లోటింగ్ నావిగేషన్ బార్‌లో ఐకాన్‌లను మాత్రమే చూపండి</string>
+    <string name="hidden_nav_items_title">నావిగేషన్ బార్ ఐకాన్‌లను దాచండి</string>
+    <string name="hidden_nav_items_summary">నావిగేషన్ బార్ నుండి దాచడానికి గరిష్ఠంగా 2 ఐకాన్‌లను ఎంచుకోండి</string>
+    <string name="hidden_nav_items_max_limit_toast">గరిష్ఠంగా 2 ఐకాన్‌లను మాత్రమే దాచగలరు</string>
+    <string name="hide_keyboard_on_scroll_title">స్క్రోల్ చేసేటప్పుడు కీబోర్డ్‌ను దాచండి</string>
+    <string name="hide_keyboard_on_scroll_summary">ఫలితాలను బ్రౌజ్ చేసేటప్పుడు సెర్చ్ కీబోర్డ్‌ను ఆటోమేటిక్‌గా దాచండి</string>
+    <string name="group_contacts_by_name_title">పేరు ప్రకారం కాంటాక్ట్‌లను గ్రూప్ చేయండి</string>
+    <string name="group_contacts_by_name_summary">ఒకే పేరున్న కాంటాక్ట్‌లను వారి అన్ని ఫోన్ నంబర్‌లతో కలిపి చూపండి</string>
+</resources>

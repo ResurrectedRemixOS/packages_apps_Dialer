@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"دیگر ترتیبات"</string>
+    <string name="call_recording_autostart_title">کال ریکارڈنگ خودکار شروع کریں</string>
+    <string name="call_recording_autostart_mode_title">خودکار ریکارڈنگ موڈ</string>
+    <string name="call_recording_autostart_mode_summary">%s۔ فی رابطہ ترتیبات کو ترجیح حاصل ہے۔</string>
+    <string name="call_recording_autostart_mode_all">تمام کالز</string>
+    <string name="call_recording_autostart_mode_saved_contacts">محفوظ شدہ رابطے</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">نامعلوم نمبرز (محفوظ نہیں)</string>
+    <string name="disable_proximity_sensor_title">پروximity سینسر غیر فعال کریں</string>
+    <string name="disable_proximity_sensor_summary">کال کے دوران پروximity سینسر کی بنیاد پر ٹچ اسکرین اور ڈسپلے بند نہ کریں</string>
+    <string name="auto_answer_external_audio_title">بیرونی آڈیو پر خودکار جواب دیں</string>
+    <string name="auto_answer_external_audio_summary">بلوٹوتھ، وائرڈ یا یو ایس بی آڈیو منسلک ہونے پر آنے والی کالز کا خودکار جواب دیں</string>
+    <string name="smart_category_title">"دیگر اختیارات"</string>
+    <string name="smart_mute_title">سمارٹ میوٹ</string>
+    <string name="smart_mute_summary">آلہ پلٹ کر آنے والی کال خاموش کریں</string>
+    <string name="fullscreen_caller_photo_title">Fullscreen photo</string>
+    <string name="fullscreen_caller_photo_summary">Display full-screen photo for incoming and outgoing calls</string>
+    <string name="hide_call_status_bar_title">کال اسکرین پر اسٹیٹس بار چھپائیں</string>
+    <string name="hide_call_status_bar_summary">کالز کے دوران اسٹیٹس بار دکھائی دیتا رہے تو بند کریں</string>
+    <string name="enable_post_call_title">کال کے بعد اسنیک بار</string>
+    <string name="enable_post_call_summary">اسکرین کے نچلے حصے میں کال کے بعد کی اطلاعات فعال کریں</string>
+</resources>

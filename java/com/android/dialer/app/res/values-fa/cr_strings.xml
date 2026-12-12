@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"سایر تنظیمات"</string>
+    <string name="call_recording_autostart_title">شروع خودکار ضبط تماس</string>
+    <string name="call_recording_autostart_mode_title">حالت ضبط خودکار</string>
+    <string name="call_recording_autostart_mode_summary">%s. تنظیمات هر مخاطب در اولویت است.</string>
+    <string name="call_recording_autostart_mode_all">همه تماس‌ها</string>
+    <string name="call_recording_autostart_mode_saved_contacts">مخاطبین ذخیره‌شده</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">شماره‌های ناشناس (ذخیره‌نشده)</string>
+    <string name="disable_proximity_sensor_title">غیرفعال کردن سنسور مجاورت</string>
+    <string name="disable_proximity_sensor_summary">هنگام تماس بر اساس حسگر مجاورت، صفحه لمسی و نمایشگر را خاموش نکنید</string>
+    <string name="auto_answer_external_audio_title">پاسخ خودکار با صدای خارجی</string>
+    <string name="auto_answer_external_audio_summary">وقتی صدای بلوتوث، سیمی یا USB متصل است، تماس‌های ورودی را خودکار پاسخ بده</string>
+    <string name="smart_category_title">"گزینه‌های دیگر"</string>
+    <string name="smart_mute_title">بی‌صدا کردن هوشمند</string>
+    <string name="smart_mute_summary">بی‌صدا کردن تماس ورودی با چرخش دستگاه</string>
+    <string name="fullscreen_caller_photo_title">عکس تمام‌صفحه</string>
+    <string name="fullscreen_caller_photo_summary">نمایش عکس تمام‌صفحه در تماس‌های ورودی و خروجی</string>
+    <string name="hide_call_status_bar_title">پنهان کردن نوار وضعیت در صفحه تماس</string>
+    <string name="hide_call_status_bar_summary">برای نمایش نوار وضعیت در طول تماس‌ها، این گزینه را خاموش کنید</string>
+    <string name="enable_post_call_title">نوار اسنک تماس پستی</string>
+    <string name="enable_post_call_summary">فعال کردن اعلامیه های تماس پستی در پایین صفحه نمایش</string>
+</resources>

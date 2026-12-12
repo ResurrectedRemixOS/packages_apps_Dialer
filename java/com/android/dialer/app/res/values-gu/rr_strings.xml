@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">કૉલર સ્ક્રીન શૈલી</string>
+    <string name="caller_screen_style_fullscreen">"પૂર્ણસ્ક્રીન"</string>
+    <string name="caller_screen_style_cookie">કૂકી</string>
+    <string name="caller_screen_style_hyperos">HyperOS શૈલી</string>
+    <string name="rounded_call_screen_controls_title">કૉલ સ્ક્રીન કંટ્રોલ UI</string>
+    <string name="rounded_call_screen_controls_summary">કોઈપણ કૉલર સ્ક્રીન શૈલી સાથે ગોળાકાર કંટ્રોલ અને કીપૅડ વાપરો.</string>
+    <string name="caller_name_announcement_title">કૉલર નામની જાહેરાત</string>
+    <string name="caller_name_announcement_summary">આવતા કૉલરનાં નામ મોટેથી બોલો. સાયલન્ટ, વાઇબ્રેટ અને ખલેલ પાડશો નહીં મોડનું પાલન થશે.</string>
+    <string name="caller_name_announcement_use_contact_name_title">સેવ કરેલું સંપર્ક નામ વાપરો</string>
+    <string name="caller_name_announcement_use_contact_name_summary">નેટવર્ક તરફથી મળેલા કૉલર નામને બદલે સંપર્કોમાં સેવ કરેલું નામ જાહેર કરો.</string>
+    <string name="caller_announcement_incoming">%1$s તરફથી ઇનકમિંગ કૉલ</string>
+    <string name="caller_announcement_unknown">અજાણ્યા કૉલર તરફથી ઇનકમિંગ કૉલ</string>
+    <string name="caller_announcement_private">ખાનગી કૉલર તરફથી ઇનકમિંગ કૉલ</string>
+    <string name="call_history_backup_title">કૉલ ઇતિહાસ બૅકઅપ</string>
+    <string name="call_history_backup_summary">સંપર્કો બદલ્યા વિના કૉલ ઇતિહાસ આયાત અથવા નિકાસ કરો</string>
+    <string name="export_call_history_title">કૉલ ઇતિહાસ નિકાસ કરો</string>
+    <string name="export_call_history_summary">તમારા તાજેતરના કૉલ JSON બૅકઅપ ફાઇલમાં સેવ કરો</string>
+    <string name="import_call_history_title">કૉલ ઇતિહાસ આયાત કરો</string>
+    <string name="import_call_history_summary">સંપર્કો બનાવ્યા વિના JSON બૅકઅપમાંથી કૉલ પુનઃસ્થાપિત કરો</string>
+    <string name="call_history_permission_required">કૉલ લૉગ પરવાનગી જરૂરી છે</string>
+    <string name="call_history_export_complete">કૉલ ઇતિહાસ નિકાસ થયો</string>
+    <string name="call_history_export_failed">કૉલ ઇતિહાસ નિકાસ થઈ શક્યો નહીં</string>
+    <string name="call_history_import_complete">%1$d કૉલ આયાત થયા</string>
+    <string name="call_history_import_failed">કૉલ ઇતિહાસ આયાત થઈ શક્યો નહીં</string>
+    <string name="compact_floating_bar_title">કૉમ્પેક્ટ ફ્લોટિંગ નૅવિગેશન બાર</string>
+    <string name="compact_floating_bar_summary">ફ્લોટિંગ નૅવિગેશન બારમાં ફક્ત આઇકન બતાવો</string>
+    <string name="hidden_nav_items_title">નૅવિગેશન બાર આઇકન છુપાવો</string>
+    <string name="hidden_nav_items_summary">નૅવિગેશન બારમાંથી વધુમાં વધુ 2 આઇકન છુપાવવા પસંદ કરો</string>
+    <string name="hidden_nav_items_max_limit_toast">તમે વધુમાં વધુ 2 આઇકન છુપાવી શકો છો</string>
+    <string name="hide_keyboard_on_scroll_title">સ્ક્રોલ કરતી વખતે કીબોર્ડ છુપાવો</string>
+    <string name="hide_keyboard_on_scroll_summary">પરિણામો બ્રાઉઝ કરતી વખતે સર્ચ કીબોર્ડ આપમેળે છુપાવો</string>
+    <string name="group_contacts_by_name_title">નામ પ્રમાણે સંપર્કો જૂથબદ્ધ કરો</string>
+    <string name="group_contacts_by_name_summary">એક જ નામવાળા સંપર્કો તેમના બધા ફોન નંબર સાથે એકસાથે બતાવો</string>
+</resources>

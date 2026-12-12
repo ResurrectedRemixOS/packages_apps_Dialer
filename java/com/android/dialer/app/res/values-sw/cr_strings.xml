@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Mipangilio mingine"</string>
+    <string name="call_recording_autostart_title">Anza kurekodi simu kiotomatiki</string>
+    <string name="call_recording_autostart_mode_title">Hali ya kurekodi kiotomatiki</string>
+    <string name="call_recording_autostart_mode_summary">%s. Mipangilio ya kila mwasiliani ina kipaumbele.</string>
+    <string name="call_recording_autostart_mode_all">Simu zote</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Anwani zilizohifadhiwa</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Namba zisizojulikana (hazijahifadhiwa)</string>
+    <string name="disable_proximity_sensor_title">Zima kihisi cha ukaribu</string>
+    <string name="disable_proximity_sensor_summary">Usizime skrini ya kugusa na onyesho wakati wa simu kulingana na kihisi cha ukaribu</string>
+    <string name="auto_answer_external_audio_title">Jibu kiotomatiki kwenye sauti ya nje</string>
+    <string name="auto_answer_external_audio_summary">Jibu simu zinazoingia kiotomatiki wakati sauti ya Bluetooth, yenye waya au USB imeunganishwa</string>
+    <string name="smart_category_title">"Chaguo nyinginezo"</string>
+    <string name="smart_mute_title">Zima sauti kwa mzunguko</string>
+    <string name="smart_mute_summary">Zima sauti ya simu inayoingia kwa kugeuza kifaa</string>
+    <string name="fullscreen_caller_photo_title">Mpigaji wa skrini nzima</string>
+    <string name="fullscreen_caller_photo_summary">Tumia picha ya mpigaji au avatar ya skrini nzima. Zima ili kuonyesha avatar ya mviringo juu ya jina na namba ya mpigaji.</string>
+    <string name="hide_call_status_bar_title">Ficha sehemu ya kuonyesha hali kwenye skrini ya simu</string>
+    <string name="hide_call_status_bar_summary">Zima ili kuweka sehemu ya kuonyesha hali ionekane wakati wa simu</string>
+    <string name="enable_post_call_title">Upau wa arifa baada ya simu</string>
+    <string name="enable_post_call_summary">Washa arifa baada ya simu chini ya skrini</string>
+</resources>

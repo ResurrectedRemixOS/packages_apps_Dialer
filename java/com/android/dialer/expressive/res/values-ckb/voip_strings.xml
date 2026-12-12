@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_notification_access">دەستگەیشتن بە ئاگادارکردنەوە</string>
+    <string name="voip_answer">وەڵامدانەوە</string>
+    <string name="voip_decline">ڕەتکردنەوە</string>
+    <string name="voip_hang_up">کۆتاییهاتنی پەیوەندی</string>
+    <string name="voip_call_ended">پەیوەندی کۆتایی هات</string>
+    <string name="voip_start_recording">تۆمارکردنی پەیوەندی</string>
+    <string name="voip_stop_recording">ڕاگرتنی تۆمارکردن</string>
+</resources>

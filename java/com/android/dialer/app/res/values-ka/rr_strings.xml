@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">დამრეკის ეკრანის სტილი</string>
+    <string name="caller_screen_style_fullscreen">"სრულ ეკრანზე"</string>
+    <string name="caller_screen_style_cookie">ქუკი</string>
+    <string name="caller_screen_style_hyperos">HyperOS სტილი</string>
+    <string name="rounded_call_screen_controls_title">ზარის ეკრანის მართვის ინტერფეისი</string>
+    <string name="rounded_call_screen_controls_summary">მომრგვალებული კონტროლებისა და კლავიატურის გამოყენება ნებისმიერი დამრეკის ეკრანის სტილით.</string>
+    <string name="caller_name_announcement_title">დამრეკის სახელის გამოცხადება</string>
+    <string name="caller_name_announcement_summary">შემომავალი ზარის დამრეკის სახელების ხმამაღლა გამოცხადება. ითვალისწინებს უხმო, ვიბრაციის და „არ შემაწუხოთ“ რეჟიმებს.</string>
+    <string name="caller_name_announcement_use_contact_name_title">კონტაქტში შენახული სახელის გამოყენება</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ქსელის მიერ გადმოცემული სახელის ნაცვლად კონტაქტებში შენახული სახელის გამოცხადება.</string>
+    <string name="caller_announcement_incoming">შემომავალი ზარი: %1$s</string>
+    <string name="caller_announcement_unknown">შემომავალი ზარი უცნობი დამრეკისგან</string>
+    <string name="caller_announcement_private">შემომავალი ზარი დაფარული ნომრიდან</string>
+    <string name="call_history_backup_title">ზარების ისტორიის სარეზერვო კოპირება</string>
+    <string name="call_history_backup_summary">ზარების ისტორიის იმპორტი ან ექსპორტი კონტაქტების შეცვლის გარეშე</string>
+    <string name="export_call_history_title">ზარების ისტორიის ექსპორტი</string>
+    <string name="export_call_history_summary">ბოლო ზარების შენახვა JSON სარეზერვო ფაილში</string>
+    <string name="import_call_history_title">ზარების ისტორიის იმპორტი</string>
+    <string name="import_call_history_summary">ზარების აღდგენა JSON სარეზერვო ფაილიდან კონტაქტების შექმნის გარეშე</string>
+    <string name="call_history_permission_required">საჭიროა ზარების ჟურნალის ნებართვა</string>
+    <string name="call_history_export_complete">ზარების ისტორია ექსპორტირებულია</string>
+    <string name="call_history_export_failed">ზარების ისტორიის ექსპორტი ვერ მოხერხდა</string>
+    <string name="call_history_import_complete">იმპორტირებულია ზარი: %1$d</string>
+    <string name="call_history_import_failed">ზარების ისტორიის იმპორტი ვერ მოხერხდა</string>
+    <string name="compact_floating_bar_title">კომპაქტური მცურავი ნავიგაციის ზოლი</string>
+    <string name="compact_floating_bar_summary">მცურავ ნავიგაციის ზოლში მხოლოდ ხატულების ჩვენება</string>
+    <string name="hidden_nav_items_title">ნავიგაციის ზოლის ხატულების დამალვა</string>
+    <string name="hidden_nav_items_summary">აირჩიეთ არაუმეტეს 2 ხატულა, რომლებიც ნავიგაციის ზოლიდან დაიმალება</string>
+    <string name="hidden_nav_items_max_limit_toast">შეგიძლიათ დამალოთ მაქსიმუმ 2 ხატულა</string>
+    <string name="hide_keyboard_on_scroll_title">კლავიატურის დამალვა გადახვევისას</string>
+    <string name="hide_keyboard_on_scroll_summary">ძიების კლავიატურის ავტომატურად დამალვა შედეგების დათვალიერებისას</string>
+    <string name="group_contacts_by_name_title">კონტაქტების დაჯგუფება სახელის მიხედვით</string>
+    <string name="group_contacts_by_name_summary">ერთნაირი სახელის მქონე კონტაქტების ყველა ტელეფონის ნომერთან ერთად ჩვენება</string>
+</resources>

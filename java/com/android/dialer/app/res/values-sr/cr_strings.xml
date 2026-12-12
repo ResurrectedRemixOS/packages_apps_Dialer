@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Остала подешавања"</string>
+    <string name="call_recording_autostart_title">Аутоматско снимање позива при покретању</string>
+    <string name="call_recording_autostart_mode_title">Режим аутоматског снимања</string>
+    <string name="call_recording_autostart_mode_summary">%s. Подешавања по контакту имају предност.</string>
+    <string name="call_recording_autostart_mode_all">Сви позиви</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Сачувани контакти</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Непознати бројеви (није сачувано)</string>
+    <string name="disable_proximity_sensor_title">Ugasiti senzor blizine</string>
+    <string name="disable_proximity_sensor_summary">Не искључуј екран осетљивог додира и приказ током позива помоћу сензора близине</string>
+    <string name="auto_answer_external_audio_title">Аутоматски одговори на спољашњем звуку</string>
+    <string name="auto_answer_external_audio_summary">Аутоматски одговара на долазне позиве када је повезан Bluetooth, жичани или USB звук</string>
+    <string name="smart_category_title">"Друге опције"</string>
+    <string name="smart_mute_title">Паметно ћутање</string>
+    <string name="smart_mute_summary">Ућутај долазни позив окретањем уређаја</string>
+    <string name="fullscreen_caller_photo_title">Fullscreen photo</string>
+    <string name="fullscreen_caller_photo_summary">Display full-screen photo for incoming and outgoing calls</string>
+    <string name="hide_call_status_bar_title">Сакриј статусну траку на екрану позива</string>
+    <string name="hide_call_status_bar_summary">Искључите да статусна трака остане видљива током позива</string>
+    <string name="enable_post_call_title">Снекбар после позива</string>
+    <string name="enable_post_call_summary">Омогући обавештења после позива при дну екрана</string>
+</resources>

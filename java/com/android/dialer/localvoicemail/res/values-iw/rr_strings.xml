@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 שניות (ברירת מחדל)</item>
+        <item>"15 שניות"</item>
+        <item>20 שניות</item>
+        <item>"30 שניות"</item>
+        <item>45 שניות</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 שניות"</item>
+        <item>60 שניות (ברירת מחדל)</item>
+        <item>90 שניות</item>
+        <item>120 שניות</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>כל השיחות הנכנסות</item>
+        <item>רק אנשי קשר שמורים</item>
+        <item>רק מספרים לא מזוהים</item>
+    </string-array>
+    <string name="local_voicemail_title">דואר קולי מקומי</string>
+    <string name="local_voicemail_summary">מענה לשיחות נכנסות באופן מקומי במכשיר ללא שירותי הספק</string>
+    <string name="local_voicemail_enable_title">הפעל דואר קולי במכשיר</string>
+    <string name="local_voicemail_enable_summary">עונה אוטומטית לשיחות נכנסות לאחר השהיה ומקליט הודעות של המתקשרים ישירות לאחסון</string>
+    <string name="local_voicemail_ring_delay_title">השהיית צלצול לפני מענה</string>
+    <string name="local_voicemail_ring_delay_summary">%s. בחר השהיה קצרה יותר ממגבלת הזמן של הספק לשיחות שלא נענו.</string>
+    <string name="local_voicemail_save_pending">לא ניתן היה להוסיף את הדואר הקולי לתיבת הדואר הנכנס. ההקלטה נשמרת לניסיון חוזר.</string>
+    <string name="local_voicemail_max_duration_title">משך הקלטה מרבי</string>
+    <string name="local_voicemail_filter_title">הגב לשיחות מ</string>
+    <string name="local_voicemail_greeting_title">פתיח לתא הקולי</string>
+    <string name="local_voicemail_greeting_summary">השמע ברכת פתיחה למתקשרים</string>
+    <string name="local_voicemail_greeting_play">תצוגה מקדימה של הברכה ברירת המחדל</string>
+    <string name="local_voicemail_greeting_record">הקלט ברכה מותאמת אישית</string>
+    <string name="local_voicemail_greeting_reset">אפס לברכה ברירת המחדל</string>
+    <string name="local_voicemail_greeting_recorded_toast">הברכה המותאמת נשמרה</string>
+    <string name="local_voicemail_send_to_voicemail">"העברה לתא הקולי"</string>
+    <string name="local_voicemail_recording_notification_title">מקליט דואר קולי מקומי</string>
+    <string name="local_voicemail_recording_notification_text">המתקשר משאיר הודעה</string>
+    <string name="local_voicemail_notification_channel_name">דואר קולי מקומי</string>
+    <string name="local_voicemail_pick_up">הרם</string>
+    <string name="local_voicemail_ending_call">מסיים שיחת דואר קולי</string>
+    <string name="local_voicemail_playing_greeting">מנגן ברכת דואר קולי</string>
+    <string name="local_voicemail_failed">הדואר הקולי המקומי לא הצליח לגשת לשמע השיחה</string>
+    <string name="local_voicemail_unsupported">דואר קולי מקומי דורש שמע שיחה סלולרית נתמך והרשאת מיקרופון. בטל את הנעילה של הטלפון כדי להגדיר אותו.</string>
+    <string name="local_voicemail_greeting_recording">מקליט ברכה…</string>
+    <string name="local_voicemail_greeting_recording_body">אמור את הברכה שלך, ואז שמור אותה. ההקלטה נעצרת אחרי 30 שניות. נוסף צפצוף למתקשרים.</string>
+    <string name="local_voicemail_greeting_record_failed">לא ניתן להקליט את הברכה שלך</string>
+    <string name="local_voicemail_greeting_save">שמור ברכה</string>
+    <string name="local_voicemail_greeting_reset_done">ברכת ברירת המחדל שוחזרה</string>
+</resources>

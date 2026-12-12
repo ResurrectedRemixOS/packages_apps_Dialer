@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Andre indstillinger"</string>
+    <string name="call_recording_autostart_title">Start automatisk optagelse af opkald</string>
+    <string name="call_recording_autostart_mode_title">Automatisk optagelsestilstand</string>
+    <string name="call_recording_autostart_mode_summary">%s. Indstillinger pr. kontakt har forrang.</string>
+    <string name="call_recording_autostart_mode_all">Alle opkald</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Gemte kontakter</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Ukendte numre (ikke gemt)</string>
+    <string name="disable_proximity_sensor_title">Deaktiver nærhedssensor</string>
+    <string name="disable_proximity_sensor_summary">Sluk ikke for berøringsskærmen og displayet under opkald baseret på nærhedssensoren</string>
+    <string name="auto_answer_external_audio_title">Besvar automatisk ved ekstern lyd</string>
+    <string name="auto_answer_external_audio_summary">Besvar indgående opkald automatisk, når Bluetooth-, kablet- eller USB-lyd er tilsluttet</string>
+    <string name="smart_category_title">"Andre valgmuligheder"</string>
+    <string name="smart_mute_title">Smart lydløs</string>
+    <string name="smart_mute_summary">Gør det indgående opkald lydløst ved at vende enheden</string>
+    <string name="fullscreen_caller_photo_title">Fullscreen photo</string>
+    <string name="fullscreen_caller_photo_summary">Display full-screen photo for incoming and outgoing calls</string>
+    <string name="hide_call_status_bar_title">Skjul statusbjælke på opkaldsskærmen</string>
+    <string name="hide_call_status_bar_summary">Slå fra for at beholde statusbjælken synlig under opkald</string>
+    <string name="enable_post_call_title">Snackbar efter opkald</string>
+    <string name="enable_post_call_summary">Aktiver notifikationer efter opkald nederst på skærmen</string>
+</resources>

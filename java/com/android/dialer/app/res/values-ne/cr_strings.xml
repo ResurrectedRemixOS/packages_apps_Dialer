@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"अन्य सेटिङ"</string>
+    <string name="call_recording_autostart_title">स्वतः कल रेकर्डिङ सुरु गर्नुहोस्</string>
+    <string name="call_recording_autostart_mode_title">स्वतः रेकर्डिङ मोड</string>
+    <string name="call_recording_autostart_mode_summary">%s। प्रति सम्पर्क सेटिङ्सलाई प्राथमिकता दिइन्छ।</string>
+    <string name="call_recording_autostart_mode_all">सबै कलहरू</string>
+    <string name="call_recording_autostart_mode_saved_contacts">सेभ गरिएका सम्पर्कहरू</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">अज्ञात नम्बरहरू (सेभ नगरिएका)</string>
+    <string name="disable_proximity_sensor_title">नजिकताको सेन्सर निष्क्रिय गर्नुहोस्</string>
+    <string name="disable_proximity_sensor_summary">नजिकता सेन्सरका आधारमा कलका बेला टचस्क्रिन र डिस्प्ले बन्द नगर्नुहोस्</string>
+    <string name="auto_answer_external_audio_title">बाहिरी अडियोमा स्वतः उत्तर दिनुहोस्</string>
+    <string name="auto_answer_external_audio_summary">ब्लुटुथ, तार वा USB अडियो जडान हुँदा आउने कलहरूमा स्वतः उत्तर दिनुहोस्</string>
+    <string name="smart_category_title">"अन्य विकल्पहरू"</string>
+    <string name="smart_mute_title">स्मार्ट म्यूट</string>
+    <string name="smart_mute_summary">फोन घुमाएर इनकमिङ कल म्युट गर्नुहोस्</string>
+    <string name="fullscreen_caller_photo_title">पूर्ण स्क्रिन कलर</string>
+    <string name="fullscreen_caller_photo_summary">फुल-स्क्रिन कलरको फोटो वा अवतार प्रयोग गर्नुहोस्। बन्द गर्नुभयो भने कल गर्नेको नाम र नम्बरभन्दा माथि गोलाकार अवतार देखिनेछ।</string>
+    <string name="hide_call_status_bar_title">कल स्क्रिनमा स्थिति पट्टी लुकाउनुहोस्</string>
+    <string name="hide_call_status_bar_summary">कलको समयमा स्थिति पट्टी देखिरहन बन्द गर्नुहोस्</string>
+    <string name="enable_post_call_title">कल पछिको स्न्याकबार</string>
+    <string name="enable_post_call_summary">स्क्रिनको तलतिर कल पछिका सूचनाहरू सक्षम गर्नुहोस्</string>
+</resources>

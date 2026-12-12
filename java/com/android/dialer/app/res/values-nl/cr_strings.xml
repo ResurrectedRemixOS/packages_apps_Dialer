@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Overige instellingen"</string>
+    <string name="call_recording_autostart_title">Gespreksopname automatisch starten</string>
+    <string name="call_recording_autostart_mode_title">Modus automatische opname</string>
+    <string name="call_recording_autostart_mode_summary">%s. Instellingen per contact hebben voorrang.</string>
+    <string name="call_recording_autostart_mode_all">Alle oproepen</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Opgeslagen contacten</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Onbekende nummers (niet opgeslagen)</string>
+    <string name="disable_proximity_sensor_title">Nabijheidssensor uitschakelen</string>
+    <string name="disable_proximity_sensor_summary">Schakel touchscreen en scherm tijdens gesprek niet uit op basis van nabijheidssensor</string>
+    <string name="auto_answer_external_audio_title">Automatisch beantwoorden via externe audio</string>
+    <string name="auto_answer_external_audio_summary">Inkomende gesprekken automatisch beantwoorden wanneer Bluetooth-, bekabelde of USB-audio is aangesloten</string>
+    <string name="smart_category_title">"Andere opties"</string>
+    <string name="smart_mute_title">Slim dempen</string>
+    <string name="smart_mute_summary">Demp inkomende oproep door het apparaat om te keren</string>
+    <string name="fullscreen_caller_photo_title">Foto op volledig scherm</string>
+    <string name="fullscreen_caller_photo_summary">Toon foto op volledig scherm voor inkomende en uitgaande oproepen</string>
+    <string name="hide_call_status_bar_title">Statusbalk verbergen op belscherm</string>
+    <string name="hide_call_status_bar_summary">Uitschakelen om de statusbalk tijdens gesprekken zichtbaar te houden</string>
+    <string name="enable_post_call_title">Notificaties na de oproep</string>
+    <string name="enable_post_call_summary">Notificaties na het gesprek toestaan aan de onderkant van het scherm</string>
+</resources>

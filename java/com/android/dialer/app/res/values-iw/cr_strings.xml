@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"הגדרות אחרות"</string>
+    <string name="call_recording_autostart_title">הקלטת שיחות אוטומטית בהפעלה</string>
+    <string name="call_recording_autostart_mode_title">מצב הקלטה אוטומטי</string>
+    <string name="call_recording_autostart_mode_summary">%s. הגדרות לכל איש קשר גוברות.</string>
+    <string name="call_recording_autostart_mode_all">כל השיחות</string>
+    <string name="call_recording_autostart_mode_saved_contacts">אנשי קשר שמורים</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">מספרים לא ידועים (לא שמורים)</string>
+    <string name="disable_proximity_sensor_title">ביטול חיישן קרבה</string>
+    <string name="disable_proximity_sensor_summary">אל תכבה את המסך ומסך המגע בזמן שיחה על בסיס חיישן קרבה</string>
+    <string name="auto_answer_external_audio_title">מענה אוטומטי באודיו חיצוני</string>
+    <string name="auto_answer_external_audio_summary">מענה אוטומטי לשיחות נכנסות כאשר מחובר שמע Bluetooth, חוטי או USB</string>
+    <string name="smart_category_title">"אפשרויות נוספות"</string>
+    <string name="smart_mute_title">השתקה חכמה</string>
+    <string name="smart_mute_summary">השתק שיחה נכנסת בהיפוך הטלפון</string>
+    <string name="fullscreen_caller_photo_title">תמונה במסך מלא</string>
+    <string name="fullscreen_caller_photo_summary">להציג תמונה במסך מלא בשיחות נכנסות ויוצאות</string>
+    <string name="hide_call_status_bar_title">הסתר שורת סטטוס במסך השיחה</string>
+    <string name="hide_call_status_bar_summary">כבה כדי להשאיר את שורת הסטטוס גלויה במהלך שיחות</string>
+    <string name="enable_post_call_title">פעולה אחרי השיחה</string>
+    <string name="enable_post_call_summary">אפשר הודעות אחרי השיחה בתחתית המסך</string>
+</resources>

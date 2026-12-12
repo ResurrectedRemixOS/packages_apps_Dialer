@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"การตั้งค่าอื่นๆ"</string>
+    <string name="call_recording_autostart_title">เริ่มบันทึกการโทรอัตโนมัติ</string>
+    <string name="call_recording_autostart_mode_title">โหมดการบันทึกอัตโนมัติ</string>
+    <string name="call_recording_autostart_mode_summary">%s การตั้งค่าแต่ละผู้ติดต่อมีความสำคัญกว่า</string>
+    <string name="call_recording_autostart_mode_all">การใช้สายทั้งหมด</string>
+    <string name="call_recording_autostart_mode_saved_contacts">ผู้ติดต่อที่บันทึกไว้</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">หมายเลขที่ไม่รู้จัก (ไม่ได้บันทึก)</string>
+    <string name="disable_proximity_sensor_title">ปิดเซ็นเซอร์ความใกล้ชิด</string>
+    <string name="disable_proximity_sensor_summary">ไม่ปิดหน้าจอสัมผัสและจอแสดงผลระหว่างสายตามเซ็นเซอร์ความใกล้ชิด</string>
+    <string name="auto_answer_external_audio_title">รับสายอัตโนมัติเมื่อใช้เสียงภายนอก</string>
+    <string name="auto_answer_external_audio_summary">รับสายเรียกเข้าอัตโนมัติเมื่อเชื่อมต่อเสียงบลูทูธ สาย หรือ USB</string>
+    <string name="smart_category_title">"ตัวเลือกอื่นๆ"</string>
+    <string name="smart_mute_title">ปิดเสียงอัจฉริยะ</string>
+    <string name="smart_mute_summary">ปิดเสียงสายเรียกเข้าด้วยการพลิกเครื่อง</string>
+    <string name="fullscreen_caller_photo_title">ผู้โทรแบบเต็มหน้าจอ</string>
+    <string name="fullscreen_caller_photo_summary">ใช้รูปผู้โทรหรืออวาตาร์แบบเต็มหน้าจอ ปิดเพื่อแสดงอวาตาร์กลมเหนือชื่อและหมายเลขผู้โทร</string>
+    <string name="hide_call_status_bar_title">ซ่อนแถบสถานะบนหน้าจอสาย</string>
+    <string name="hide_call_status_bar_summary">ปิดเพื่อให้แถบสถานะแสดงอยู่ระหว่างการโทร</string>
+    <string name="enable_post_call_title">แถบแจ้งเตือนหลังสาย</string>
+    <string name="enable_post_call_summary">เปิดการแจ้งเตือนหลังสายที่ด้านล่างของหน้าจอ</string>
+</resources>

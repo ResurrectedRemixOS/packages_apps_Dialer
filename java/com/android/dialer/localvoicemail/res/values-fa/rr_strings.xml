@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>۱۰ ثانیه (پیش‌فرض)</item>
+        <item>"۱۵ ثانیه"</item>
+        <item>۲۰ ثانیه</item>
+        <item>"۳۰ ثانیه"</item>
+        <item>۴۵ ثانیه</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"۳۰ ثانیه"</item>
+        <item>۶۰ ثانیه (پیش‌فرض)</item>
+        <item>۹۰ ثانیه</item>
+        <item>۱۲۰ ثانیه</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>همه تماس‌های ورودی</item>
+        <item>فقط مخاطبین ذخیره‌شده</item>
+        <item>فقط شماره‌های ناشناس</item>
+    </string-array>
+    <string name="local_voicemail_title">پیام‌گیر محلی</string>
+    <string name="local_voicemail_summary">تماس‌های ورودی را بدون خدمات اپراتور، به‌صورت محلی روی دستگاه پاسخ دهد</string>
+    <string name="local_voicemail_enable_title">فعال‌سازی پیام‌گیر روی دستگاه</string>
+    <string name="local_voicemail_enable_summary">پس از تأخیر، به‌طور خودکار به تماس‌های ورودی پاسخ می‌دهد و پیام تماس‌گیرنده را مستقیم در حافظه ضبط می‌کند</string>
+    <string name="local_voicemail_ring_delay_title">تأخیر زنگ قبل از پاسخ</string>
+    <string name="local_voicemail_ring_delay_summary">%s. تأخیری کوتاه‌تر از مهلت پاسخ‌نگرفتن تماس اپراتور خود انتخاب کنید.</string>
+    <string name="local_voicemail_save_pending">پیام‌گیر به صندوق ورودی شما اضافه نشد. ضبط برای تلاش دوباره نگه داشته شد.</string>
+    <string name="local_voicemail_max_duration_title">حداکثر مدت ضبط</string>
+    <string name="local_voicemail_filter_title">پاسخ به تماس‌ها از</string>
+    <string name="local_voicemail_greeting_title">خوشامدگویی پست صوتی</string>
+    <string name="local_voicemail_greeting_summary">پخش پیام خوشامد به تماس‌گیرندگان</string>
+    <string name="local_voicemail_greeting_play">پیش‌نمایش پیام خوشامد پیش‌فرض</string>
+    <string name="local_voicemail_greeting_record">ضبط پیام خوشامد سفارشی</string>
+    <string name="local_voicemail_greeting_reset">بازگشت به پیام خوشامد پیش‌فرض</string>
+    <string name="local_voicemail_greeting_recorded_toast">پیام خوشامد سفارشی ذخیره شد</string>
+    <string name="local_voicemail_send_to_voicemail">"ارسال به «پست صوتی»"</string>
+    <string name="local_voicemail_recording_notification_title">در حال ضبط پیام‌گیر محلی</string>
+    <string name="local_voicemail_recording_notification_text">تماس‌گیرنده در حال گذاشتن پیام است</string>
+    <string name="local_voicemail_notification_channel_name">پیام‌گیر محلی</string>
+    <string name="local_voicemail_pick_up">برداشتن</string>
+    <string name="local_voicemail_ending_call">در حال پایان دادن به تماس پیام‌گیر</string>
+    <string name="local_voicemail_playing_greeting">در حال پخش پیام خوشامد پیام‌گیر</string>
+    <string name="local_voicemail_failed">پیام‌گیر محلی به صدای تماس دسترسی نداشت</string>
+    <string name="local_voicemail_unsupported">پیام‌گیر محلی به صدای تماس سلولی پشتیبانی‌شده و اجازه میکروفون نیاز دارد. برای تنظیم آن قفل گوشی را باز کنید.</string>
+    <string name="local_voicemail_greeting_recording">در حال ضبط پیام خوشامد…</string>
+    <string name="local_voicemail_greeting_recording_body">پیام خوشامد خود را بگویید و سپس ذخیره کنید. ضبط پس از ۳۰ ثانیه متوقف می‌شود. برای تماس‌گیرندگان بوق اضافه می‌شود.</string>
+    <string name="local_voicemail_greeting_record_failed">پیام خوشامد ضبط نشد</string>
+    <string name="local_voicemail_greeting_save">ذخیره پیام خوشامد</string>
+    <string name="local_voicemail_greeting_reset_done">پیام خوشامد پیش‌فرض بازگردانده شد</string>
+</resources>

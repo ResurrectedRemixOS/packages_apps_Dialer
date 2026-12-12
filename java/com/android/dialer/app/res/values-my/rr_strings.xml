@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">ခေါ်ဆိုသူ မျက်နှာပြင် ပုံစံ</string>
+    <string name="caller_screen_style_fullscreen">"ဖန်သားပြင်အပြည့်"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS ပုံစံ</string>
+    <string name="rounded_call_screen_controls_title">ခေါ်ဆိုမှုမျက်နှာပြင် ထိန်းချုပ်မှု UI</string>
+    <string name="rounded_call_screen_controls_summary">ခေါ်ဆိုသူမျက်နှာပြင် ပုံစံမည်သည့်အရာနှင့်မဆို အဝိုင်းထောင့်ထိန်းချုပ်မှုများနှင့် ကီးပက်ကို သုံးပါ။</string>
+    <string name="caller_name_announcement_title">ခေါ်ဆိုသူအမည် ကြေညာခြင်း</string>
+    <string name="caller_name_announcement_summary">ဝင်လာသော ခေါ်ဆိုသူအမည်များကို အသံထွက်ပြောပါ။ အသံတိတ်၊ တုန်ခါမှုနှင့် မနှောင့်ယှက်ရ မုဒ်များကို လေးစားပါသည်။</string>
+    <string name="caller_name_announcement_use_contact_name_title">သိမ်းထားသော အဆက်အသွယ်အမည်ကို သုံးရန်</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ကွန်ရက်မှ ပေးသော ခေါ်ဆိုသူအမည်အစား အဆက်အသွယ်တွင် သိမ်းထားသော အမည်ကို ကြေညာပါ။</string>
+    <string name="caller_announcement_incoming">%1$s ထံမှ ဝင်လာသော ခေါ်ဆိုမှု</string>
+    <string name="caller_announcement_unknown">မသိသော ခေါ်ဆိုသူထံမှ ဝင်လာသော ခေါ်ဆိုမှု</string>
+    <string name="caller_announcement_private">ကိုယ်ရေးလျှို့ဝှက်သော ခေါ်ဆိုသူထံမှ ဝင်လာသော ခေါ်ဆိုမှု</string>
+    <string name="call_history_backup_title">ခေါ်ဆိုမှတ်တမ်း အရန်သိမ်းခြင်း</string>
+    <string name="call_history_backup_summary">အဆက်အသွယ်များကို မပြောင်းလဲဘဲ ခေါ်ဆိုမှတ်တမ်းကို တင်သွင်းရန် သို့မဟုတ် ထုတ်ယူရန်</string>
+    <string name="export_call_history_title">ခေါ်ဆိုမှတ်တမ်းကို ထုတ်ယူရန်</string>
+    <string name="export_call_history_summary">လတ်တလော ခေါ်ဆိုမှုများကို JSON အရန်ဖိုင်သို့ သိမ်းရန်</string>
+    <string name="import_call_history_title">ခေါ်ဆိုမှတ်တမ်းကို တင်သွင်းရန်</string>
+    <string name="import_call_history_summary">အဆက်အသွယ်မဖန်တီးဘဲ JSON အရန်ဖိုင်မှ ခေါ်ဆိုမှုများကို ပြန်ယူရန်</string>
+    <string name="call_history_permission_required">ခေါ်ဆိုမှတ်တမ်း ခွင့်ပြုချက် လိုအပ်သည်</string>
+    <string name="call_history_export_complete">ခေါ်ဆိုမှတ်တမ်းကို ထုတ်ယူပြီးပါပြီ</string>
+    <string name="call_history_export_failed">ခေါ်ဆိုမှတ်တမ်းကို ထုတ်ယူ၍ မရပါ</string>
+    <string name="call_history_import_complete">ခေါ်ဆိုမှု %1$d ခုကို တင်သွင်းပြီးပါပြီ</string>
+    <string name="call_history_import_failed">ခေါ်ဆိုမှတ်တမ်းကို တင်သွင်း၍ မရပါ</string>
+    <string name="compact_floating_bar_title">ကွက်လပ်ကျစ်သော မျောနေသော လမ်းညွှန်ဘား</string>
+    <string name="compact_floating_bar_summary">မျောနေသော လမ်းညွှန်ဘားတွင် အိုင်ကွန်များသာ ပြရန်</string>
+    <string name="hidden_nav_items_title">လမ်းညွှန်ဘား အိုင်ကွန်များကို ဝှက်ရန်</string>
+    <string name="hidden_nav_items_summary">လမ်းညွှန်ဘားမှ ဝှက်ရန် အိုင်ကွန် ၂ ခုအထိ ရွေးပါ</string>
+    <string name="hidden_nav_items_max_limit_toast">အများဆုံး အိုင်ကွန် ၂ ခုသာ ဝှက်နိုင်ပါသည်</string>
+    <string name="hide_keyboard_on_scroll_title">ဆွဲတင်စဉ် ကီးဘုတ်ကို ဝှက်ရန်</string>
+    <string name="hide_keyboard_on_scroll_summary">ရလဒ်များကို ကြည့်စဉ် ရှာဖွေရေးကီးဘုတ်ကို အလိုအလျောက် ဝှက်ပါ</string>
+    <string name="group_contacts_by_name_title">အမည်အလိုက် အဆက်အသွယ်များကို အုပ်စုဖွဲ့ရန်</string>
+    <string name="group_contacts_by_name_summary">တူညီသောအမည်ရှိ အဆက်အသွယ်များကို ဖုန်းနံပါတ်အားလုံးနှင့်အတူ တစ်ခုတည်းပြရန်</string>
+</resources>

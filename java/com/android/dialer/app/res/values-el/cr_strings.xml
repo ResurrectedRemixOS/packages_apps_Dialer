@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Άλλες ρυθμίσεις"</string>
+    <string name="call_recording_autostart_title">Αυτόματη καταγραφή κλήσεων</string>
+    <string name="call_recording_autostart_mode_title">Λειτουργία αυτόματης εγγραφής</string>
+    <string name="call_recording_autostart_mode_summary">%s. Οι ρυθμίσεις ανά επαφή έχουν προτεραιότητα.</string>
+    <string name="call_recording_autostart_mode_all">Όλες οι κλήσεις</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Αποθηκευμένες επαφές</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Άγνωστοι αριθμοί (μη αποθηκευμένοι)</string>
+    <string name="disable_proximity_sensor_title">Απενεργοποίηση αισθητήρα εγγύτητας</string>
+    <string name="disable_proximity_sensor_summary">Διατήρηση αφής και οθόνης κατά την κλήση με βάση τον αισθητήρα εγγύτητας</string>
+    <string name="auto_answer_external_audio_title">Αυτόματη απάντηση σε εξωτερικό ήχο</string>
+    <string name="auto_answer_external_audio_summary">Αυτόματη απάντηση σε εισερχόμενες κλήσεις όταν είναι συνδεδεμένος ήχος Bluetooth, με καλώδιο ή USB</string>
+    <string name="smart_category_title">"Άλλες επιλογές"</string>
+    <string name="smart_mute_title">Έξυπνη σίγαση</string>
+    <string name="smart_mute_summary">Σιγήστε την εισερχόμενη κλήση αναποδογυρίζοντας την συσκευή σας</string>
+    <string name="fullscreen_caller_photo_title">Φωτογραφία πλήρους οθόνης</string>
+    <string name="fullscreen_caller_photo_summary">Εμφάνιση φωτογραφίας του συνομιλητή σε πλήρη οθόνης στις εισερχόμενες και εξερχόμενες κλήσεις</string>
+    <string name="hide_call_status_bar_title">Απόκρυψη γραμμής κατάστασης στην οθόνη κλήσης</string>
+    <string name="hide_call_status_bar_summary">Απενεργοποιήστε για να παραμένει ορατή η γραμμή κατάστασης κατά τις κλήσεις</string>
+    <string name="enable_post_call_title">Μπάρα snack μετά την κλήση</string>
+    <string name="enable_post_call_summary">Ενεργοποίηση ειδοποιήσεων στο κάτω μέρος της οθόνης μετά την κλήση</string>
+</resources>

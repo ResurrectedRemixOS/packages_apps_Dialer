@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Чалуучунун экранынын стили</string>
+    <string name="caller_screen_style_fullscreen">"Толук экран"</string>
+    <string name="caller_screen_style_cookie">Печенье</string>
+    <string name="caller_screen_style_hyperos">HyperOS стили</string>
+    <string name="rounded_call_screen_controls_title">Чалуу экранынын башкаруу интерфейси</string>
+    <string name="rounded_call_screen_controls_summary">Каалаган чалуучунун экран стили менен тегерек баскычтарды жана сандык клавиатураны колдонуңуз.</string>
+    <string name="caller_name_announcement_title">Чалуучунун атын айтуу</string>
+    <string name="caller_name_announcement_summary">Кирүүчү чалуучулардын атын үн менен айтуу. Үнсүз, дирилдөө жана Тынчымды алба режимдери сакталат.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Сакталган контакт атын колдонуу</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Тармак берген чалуучунун ордуна «Контакттар» ичинде сакталган атты айтуу.</string>
+    <string name="caller_announcement_incoming">%1$s тарабынан кирүүчү чалуу</string>
+    <string name="caller_announcement_unknown">Белгисиз чалуучудан кирүүчү чалуу</string>
+    <string name="caller_announcement_private">Жабык номерден кирүүчү чалуу</string>
+    <string name="call_history_backup_title">Чалуулар тарыхынын камдык көчүрмөсү</string>
+    <string name="call_history_backup_summary">Контакттарды өзгөртпөй, чалуулар тарыхын импорттоо же экспорттоо</string>
+    <string name="export_call_history_title">Чалуулар тарыхын экспорттоо</string>
+    <string name="export_call_history_summary">Акыркы чалууларды JSON камдык файлына сактоо</string>
+    <string name="import_call_history_title">Чалуулар тарыхын импорттоо</string>
+    <string name="import_call_history_summary">Контакттарды түзбөй, JSON камдык көчүрмөсүнөн чалууларды калыбына келтирүү</string>
+    <string name="call_history_permission_required">Чалуулар журналына уруксат керек</string>
+    <string name="call_history_export_complete">Чалуулар тарыхы экспорттолду</string>
+    <string name="call_history_export_failed">Чалуулар тарыхын экспорттоо мүмкүн болгон жок</string>
+    <string name="call_history_import_complete">%1$d чалуу импорттолду</string>
+    <string name="call_history_import_failed">Чалуулар тарыхын импорттоо мүмкүн болгон жок</string>
+    <string name="compact_floating_bar_title">Ыкчам калкыма чабыттоо тилкеси</string>
+    <string name="compact_floating_bar_summary">Калкыма чабыттоо тилкесинде гана сүрөтчөлөр көрсөтүлсүн</string>
+    <string name="hidden_nav_items_title">Чабыттоо тилкесинин сүрөтчөлөрүн жашыруу</string>
+    <string name="hidden_nav_items_summary">Чабыттоо тилкесинен жашыруу үчүн 2гә чейин сүрөтчөнү тандаңыз</string>
+    <string name="hidden_nav_items_max_limit_toast">Көпкө дегенде 2 сүрөтчөнү жашырууга болот</string>
+    <string name="hide_keyboard_on_scroll_title">Сыдырганда клавиатураны жашыруу</string>
+    <string name="hide_keyboard_on_scroll_summary">Натыйжаларды карап жатканда издөө клавиатурасы автоматтык түрдө жашырылсын</string>
+    <string name="group_contacts_by_name_title">Контакттарды аты боюнча топтоо</string>
+    <string name="group_contacts_by_name_summary">Бир аттагы контакттар бардык телефон номерлери менен бирге чогуу көрсөтүлсүн</string>
+</resources>

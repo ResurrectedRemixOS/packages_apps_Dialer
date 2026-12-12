@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">କଲର ସ୍କ୍ରିନ ଷ୍ଟାଇଲ</string>
+    <string name="caller_screen_style_fullscreen">"ପୂର୍ଣ୍ଣସ୍କ୍ରିନ"</string>
+    <string name="caller_screen_style_cookie">କୁକି</string>
+    <string name="caller_screen_style_hyperos">HyperOS ଷ୍ଟାଇଲ</string>
+    <string name="rounded_call_screen_controls_title">କଲ ସ୍କ୍ରିନ କଣ୍ଟ୍ରୋଲ UI</string>
+    <string name="rounded_call_screen_controls_summary">ଯେକୌଣସି କଲର ସ୍କ୍ରିନ ଷ୍ଟାଇଲ ସହିତ ଗୋଲାକାର କଣ୍ଟ୍ରୋଲ ଏବଂ କିପ୍ୟାଡ ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="caller_name_announcement_title">କଲରଙ୍କ ନାମ ଘୋଷଣା</string>
+    <string name="caller_name_announcement_summary">ଆସୁଥିବା କଲରଙ୍କ ନାମ ଜୋରରେ ଘୋଷଣା କରନ୍ତୁ। ସାଇଲେଣ୍ଟ, ଭାଇବ୍ରେଟ ଏବଂ ବିରକ୍ତ କରନ୍ତୁ ନାହିଁ ମୋଡ ମାନ୍ୟ କରାଯିବ।</string>
+    <string name="caller_name_announcement_use_contact_name_title">ସଂରକ୍ଷିତ କଣ୍ଟାକ୍ଟ ନାମ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ନେଟୱର୍କ ଦେଇଥିବା କଲରଙ୍କ ନାମ ବଦଳରେ କଣ୍ଟାକ୍ଟରେ ସଂରକ୍ଷିତ ନାମ ଘୋଷଣା କରନ୍ତୁ।</string>
+    <string name="caller_announcement_incoming">%1$s ଙ୍କ ପାଖରୁ ଆସୁଥିବା କଲ</string>
+    <string name="caller_announcement_unknown">ଅଜଣା କଲରଙ୍କ ପାଖରୁ ଆସୁଥିବା କଲ</string>
+    <string name="caller_announcement_private">ଗୋପନୀୟ କଲରଙ୍କ ପାଖରୁ ଆସୁଥିବା କଲ</string>
+    <string name="call_history_backup_title">କଲ ଇତିହାସ ବ୍ୟାକଅପ</string>
+    <string name="call_history_backup_summary">କଣ୍ଟାକ୍ଟ ନ ବଦଳାଇ କଲ ଇତିହାସ ଆମଦାନି ବା ରପ୍ତାନି କରନ୍ତୁ</string>
+    <string name="export_call_history_title">କଲ ଇତିହାସ ରପ୍ତାନି କରନ୍ତୁ</string>
+    <string name="export_call_history_summary">ଆପଣଙ୍କ ସାମ୍ପ୍ରତିକ କଲଗୁଡ଼ିକୁ JSON ବ୍ୟାକଅପ ଫାଇଲରେ ସଂରକ୍ଷଣ କରନ୍ତୁ</string>
+    <string name="import_call_history_title">କଲ ଇତିହାସ ଆମଦାନି କରନ୍ତୁ</string>
+    <string name="import_call_history_summary">କଣ୍ଟାକ୍ଟ ତିଆରି ନ କରି JSON ବ୍ୟାକଅପରୁ କଲ ପୁନଃସ୍ଥାପନ କରନ୍ତୁ</string>
+    <string name="call_history_permission_required">କଲ ଲଗ ଅନୁମତି ଆବଶ୍ୟକ</string>
+    <string name="call_history_export_complete">କଲ ଇତିହାସ ରପ୍ତାନି ହୋଇଛି</string>
+    <string name="call_history_export_failed">କଲ ଇତିହାସ ରପ୍ତାନି କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="call_history_import_complete">%1$d ଟି କଲ ଆମଦାନି ହୋଇଛି</string>
+    <string name="call_history_import_failed">କଲ ଇତିହାସ ଆମଦାନି କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="compact_floating_bar_title">କମ୍ପାକ୍ଟ ଫ୍ଲୋଟିଂ ନାଭିଗେସନ ବାର</string>
+    <string name="compact_floating_bar_summary">ଫ୍ଲୋଟିଂ ନାଭିଗେସନ ବାରରେ କେବଳ ଆଇକନ ଦେଖାନ୍ତୁ</string>
+    <string name="hidden_nav_items_title">ନାଭିଗେସନ ବାର ଆଇକନ ଲୁଚାନ୍ତୁ</string>
+    <string name="hidden_nav_items_summary">ନାଭିଗେସନ ବାରରୁ ସର୍ବାଧିକ 2ଟି ଆଇକନ ଲୁଚାଇବାକୁ ବାଛନ୍ତୁ</string>
+    <string name="hidden_nav_items_max_limit_toast">ଆପଣ ସର୍ବାଧିକ 2ଟି ଆଇକନ ଲୁଚାଇପାରିବେ</string>
+    <string name="hide_keyboard_on_scroll_title">ସ୍କ୍ରୋଲ କରିବାବେଳେ କିପ୍ୟାଡ ଲୁଚାନ୍ତୁ</string>
+    <string name="hide_keyboard_on_scroll_summary">ଫଳାଫଳ ଦେଖିବାବେଳେ ସର୍ଚ୍ଚ କିବୋର୍ଡ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଲୁଚାନ୍ତୁ</string>
+    <string name="group_contacts_by_name_title">ନାମ ଅନୁସାରେ କଣ୍ଟାକ୍ଟ ଗ୍ରୁପ କରନ୍ତୁ</string>
+    <string name="group_contacts_by_name_summary">ଏକ ନାମର କଣ୍ଟାକ୍ଟ ସମସ୍ତ ଫୋନ ନମ୍ବର ସହିତ ଏକାଠି ଦେଖାନ୍ତୁ</string>
+</resources>

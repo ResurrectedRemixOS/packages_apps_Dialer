@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ਹੋਰ ਸੈਟਿੰਗਾਂ"</string>
+    <string name="call_recording_autostart_title">ਕਾਲ ਰਿਕਾਰਡਿੰਗ ਆਪਣੇ ਆਪ ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="call_recording_autostart_mode_title">ਆਟੋ ਰਿਕਾਰਡਿੰਗ ਮੋਡ</string>
+    <string name="call_recording_autostart_mode_summary">%s. ਪ੍ਰਤੀ-ਸੰਪਰਕ ਸੈਟਿੰਗਾਂ ਨੂੰ ਪਹਿਲ ਮਿਲਦੀ ਹੈ।</string>
+    <string name="call_recording_autostart_mode_all">All calls</string>
+    <string name="call_recording_autostart_mode_saved_contacts">ਸੇਵ ਕੀਤੇ ਸੰਪਰਕ</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">ਅਣਜਾਣ ਨੰਬਰ (ਸੇਵ ਨਹੀਂ)</string>
+    <string name="disable_proximity_sensor_title">ਪ੍ਰੌਕਸੀਮਿਟੀ ਸੈਂਸਰ ਬੰਦ ਕਰੋ</string>
+    <string name="disable_proximity_sensor_summary">ਪ੍ਰੌਕਸੀਮਿਟੀ ਸੈਂਸਰ ਦੇ ਆਧਾਰ \'ਤੇ ਕਾਲ ਦੌਰਾਨ ਟੱਚਸਕ੍ਰੀਨ ਅਤੇ ਡਿਸਪਲੇ ਬੰਦ ਨਾ ਕਰੋ</string>
+    <string name="auto_answer_external_audio_title">ਬਾਹਰੀ ਆਡੀਓ \'ਤੇ ਆਪਣੇ ਆਪ ਜਵਾਬ ਦਿਓ</string>
+    <string name="auto_answer_external_audio_summary">ਬਲੂਟੁੱਥ, ਵਾਇਰਡ ਜਾਂ USB ਆਡੀਓ ਜੁੜਨ \'ਤੇ ਆਉਣ ਵਾਲੀਆਂ ਕਾਲਾਂ ਦਾ ਆਪਣੇ ਆਪ ਜਵਾਬ ਦਿਓ</string>
+    <string name="smart_category_title">"ਹੋਰ ਚੋਣਾਂ"</string>
+    <string name="smart_mute_title">ਸਮਾਰਟ ਮਿਊਟ</string>
+    <string name="smart_mute_summary">ਡਿਵਾਈਸ ਨੂੰ ਪਲਟ ਕੇ ਆਉਣ ਵਾਲੀ ਕਾਲ ਮਿਊਟ ਕਰੋ</string>
+    <string name="fullscreen_caller_photo_title">ਫੁੱਲ ਸਕ੍ਰੀਨ ਕਾਲਰ</string>
+    <string name="fullscreen_caller_photo_summary">ਫੁੱਲ-ਸਕ੍ਰੀਨ ਕਾਲਰ ਫੋਟੋ ਜਾਂ ਅਵਤਾਰ ਵਰਤੋ। ਬੰਦ ਕਰਨ \'ਤੇ ਕਾਲਰ ਨਾਮ ਤੇ ਨੰਬਰ ਦੇ ਉੱਪਰ ਗੋਲ ਅਵਤਾਰ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="hide_call_status_bar_title">ਕਾਲ ਸਕ੍ਰੀਨ \'ਤੇ ਸਥਿਤੀ ਪੱਟੀ ਲੁਕਾਓ</string>
+    <string name="hide_call_status_bar_summary">ਕਾਲਾਂ ਦੌਰਾਨ ਸਥਿਤੀ ਪੱਟੀ ਦਿਖਾਈ ਦੇਣ ਲਈ ਬੰਦ ਕਰੋ</string>
+    <string name="enable_post_call_title">ਕਾਲ ਤੋਂ ਬਾਅਦ ਸਨੈਕਬਾਰ</string>
+    <string name="enable_post_call_summary">ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਕਾਲ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਸੂਚਨਾਵਾਂ ਚਾਲੂ ਕਰੋ</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Іншыя налады"</string>
+    <string name="call_recording_autostart_title">Аўтаматычны запіс размовы</string>
+    <string name="call_recording_autostart_mode_title">Рэжым аўтазапісу</string>
+    <string name="call_recording_autostart_mode_summary">%s. Налады для асобных кантактаў маюць прыярытэт.</string>
+    <string name="call_recording_autostart_mode_all">Усе выклікі</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Захаваныя кантакты</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Невядомыя нумары (не захаваныя)</string>
+    <string name="disable_proximity_sensor_title">Адключыць датчык набліжэння</string>
+    <string name="disable_proximity_sensor_summary">Не выключаць сэнсарны экран і дысплэй падчас выкліку на аснове датчыка набліжэння</string>
+    <string name="auto_answer_external_audio_title">Аўтаматычны адказ пры знешнім гуку</string>
+    <string name="auto_answer_external_audio_summary">Аўтаматычна адказваць на ўваходныя выклікі, калі падключаны гук па Bluetooth, праводны або USB</string>
+    <string name="smart_category_title">"Іншыя параметры"</string>
+    <string name="smart_mute_title">Разумнае адключэнне гуку</string>
+    <string name="smart_mute_summary">Адключаць гук уваходнага выкліку пераваротам прылады</string>
+    <string name="fullscreen_caller_photo_title">Фота на ўвесь экран</string>
+    <string name="fullscreen_caller_photo_summary">Адлюстроўваць фота на ўвесь экран для ўваходных і выходных выклікаў</string>
+    <string name="hide_call_status_bar_title">Схаваць панэль стану на экране выкліку</string>
+    <string name="hide_call_status_bar_summary">Выключыце, каб панэль стану заставалася бачнай падчас выклікаў</string>
+    <string name="enable_post_call_title">Апавяшчэнне пасля званка</string>
+    <string name="enable_post_call_summary">Уключыць апавяшчэнні пасля званка ўнізе экрана</string>
+</resources>

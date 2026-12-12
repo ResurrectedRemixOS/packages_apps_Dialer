@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stile schermata chiamata</string>
+    <string name="caller_screen_style_fullscreen">"Schermo intero"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Stile HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Interfaccia controlli chiamata</string>
+    <string name="rounded_call_screen_controls_summary">Usa controlli e tastierino arrotondati con qualsiasi stile di schermata chiamata.</string>
+    <string name="caller_name_announcement_title">Annuncio nome chiamante</string>
+    <string name="caller_name_announcement_summary">Annuncia ad alta voce il nome dei chiamanti. Le modalità silenzioso, vibrazione e Non disturbare sono rispettate.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Usa il nome salvato nei contatti</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Annuncia il nome salvato in Contatti invece del nome fornito dalla rete.</string>
+    <string name="caller_announcement_incoming">Chiamata in arrivo da %1$s</string>
+    <string name="caller_announcement_unknown">Chiamata in arrivo da un numero sconosciuto</string>
+    <string name="caller_announcement_private">Chiamata in arrivo da un numero privato</string>
+    <string name="call_history_backup_title">Backup cronologia chiamate</string>
+    <string name="call_history_backup_summary">Importa o esporta la cronologia chiamate senza modificare i contatti</string>
+    <string name="export_call_history_title">Esporta cronologia chiamate</string>
+    <string name="export_call_history_summary">Salva le chiamate recenti in un file di backup JSON</string>
+    <string name="import_call_history_title">Importa cronologia chiamate</string>
+    <string name="import_call_history_summary">Ripristina le chiamate da un backup JSON senza creare contatti</string>
+    <string name="call_history_permission_required">È richiesto il permesso del registro chiamate</string>
+    <string name="call_history_export_complete">Cronologia chiamate esportata</string>
+    <string name="call_history_export_failed">Impossibile esportare la cronologia chiamate</string>
+    <string name="call_history_import_complete">Importate %1$d chiamata/e</string>
+    <string name="call_history_import_failed">Impossibile importare la cronologia chiamate</string>
+    <string name="compact_floating_bar_title">Barra di navigazione mobile compatta</string>
+    <string name="compact_floating_bar_summary">Mostra solo le icone nella barra di navigazione mobile</string>
+    <string name="hidden_nav_items_title">Nascondi icone della barra di navigazione</string>
+    <string name="hidden_nav_items_summary">Scegli fino a 2 icone da nascondere nella barra di navigazione</string>
+    <string name="hidden_nav_items_max_limit_toast">Puoi nascondere al massimo 2 icone</string>
+    <string name="hide_keyboard_on_scroll_title">Nascondi tastiera durante lo scorrimento</string>
+    <string name="hide_keyboard_on_scroll_summary">Nascondi automaticamente la tastiera di ricerca quando sfogli i risultati</string>
+    <string name="group_contacts_by_name_title">Raggruppa contatti per nome</string>
+    <string name="group_contacts_by_name_summary">Mostra insieme i contatti con lo stesso nome e tutti i loro numeri di telefono</string>
+</resources>

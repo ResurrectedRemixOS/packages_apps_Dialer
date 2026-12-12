@@ -32,4 +32,13 @@
     <!-- Dialer postcall -->
     <string name="enable_post_call_title">Snackbar pós-chamada</string>
     <string name="enable_post_call_summary">Ativar notificações pós-chamada na parte inferior da tela</string>
+    <string name="call_recording_autostart_mode_title">Modo de gravação automática</string>
+    <string name="call_recording_autostart_mode_summary">%s. As configurações por contato têm prioridade.</string>
+    <string name="call_recording_autostart_mode_all">Todas as chamadas</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Contatos salvos</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Números desconhecidos (não salvos)</string>
+    <string name="auto_answer_external_audio_title">Atender automaticamente com áudio externo</string>
+    <string name="auto_answer_external_audio_summary">Atender chamadas recebidas automaticamente quando houver áudio Bluetooth, com fio ou USB conectado</string>
+    <string name="hide_call_status_bar_title">Ocultar barra de status na tela de chamada</string>
+    <string name="hide_call_status_bar_summary">Desative para manter a barra de status visível durante as chamadas</string>
 </resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Στυλ οθόνης καλούντος</string>
+    <string name="caller_screen_style_fullscreen">"Πλήρης οθόνη"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS Style</string>
+    <string name="rounded_call_screen_controls_title">Διεπαφή ελέγχου οθόνης κλήσης</string>
+    <string name="rounded_call_screen_controls_summary">Χρήση στρογγυλών στοιχείων ελέγχου και πληκτρολογίου με οποιοδήποτε στυλ οθόνης καλούντος.</string>
+    <string name="caller_name_announcement_title">Ανακοίνωση ονόματος καλούντος</string>
+    <string name="caller_name_announcement_summary">Αναγγελία ονομάτων καλούντων φωναχτά. Λαμβάνονται υπόψη οι λειτουργίες σίγασης, δόνησης και Μην ενοχλείτε.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Χρήση ονόματος αποθηκευμένης επαφής</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Ανακοίνωση του ονόματος από τις Επαφές αντί του ονόματος που παρέχει το δίκτυο.</string>
+    <string name="caller_announcement_incoming">Εισερχόμενη κλήση από %1$s</string>
+    <string name="caller_announcement_unknown">Εισερχόμενη κλήση από άγνωστο καλούντα</string>
+    <string name="caller_announcement_private">Εισερχόμενη κλήση από ιδιωτικό αριθμό</string>
+    <string name="call_history_backup_title">Αντίγραφο ασφαλείας ιστορικού κλήσεων</string>
+    <string name="call_history_backup_summary">Εισαγωγή ή εξαγωγή ιστορικού κλήσεων χωρίς αλλαγή των επαφών</string>
+    <string name="export_call_history_title">Εξαγωγή ιστορικού κλήσεων</string>
+    <string name="export_call_history_summary">Αποθήκευση των πρόσφατων κλήσεων σε αρχείο αντιγράφου ασφαλείας JSON</string>
+    <string name="import_call_history_title">Εισαγωγή ιστορικού κλήσεων</string>
+    <string name="import_call_history_summary">Επαναφορά κλήσεων από αντίγραφο JSON χωρίς δημιουργία επαφών</string>
+    <string name="call_history_permission_required">Απαιτείται άδεια αρχείου καταγραφής κλήσεων</string>
+    <string name="call_history_export_complete">Το ιστορικό κλήσεων εξήχθη</string>
+    <string name="call_history_export_failed">Δεν ήταν δυνατή η εξαγωγή του ιστορικού κλήσεων</string>
+    <string name="call_history_import_complete">Εισήχθησαν %1$d κλήση(-εις)</string>
+    <string name="call_history_import_failed">Δεν ήταν δυνατή η εισαγωγή του ιστορικού κλήσεων</string>
+    <string name="compact_floating_bar_title">Συμπαγής πλωτή γραμμή πλοήγησης</string>
+    <string name="compact_floating_bar_summary">Εμφάνιση μόνο εικονιδίων στην πλωτή γραμμή πλοήγησης</string>
+    <string name="hidden_nav_items_title">Απόκρυψη εικονιδίων γραμμής πλοήγησης</string>
+    <string name="hidden_nav_items_summary">Επιλέξτε έως 2 εικονίδια για απόκρυψη από τη γραμμή πλοήγησης</string>
+    <string name="hidden_nav_items_max_limit_toast">Μπορείτε να αποκρύψετε το πολύ 2 εικονίδια</string>
+    <string name="hide_keyboard_on_scroll_title">Απόκρυψη πληκτρολογίου κατά την κύλιση</string>
+    <string name="hide_keyboard_on_scroll_summary">Απόκρυψη αυτόματα του πληκτρολογίου αναζήτησης κατά την περιήγηση στα αποτελέσματα</string>
+    <string name="group_contacts_by_name_title">Ομαδοποίηση επαφών κατά όνομα</string>
+    <string name="group_contacts_by_name_summary">Εμφάνιση επαφών με το ίδιο όνομα μαζί με όλους τους αριθμούς τηλεφώνου τους</string>
+</resources>

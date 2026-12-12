@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ଅନ୍ୟ ସେଟିଂସ"</string>
+    <string name="call_recording_autostart_title">କଲ ରେକର୍ଡିଂ ସ୍ୱୟଂଚାଳିତ ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="call_recording_autostart_mode_title">ସ୍ୱୟଂଚାଳିତ ରେକର୍ଡିଂ ମୋଡ</string>
+    <string name="call_recording_autostart_mode_summary">%s। ପ୍ରତି କଣ୍ଟାକ୍ଟ ସେଟିଂସ ସର୍ବାଧିକ ପ୍ରାଥମିକତା ପାଏ।</string>
+    <string name="call_recording_autostart_mode_all">ସମସ୍ତ କଲ</string>
+    <string name="call_recording_autostart_mode_saved_contacts">ସଂରକ୍ଷିତ କଣ୍ଟାକ୍ଟ</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">ଅଜଣା ନମ୍ବର (ସଂରକ୍ଷିତ ନୁହେଁ)</string>
+    <string name="disable_proximity_sensor_title">ପ୍ରୋକ୍ସିମିଟି ସେନସର ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="disable_proximity_sensor_summary">ପ୍ରୋକ୍ସିମିଟି ସେନସର ଅନୁଯାୟୀ କଲ ସମୟରେ ଟଚସ୍କ୍ରିନ ଓ ଡିସପ୍ଲେ ବନ୍ଦ ହେବ ନାହିଁ</string>
+    <string name="auto_answer_external_audio_title">ବାହ୍ୟ ଅଡିଓରେ ସ୍ୱୟଂ ଉତ୍ତର ଦିଅନ୍ତୁ</string>
+    <string name="auto_answer_external_audio_summary">ବ୍ଲୁଟୁଥ, ୱାର୍ଡ ବା USB ଅଡିଓ ସଂଯୁକ୍ତ ଥିଲେ ଆସୁଥିବା କଲର ସ୍ୱୟଂଚାଳିତ ଉତ୍ତର ଦିଅନ୍ତୁ</string>
+    <string name="smart_category_title">"ଅନ୍ୟ ବିକଲ୍ପଗୁଡ଼ିକ"</string>
+    <string name="smart_mute_title">ସ୍ମାର୍ଟ ମ୍ୟୁଟ</string>
+    <string name="smart_mute_summary">ଡିଭାଇସ ଓଲଟାଇ ଆସୁଥିବା କଲକୁ ମ୍ୟୁଟ କରନ୍ତୁ</string>
+    <string name="fullscreen_caller_photo_title">ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ କଲର</string>
+    <string name="fullscreen_caller_photo_summary">ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ କଲର ଫଟୋ ବା ଅବତାର ବ୍ୟବହାର କରନ୍ତୁ। ବନ୍ଦ କଲେ କଲରଙ୍କ ନାମ ଓ ନମ୍ବର ଉପରେ ଗୋଲାକାର ଅବତାର ଦେଖାଯିବ।</string>
+    <string name="hide_call_status_bar_title">କଲ ସ୍କ୍ରିନରେ ଷ୍ଟାଟସ ବାର ଲୁଚାନ୍ତୁ</string>
+    <string name="hide_call_status_bar_summary">କଲ ସମୟରେ ଷ୍ଟାଟସ ବାର ଦେଖାଇବାକୁ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="enable_post_call_title">କଲ ପରେ ସ୍ନାକବାର</string>
+    <string name="enable_post_call_summary">ସ୍କ୍ରିନର ତଳେ କଲ ପରବର୍ତ୍ତୀ ବିଜ୍ଞପ୍ତି ଚାଲୁ କରନ୍ତୁ</string>
+</resources>

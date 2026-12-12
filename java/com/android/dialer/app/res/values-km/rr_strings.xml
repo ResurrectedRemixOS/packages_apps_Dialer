@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">រចនាបថអេក្រង់អ្នកហៅ</string>
+    <string name="caller_screen_style_fullscreen">"អេក្រង់​ពេញ"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">រចនាបថ HyperOS</string>
+    <string name="rounded_call_screen_controls_title">ចំណុចត្រួតពិនិត្យ UI អេក្រង់ហៅ</string>
+    <string name="rounded_call_screen_controls_summary">ប្រើប៊ូតុង និងក្តារលេខមូលមន្ទីរ ជាមួយរចនាប័ទ្មអេក្រង់អ្នកហៅណាមួយ។</string>
+    <string name="caller_name_announcement_title">ការប្រកាសឈ្មោះអ្នកហៅ</string>
+    <string name="caller_name_announcement_summary">ប្រកាសឈ្មោះអ្នកហៅដែលចូលមកឮៗ។ របៀបស្ងាត់ ញ័រ និងកុំរំខានត្រូវបានគោរព។</string>
+    <string name="caller_name_announcement_use_contact_name_title">ប្រើឈ្មោះទំនាក់ទំនងដែលបានរក្សាទុក</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ប្រកាសឈ្មោះដែលបានរក្សាទុកក្នុងទំនាក់ទំនង ជំនួសឈ្មោះដែលបណ្តាញផ្តល់ឱ្យ។</string>
+    <string name="caller_announcement_incoming">ការហៅចូលពី %1$s</string>
+    <string name="caller_announcement_unknown">ការហៅចូលពីអ្នកហៅដែលមិនស្គាល់</string>
+    <string name="caller_announcement_private">ការហៅចូលពីអ្នកហៅឯកជន</string>
+    <string name="call_history_backup_title">ការបម្រុងទុកប្រវត្តិការហៅ</string>
+    <string name="call_history_backup_summary">នាំចូល ឬនាំចេញប្រវត្តិការហៅ ដោយមិនផ្លាស់ប្តូរទំនាក់ទំនង</string>
+    <string name="export_call_history_title">នាំចេញប្រវត្តិការហៅ</string>
+    <string name="export_call_history_summary">រក្សាទុកការហៅថ្មីៗរបស់អ្នកទៅជាឯកសារបម្រុងទុក JSON</string>
+    <string name="import_call_history_title">នាំចូលប្រវត្តិការហៅ</string>
+    <string name="import_call_history_summary">ស្តារការហៅពីឯកសារបម្រុងទុក JSON ដោយមិនបង្កើតទំនាក់ទំនង</string>
+    <string name="call_history_permission_required">តម្រូវឱ្យមានការអនុញ្ញាតកំណត់ហេតុការហៅ</string>
+    <string name="call_history_export_complete">បាននាំចេញប្រវត្តិការហៅ</string>
+    <string name="call_history_export_failed">មិនអាចនាំចេញប្រវត្តិការហៅបានទេ</string>
+    <string name="call_history_import_complete">បាននាំចូលការហៅ %1$d</string>
+    <string name="call_history_import_failed">មិនអាចនាំចូលប្រវត្តិការហៅបានទេ</string>
+    <string name="compact_floating_bar_title">របាររុករកអណ្តែតបង្រួម</string>
+    <string name="compact_floating_bar_summary">បង្ហាញតែរូបតំណាងក្នុងរបាររុករកអណ្តែត</string>
+    <string name="hidden_nav_items_title">លាក់រូបតំណាងរបាររុករក</string>
+    <string name="hidden_nav_items_summary">ជ្រើសរើសរូបតំណាងរហូតដល់ 2 ដើម្បីលាកពីរបាររុករក</string>
+    <string name="hidden_nav_items_max_limit_toast">អ្នកអាចលាករូបតំណាងបានច្រើនបំផុត 2 ប៉ុណ្ណោះ</string>
+    <string name="hide_keyboard_on_scroll_title">លាក់ក្តារចុចពេលរំកិល</string>
+    <string name="hide_keyboard_on_scroll_summary">លាក់ក្តារចុចស្វែងរកដោយស្វ័យប្រវត្តិពេលរកមើលលទ្ធផល</string>
+    <string name="group_contacts_by_name_title">ដាក់ទំនាក់ទំនងជាក្រុមតាមឈ្មោះ</string>
+    <string name="group_contacts_by_name_summary">បង្ហាញទំនាក់ទំនងដែលមានឈ្មោះដូចគ្នាជាមួយលេខទូរសព្ទទាំងអស់របស់ពួកគេ</string>
+</resources>

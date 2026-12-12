@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 秒（預設）</item>
+        <item>"15 秒"</item>
+        <item>20 秒</item>
+        <item>"30 秒"</item>
+        <item>45 秒</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 秒"</item>
+        <item>60 秒（預設）</item>
+        <item>90 秒</item>
+        <item>120 秒</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>所有來電</item>
+        <item>僅已儲存的聯絡人</item>
+        <item>僅未知號碼</item>
+    </string-array>
+    <string name="local_voicemail_title">本地語音信箱</string>
+    <string name="local_voicemail_summary">在裝置本地接聽來電，無需運營商服務</string>
+    <string name="local_voicemail_enable_title">啟用裝置端語音信箱</string>
+    <string name="local_voicemail_enable_summary">來電後經過延遲自動接聽，並將來電者留言直接錄製到儲存中</string>
+    <string name="local_voicemail_ring_delay_title">接聽前的響鈴延遲</string>
+    <string name="local_voicemail_ring_delay_summary">%s。請選擇比運營商未接來電超時時間更短的延遲。</string>
+    <string name="local_voicemail_save_pending">無法將語音信箱新增到收件箱。錄音已保留，可重試。</string>
+    <string name="local_voicemail_max_duration_title">最長錄製時長</string>
+    <string name="local_voicemail_filter_title">接聽以下來電</string>
+    <string name="local_voicemail_greeting_title">語音信箱問候語</string>
+    <string name="local_voicemail_greeting_summary">向來電者播放問候語提示</string>
+    <string name="local_voicemail_greeting_play">預覽預設問候語</string>
+    <string name="local_voicemail_greeting_record">錄製自定義問候語</string>
+    <string name="local_voicemail_greeting_reset">恢復為預設問候語</string>
+    <string name="local_voicemail_greeting_recorded_toast">自定義問候語已儲存</string>
+    <string name="local_voicemail_send_to_voicemail">"轉入語音信箱"</string>
+    <string name="local_voicemail_recording_notification_title">正在錄製本地語音信箱</string>
+    <string name="local_voicemail_recording_notification_text">來電者正在留言</string>
+    <string name="local_voicemail_notification_channel_name">本地語音信箱</string>
+    <string name="local_voicemail_pick_up">接聽</string>
+    <string name="local_voicemail_ending_call">正在結束語音信箱通話</string>
+    <string name="local_voicemail_playing_greeting">正在播放語音信箱問候語</string>
+    <string name="local_voicemail_failed">本地語音信箱無法訪問通話音訊</string>
+    <string name="local_voicemail_unsupported">本地語音信箱需要支援的蜂窩通話音訊和麥克風許可權。請解鎖手機後進行設定。</string>
+    <string name="local_voicemail_greeting_recording">正在錄製問候語…</string>
+    <string name="local_voicemail_greeting_recording_body">請說出你的問候語，然後儲存。錄製將在 30 秒後停止，並會為來電者新增提示音。</string>
+    <string name="local_voicemail_greeting_record_failed">無法錄製問候語</string>
+    <string name="local_voicemail_greeting_save">儲存問候語</string>
+    <string name="local_voicemail_greeting_reset_done">已恢復預設問候語</string>
+</resources>

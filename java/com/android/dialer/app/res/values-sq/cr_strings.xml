@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Cilësime të tjera"</string>
+    <string name="call_recording_autostart_title">Regjistrimi automatik i thirrjeve</string>
+    <string name="call_recording_autostart_mode_title">Modaliteti i regjistrimit automatik</string>
+    <string name="call_recording_autostart_mode_summary">%s. Cilësimet për secilin kontakt kanë përparësi.</string>
+    <string name="call_recording_autostart_mode_all">Të gjitha thirrjet</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Kontaktet e ruajtura</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Numrat e panjohur (të pa ruajtur)</string>
+    <string name="disable_proximity_sensor_title">Çaktivizo sensorin e afërsisë</string>
+    <string name="disable_proximity_sensor_summary">Mos i fik ekranin prekës dhe ekranin gjatë thirrjes bazuar në sensorin e afërsisë</string>
+    <string name="auto_answer_external_audio_title">Përgjigje automatike me audio të jashtëm</string>
+    <string name="auto_answer_external_audio_summary">Përgjigju automatikisht thirrjeve hyrëse kur është i lidhur audioja me Bluetooth, me kabllo ose USB</string>
+    <string name="smart_category_title">"Opsione të tjera..."</string>
+    <string name="smart_mute_title">Heshtja e zgjuar</string>
+    <string name="smart_mute_summary">Hesht thirrjen hyrëse duke e kthyer pajisjen</string>
+    <string name="fullscreen_caller_photo_title">Thirrësi në ekran të plotë</string>
+    <string name="fullscreen_caller_photo_summary">Përdor një foto ose avatar të thirrësit në ekran të plotë. Çaktivizoje për të shfaqur një avatar të rrumbullakosur mbi emrin dhe numrin e thirrësit.</string>
+    <string name="hide_call_status_bar_title">Fshih shiritin e statusit në ekranin e thirrjes</string>
+    <string name="hide_call_status_bar_summary">Çaktivizoje për ta mbajtur shiritin e statusit të dukshëm gjatë thirrjeve</string>
+    <string name="enable_post_call_title">Njoftimi pas thirrjes</string>
+    <string name="enable_post_call_summary">Aktivizo njoftimet pas thirrjes në fund të ekranit</string>
+</resources>

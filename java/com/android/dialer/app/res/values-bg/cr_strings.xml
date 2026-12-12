@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Други настройки"</string>
+    <string name="call_recording_autostart_title">Автоматично записване на разговори</string>
+    <string name="call_recording_autostart_mode_title">Режим на автоматично записване</string>
+    <string name="call_recording_autostart_mode_summary">%s. Настройките за отделен контакт имат приоритет.</string>
+    <string name="call_recording_autostart_mode_all">Всички обаждания</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Запазени контакти</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Непознати номера (не са запазени)</string>
+    <string name="disable_proximity_sensor_title">Деактивиране на сензор за близост</string>
+    <string name="disable_proximity_sensor_summary">По време на разговор не изключва екрана, заради сензора за близост</string>
+    <string name="auto_answer_external_audio_title">Автоматично приемане при външно аудио</string>
+    <string name="auto_answer_external_audio_summary">Автоматично приема входящите обаждания, когато е свързано аудио през Bluetooth, кабел или USB</string>
+    <string name="smart_category_title">"Други опции"</string>
+    <string name="smart_mute_title">Умно заглушаване</string>
+    <string name="smart_mute_summary">Заглушете входящото обаждане като обърнете устройството си наопаки</string>
+    <string name="fullscreen_caller_photo_title">Снимка на цял екран</string>
+    <string name="fullscreen_caller_photo_summary">Показване на снимка на цял екран за входящи и изходящи повиквания</string>
+    <string name="hide_call_status_bar_title">Скриване на лентата на състоянието по време на обаждане</string>
+    <string name="hide_call_status_bar_summary">Изключете, за да остане лентата на състоянието видима по време на обаждания</string>
+    <string name="enable_post_call_title">Кратък анализ при край на обаждане</string>
+    <string name="enable_post_call_summary">Активира кратък анализ в долната част на екрана при край на обаждане</string>
+</resources>

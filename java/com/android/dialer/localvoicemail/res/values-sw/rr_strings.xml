@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>Sekunde 10 (Chaguomsingi)</item>
+        <item>"Sekunde 15"</item>
+        <item>Sekunde 20</item>
+        <item>"Sekunde 30"</item>
+        <item>Sekunde 45</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"Sekunde 30"</item>
+        <item>Sekunde 60 (Chaguomsingi)</item>
+        <item>sekunde 90</item>
+        <item>sekunde 120</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Simu zote zinazoingia</item>
+        <item>Anwani zilizohifadhiwa pekee</item>
+        <item>Namba zisizojulikana pekee</item>
+    </string-array>
+    <string name="local_voicemail_title">Ujumbe wa sauti wa ndani</string>
+    <string name="local_voicemail_summary">Jibu simu zinazoingia kwenye kifaa chako bila huduma za mtoa huduma</string>
+    <string name="local_voicemail_enable_title">Washa ujumbe wa sauti wa kifaa</string>
+    <string name="local_voicemail_enable_summary">Hujibu simu zinazoingia baada ya muda fulani na kuhifadhi ujumbe wa mpigaji moja kwa moja kwenye hifadhi</string>
+    <string name="local_voicemail_ring_delay_title">Muda wa kuita kabla ya kujibu</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Chagua muda mfupi kuliko muda wa mtoa huduma wa simu ambazo hazijajibiwa.</string>
+    <string name="local_voicemail_save_pending">Ujumbe wa sauti haukuweza kuongezwa kwenye kikasha chako. Rekodi imehifadhiwa ili ujaribu tena.</string>
+    <string name="local_voicemail_max_duration_title">Muda wa juu zaidi wa kurekodi</string>
+    <string name="local_voicemail_filter_title">Jibu simu kutoka</string>
+    <string name="local_voicemail_greeting_title">Salamu za ujumbe wa sauti</string>
+    <string name="local_voicemail_greeting_summary">Cheza ujumbe wa salamu kwa wanaopiga</string>
+    <string name="local_voicemail_greeting_play">Onyesha salamu chaguo-msingi</string>
+    <string name="local_voicemail_greeting_record">Rekodi salamu maalum</string>
+    <string name="local_voicemail_greeting_reset">Rudisha salamu chaguo-msingi</string>
+    <string name="local_voicemail_greeting_recorded_toast">Salamu maalum imehifadhiwa</string>
+    <string name="local_voicemail_send_to_voicemail">"Tuma kwenye Ujumbe wa sauti"</string>
+    <string name="local_voicemail_recording_notification_title">Inarekodi ujumbe wa sauti wa ndani</string>
+    <string name="local_voicemail_recording_notification_text">Mpigaji anaacha ujumbe</string>
+    <string name="local_voicemail_notification_channel_name">Ujumbe wa sauti wa ndani</string>
+    <string name="local_voicemail_pick_up">Pokea</string>
+    <string name="local_voicemail_ending_call">Inamaliza simu ya ujumbe wa sauti</string>
+    <string name="local_voicemail_playing_greeting">Inacheza salamu ya ujumbe wa sauti</string>
+    <string name="local_voicemail_failed">Ujumbe wa sauti wa ndani haukuweza kufikia sauti ya simu</string>
+    <string name="local_voicemail_unsupported">Ujumbe wa sauti wa ndani unahitaji sauti ya simu ya mkononi inayotumika na ruhusa ya maikrofoni. Fungua simu yako ili uiweke.</string>
+    <string name="local_voicemail_greeting_recording">Inarekodi salamu…</string>
+    <string name="local_voicemail_greeting_recording_body">Sema salamu yako, kisha uihifadhi. Kurekodi kunasimama baada ya sekunde 30. Mlio huongezwa kwa wanaopiga.</string>
+    <string name="local_voicemail_greeting_record_failed">Salamu yako haikuweza kurekodiwa</string>
+    <string name="local_voicemail_greeting_save">Hifadhi salamu</string>
+    <string name="local_voicemail_greeting_reset_done">Salamu chaguo-msingi imerejeshwa</string>
+</resources>

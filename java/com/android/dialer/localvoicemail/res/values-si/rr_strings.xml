@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>තත්පර 10 (පෙරනිමි)</item>
+        <item>"තත්පර 15"</item>
+        <item>තත්පර 20</item>
+        <item>"තත්පර 30"</item>
+        <item>තත්පර 45</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"තත්පර 30"</item>
+        <item>තත්පර 60 (පෙරනිමි)</item>
+        <item>තත්පර 90</item>
+        <item>තත්පර 120</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>සියලු ඇතුළත් ඇමතුම්</item>
+        <item>සුරැකි සම්බන්ධතා පමණි</item>
+        <item>නොදන්නා අංක පමණි</item>
+    </string-array>
+    <string name="local_voicemail_title">දේශීය හඬ තැපෑල</string>
+    <string name="local_voicemail_summary">වාහක සේවා නොමැතිව ඔබේ උපාංගයේ ඇතුළත් ඇමතුම් දේශීයව පිළිගන්න</string>
+    <string name="local_voicemail_enable_title">උපාංග තුළ හඬ තැපෑල සක්‍රිය කරන්න</string>
+    <string name="local_voicemail_enable_summary">කලින් නිශ්චිත කාලයකට පසු ඇතුළත් ඇමතුම් ස්වයංක්‍රීයව පිළිගෙන ඇමතුම්කරුගේ පණිවිඩ ගබඩාවට කෙලින්ම පටිගත කරයි</string>
+    <string name="local_voicemail_ring_delay_title">පිළිගැනීමට පෙර නාද ප්‍රමාදය</string>
+    <string name="local_voicemail_ring_delay_summary">%s. ඔබේ වාහකයේ පිළිනොගත් ඇමතුම් කල්ඉකුත්වීමට වඩා කෙටි ප්‍රමාදයක් තෝරන්න.</string>
+    <string name="local_voicemail_save_pending">හඬ තැපෑල ඔබේ inbox වෙත එක් කළ නොහැකි විය. නැවත උත්සාහ කිරීමට පටිගත කිරීම තබා ඇත.</string>
+    <string name="local_voicemail_max_duration_title">උපරිම පටිගත කිරීමේ කාලය</string>
+    <string name="local_voicemail_filter_title">ඇමතුම්වලට පිළිතුරු දෙන්න</string>
+    <string name="local_voicemail_greeting_title">හඬ තැපැල් සුබ පැතුම</string>
+    <string name="local_voicemail_greeting_summary">ඇමතුම්කරුවන්ට සුබ පැතුම් නාදය වාදනය කරන්න</string>
+    <string name="local_voicemail_greeting_play">පෙරනිමි සුබ පැතුම පෙරදසුන් කරන්න</string>
+    <string name="local_voicemail_greeting_record">අභිරුචි සුබ පැතුම පටිගත කරන්න</string>
+    <string name="local_voicemail_greeting_reset">පෙරනිමි සුබ පැතුමට යළි සකසන්න</string>
+    <string name="local_voicemail_greeting_recorded_toast">අභිරුචි සුබ පැතුම සුරැකිණි</string>
+    <string name="local_voicemail_send_to_voicemail">"හඬ තැපෑල වෙත යවන්න"</string>
+    <string name="local_voicemail_recording_notification_title">දේශීය හඬ තැපෑල පටිගත කරමින්</string>
+    <string name="local_voicemail_recording_notification_text">ඇමතුම්කරු පණිවිඩයක් තබයි</string>
+    <string name="local_voicemail_notification_channel_name">දේශීය හඬ තැපෑල</string>
+    <string name="local_voicemail_pick_up">පිළිගන්න</string>
+    <string name="local_voicemail_ending_call">හඬ තැපෑල ඇමතුම අවසන් කරමින්</string>
+    <string name="local_voicemail_playing_greeting">හඬ තැපෑල සුබ පැතුම වාදනය කරමින්</string>
+    <string name="local_voicemail_failed">දේශීය හඬ තැපෑලට ඇමතුම් හඬට ප්‍රවේශ විය නොහැකි විය</string>
+    <string name="local_voicemail_unsupported">දේශීය හඬ තැපෑලට සහාය දක්වන සෙලියුලර් ඇමතුම් හඬ සහ microphone අවසරය අවශ්‍යයි. එය වින්‍යාස කිරීමට ඔබේ දුරකථනය අගුලු හරින්න.</string>
+    <string name="local_voicemail_greeting_recording">සුබ පැතුම පටිගත කරමින්…</string>
+    <string name="local_voicemail_greeting_recording_body">ඔබේ සුබ පැතුම කියන්න, ඉන්පසු එය සුරකින්න. තත්පර 30කට පසු පටිගත කිරීම නවතී. ඇමතුම්කරුවන් සඳහා හඬ සංඥාවක් එක් කෙරේ.</string>
+    <string name="local_voicemail_greeting_record_failed">ඔබේ සුබ පැතුම පටිගත කළ නොහැකි විය</string>
+    <string name="local_voicemail_greeting_save">සුබ පැතුම සුරකින්න</string>
+    <string name="local_voicemail_greeting_reset_done">පෙරනිමි සුබ පැතුම ප්‍රතිෂ්ඨාපනය කරන ලදී</string>
+</resources>

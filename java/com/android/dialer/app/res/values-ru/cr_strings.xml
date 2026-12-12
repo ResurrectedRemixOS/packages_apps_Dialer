@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Другие настройки"</string>
+    <string name="call_recording_autostart_title">Автозапись вызова</string>
+    <string name="call_recording_autostart_mode_title">Режим автозаписи</string>
+    <string name="call_recording_autostart_mode_summary">%s. Настройки для отдельных контактов имеют приоритет.</string>
+    <string name="call_recording_autostart_mode_all">Все вызовы</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Сохранённые контакты</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Неизвестные номера (не сохранены)</string>
+    <string name="disable_proximity_sensor_title">Отключить датчик приближения</string>
+    <string name="disable_proximity_sensor_summary">Не отключать экран и не использовать датчик приближения во время вызова</string>
+    <string name="auto_answer_external_audio_title">Автоответ при внешнем аудио</string>
+    <string name="auto_answer_external_audio_summary">Автоматически отвечать на входящие звонки при подключении аудиоустройства Bluetooth, проводного или USB</string>
+    <string name="smart_category_title">"Другие варианты"</string>
+    <string name="smart_mute_title">Умное отключение звука</string>
+    <string name="smart_mute_summary">Отключить звук входящего вызова при перевороте телефона</string>
+    <string name="fullscreen_caller_photo_title">Полноэкранное фото</string>
+    <string name="fullscreen_caller_photo_summary">Показывать полноэкранное фото при входящих и исходящих вызовах</string>
+    <string name="hide_call_status_bar_title">Скрывать строку состояния на экране вызова</string>
+    <string name="hide_call_status_bar_summary">Выключите, чтобы строка состояния оставалась видимой во время звонков</string>
+    <string name="enable_post_call_title">Уведомление после звонка</string>
+    <string name="enable_post_call_summary">Показывать уведомление после звонка в нижней части экрана</string>
+</resources>

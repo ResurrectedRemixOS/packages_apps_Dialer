@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 સેકન્ડ (ડિફૉલ્ટ)</item>
+        <item>"15 સેકન્ડ"</item>
+        <item>20 સેકંડ</item>
+        <item>"30 સેકન્ડ"</item>
+        <item>45 સેકંડ</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 સેકન્ડ"</item>
+        <item>60 સેકન્ડ (ડિફૉલ્ટ)</item>
+        <item>90 સેકન્ડ</item>
+        <item>120 સેકન્ડ</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>બધા ઇનકમિંગ કૉલ</item>
+        <item>ફક્ત સેવ કરેલા સંપર્કો</item>
+        <item>ફક્ત અજાણ્યા નંબર</item>
+    </string-array>
+    <string name="local_voicemail_title">લોકલ વૉઇસમેઇલ</string>
+    <string name="local_voicemail_summary">કૅરિયર સેવાઓ વિના તમારા ડિવાઇસ પર સ્થાનિક રીતે ઇનકમિંગ કૉલ સ્વીકારો</string>
+    <string name="local_voicemail_enable_title">ઑન-ડિવાઇસ વૉઇસમેઇલ ચાલુ કરો</string>
+    <string name="local_voicemail_enable_summary">વિલંબ પછી આપમેળે ઇનકમિંગ કૉલ સ્વીકારે છે અને કૉલ કરનારના સંદેશા સીધા સ્ટોરેજમાં રેકૉર્ડ કરે છે</string>
+    <string name="local_voicemail_ring_delay_title">જવાબ આપતા પહેલાં રિંગ વિલંબ</string>
+    <string name="local_voicemail_ring_delay_summary">%s. તમારા કૅરિયરના અનુત્તરિત-કૉલ ટાઇમઆઉટ કરતાં ઓછો વિલંબ પસંદ કરો.</string>
+    <string name="local_voicemail_save_pending">વૉઇસમેઇલ તમારા ઇનબૉક્સમાં ઉમેરી શકાયો નહીં. ફરી પ્રયાસ માટે રેકૉર્ડિંગ રાખવામાં આવ્યું છે.</string>
+    <string name="local_voicemail_max_duration_title">મહત્તમ રેકૉર્ડિંગ અવધિ</string>
+    <string name="local_voicemail_filter_title">આમાંથી આવતા કૉલનો જવાબ આપો</string>
+    <string name="local_voicemail_greeting_title">વૉઇસમેઇલની શુભેચ્છા</string>
+    <string name="local_voicemail_greeting_summary">કૉલ કરનારને ગ્રીટિંગ પ્રૉમ્પ્ટ ચલાવો</string>
+    <string name="local_voicemail_greeting_play">ડિફૉલ્ટ ગ્રીટિંગ પ્રિવ્યૂ કરો</string>
+    <string name="local_voicemail_greeting_record">કસ્ટમ ગ્રીટિંગ રેકૉર્ડ કરો</string>
+    <string name="local_voicemail_greeting_reset">ડિફૉલ્ટ ગ્રીટિંગ પર રીસેટ કરો</string>
+    <string name="local_voicemail_greeting_recorded_toast">કસ્ટમ ગ્રીટિંગ સેવ થયું</string>
+    <string name="local_voicemail_send_to_voicemail">"વૉઇસમેઇલ પર મોકલો"</string>
+    <string name="local_voicemail_recording_notification_title">સ્થાનિક વૉઇસમેઇલ રેકૉર્ડ થઈ રહ્યું છે</string>
+    <string name="local_voicemail_recording_notification_text">કૉલ કરનાર સંદેશ છોડી રહ્યા છે</string>
+    <string name="local_voicemail_notification_channel_name">લોકલ વૉઇસમેઇલ</string>
+    <string name="local_voicemail_pick_up">ઉઠાવો</string>
+    <string name="local_voicemail_ending_call">વૉઇસમેઇલ કૉલ સમાપ્ત થઈ રહ્યો છે</string>
+    <string name="local_voicemail_playing_greeting">વૉઇસમેઇલ ગ્રીટિંગ ચાલી રહ્યું છે</string>
+    <string name="local_voicemail_failed">સ્થાનિક વૉઇસમેઇલ કૉલ ઑડિયો ઍક્સેસ કરી શક્યું નહીં</string>
+    <string name="local_voicemail_unsupported">સ્થાનિક વૉઇસમેઇલ માટે સપોર્ટેડ સેલ્યુલર કૉલ ઑડિયો અને માઇક્રોફોન પરવાનગી જરૂરી છે. ગોઠવવા માટે તમારો ફોન અનલૉક કરો.</string>
+    <string name="local_voicemail_greeting_recording">ગ્રીટિંગ રેકૉર્ડ થઈ રહ્યું છે…</string>
+    <string name="local_voicemail_greeting_recording_body">તમારું ગ્રીટિંગ બોલો, પછી સેવ કરો. 30 સેકન્ડ પછી રેકૉર્ડિંગ બંધ થશે. કૉલ કરનારો માટે બીપ ઉમેરવામાં આવશે.</string>
+    <string name="local_voicemail_greeting_record_failed">તમારું ગ્રીટિંગ રેકૉર્ડ કરી શકાયું નહીં</string>
+    <string name="local_voicemail_greeting_save">ગ્રીટિંગ સેવ કરો</string>
+    <string name="local_voicemail_greeting_reset_done">ડિફૉલ્ટ ગ્રીટિંગ પુનઃસ્થાપિત થયું</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekúnd (predvolené)</item>
+        <item>"15 sekúnd"</item>
+        <item>20 sekúnd</item>
+        <item>"30 sekúnd"</item>
+        <item>45 sekúnd</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekúnd"</item>
+        <item>60 sekúnd (predvolené)</item>
+        <item>90 sekúnd</item>
+        <item>120 sekúnd</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Všetky prichádzajúce hovory</item>
+        <item>Iba uložené kontakty</item>
+        <item>Iba neznáme čísla</item>
+    </string-array>
+    <string name="local_voicemail_title">Miestna hlasová schránka</string>
+    <string name="local_voicemail_summary">Prijímať prichádzajúce hovory lokálne v zariadení bez služieb operátora</string>
+    <string name="local_voicemail_enable_title">Zapnúť hlasovú schránku v zariadení</string>
+    <string name="local_voicemail_enable_summary">Automaticky prijme prichádzajúce hovory po oneskorení a nahrá správy volajúcich priamo do úložiska</string>
+    <string name="local_voicemail_ring_delay_title">Oneskorenie zvonenia pred prijatím</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Zvoľte oneskorenie kratšie ako časový limit neprijatého hovoru vášho operátora.</string>
+    <string name="local_voicemail_save_pending">Hlasovú správu sa nepodarilo pridať do vašej schránky. Nahrávka sa uchová na ďalší pokus.</string>
+    <string name="local_voicemail_max_duration_title">Maximálna dĺžka nahrávky</string>
+    <string name="local_voicemail_filter_title">Reagovať na hovory od</string>
+    <string name="local_voicemail_greeting_title">Pozdrav hlasovej schránky</string>
+    <string name="local_voicemail_greeting_summary">Prehrať volajúcim uvítací hlas</string>
+    <string name="local_voicemail_greeting_play">Ukážka predvoleného uvítania</string>
+    <string name="local_voicemail_greeting_record">Nahrať vlastné uvítanie</string>
+    <string name="local_voicemail_greeting_reset">Obnoviť predvolené uvítanie</string>
+    <string name="local_voicemail_greeting_recorded_toast">Vlastné uvítanie uložené</string>
+    <string name="local_voicemail_send_to_voicemail">"Odoslať do hlasovej schránky"</string>
+    <string name="local_voicemail_recording_notification_title">Nahrávanie miestnej hlasovej schránky</string>
+    <string name="local_voicemail_recording_notification_text">Volajúci necháva správu</string>
+    <string name="local_voicemail_notification_channel_name">Miestna hlasová schránka</string>
+    <string name="local_voicemail_pick_up">Prijať</string>
+    <string name="local_voicemail_ending_call">Ukončuje sa hovor do hlasovej schránky</string>
+    <string name="local_voicemail_playing_greeting">Prehráva sa uvítanie hlasovej schránky</string>
+    <string name="local_voicemail_failed">Miestna hlasová schránka nemá prístup k zvuku hovoru</string>
+    <string name="local_voicemail_unsupported">Miestna hlasová schránka vyžaduje podporu zvuku mobilného hovoru a povolenie na mikrofón. Odomknite telefón a nastavte ju.</string>
+    <string name="local_voicemail_greeting_recording">Nahrávanie pozdravu…</string>
+    <string name="local_voicemail_greeting_recording_body">Nahrajte svoj pozdrav a potom ho uložte. Nahrávanie sa zastaví po 30 sekundách. Volajúcim sa pridá pípnutie.</string>
+    <string name="local_voicemail_greeting_record_failed">Pozdrav sa nepodarilo nahrať</string>
+    <string name="local_voicemail_greeting_save">Uložiť pozdrav</string>
+    <string name="local_voicemail_greeting_reset_done">Predvolený pozdrav bol obnovený</string>
+</resources>

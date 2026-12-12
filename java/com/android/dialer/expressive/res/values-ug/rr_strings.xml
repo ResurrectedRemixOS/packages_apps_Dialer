@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="expressive_custom_response_hint">ئۇچۇر</string>
+    <string name="call_statistics_today">بۈگۈن</string>
+    <string name="call_statistics_seven_days">7 كۈن</string>
+    <string name="expressive_phone">تېلېفون</string>
+    <string name="expressive_favorites">يىغقۇچ</string>
+    <string name="expressive_contacts">ئالاقەداشلار</string>
+    <string name="expressive_voicemail">ئۈنخەت</string>
+    <string name="expressive_settings">تەڭشەكلەر</string>
+    <string name="expressive_clear">ئىزدەشنى تازىلا</string>
+    <string name="expressive_retry">قايتا سىنا</string>
+    <string name="expressive_continue">داۋاملاشتۇر</string>
+    <string name="expressive_all">بارلىق چاقىرىش</string>
+    <string name="expressive_message">ئۇچۇر</string>
+    <string name="expressive_save">ساقلا</string>
+    <string name="expressive_delete">ئۆچۈر</string>
+    <string name="expressive_cancel">ۋاز كەچ</string>
+    <string name="expressive_stop">توختا</string>
+    <string name="expressive_back">قايت</string>
+    <string name="expressive_end_call">چاقىرىشنى ئاخىرلاشتۇر</string>
+    <string name="expressive_audio">ئۈن</string>
+    <string name="expressive_stop_recording">خاتىرىلەشنى توختات</string>
+    <string name="expressive_decline">قوشۇلما</string>
+    <string name="expressive_work">ئىش</string>
+    <string name="expressive_speaker">ياڭراتقۇ</string>
+    <string name="expressive_earpiece">تېلېفون</string>
+</resources>

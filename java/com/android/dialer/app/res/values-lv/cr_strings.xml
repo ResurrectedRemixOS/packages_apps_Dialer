@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Citi iestatījumi"</string>
+    <string name="call_recording_autostart_title">Automātiski sākt zvanu ierakstīšanu</string>
+    <string name="call_recording_autostart_mode_title">Automātiskās ierakstīšanas režīms</string>
+    <string name="call_recording_autostart_mode_summary">%s. Iestatījumi katram kontaktam ir svarīgāki.</string>
+    <string name="call_recording_autostart_mode_all">Visi zvani</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Saglabātie kontakti</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Nezināmi numuri (nav saglabāti)</string>
+    <string name="disable_proximity_sensor_title">Atspējot tuvuma sensoru</string>
+    <string name="disable_proximity_sensor_summary">Neizslēgt skārienekrānu un displeju zvana laikā, pamatojoties uz tuvuma sensoru</string>
+    <string name="auto_answer_external_audio_title">Automātiski atbildēt uz ārējas audio ierīces</string>
+    <string name="auto_answer_external_audio_summary">Automātiski atbildēt uz ienākošajiem zvaniem, kad pievienota Bluetooth, vadu vai USB audio ierīce</string>
+    <string name="smart_category_title">"Citas iespējas"</string>
+    <string name="smart_mute_title">Viedais izslēgšanas režīms</string>
+    <string name="smart_mute_summary">Izslēgt ienākošā zvana skaņu, apgriežot ierīci</string>
+    <string name="fullscreen_caller_photo_title">Pilnekrāna zvanītājs</string>
+    <string name="fullscreen_caller_photo_summary">Izmantot pilnekrāna zvanītāja foto vai avatāru. Izslēdzot, virs zvanītāja vārda un numura tiks rādīts noapaļots avatārs.</string>
+    <string name="hide_call_status_bar_title">Paslēpt statusa joslu zvana ekrānā</string>
+    <string name="hide_call_status_bar_summary">Izslēdziet, lai statusa josla zvanu laikā paliktu redzama</string>
+    <string name="enable_post_call_title">Paziņojums pēc zvana</string>
+    <string name="enable_post_call_summary">Iespējot paziņojumus pēc zvana ekrāna apakšdaļā</string>
+</resources>

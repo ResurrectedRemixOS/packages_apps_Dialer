@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 secondi (predefinito)</item>
+        <item>"15 secondi"</item>
+        <item>20 secondi</item>
+        <item>"30 secondi"</item>
+        <item>45 secondi</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 secondi"</item>
+        <item>60 secondi (predefinito)</item>
+        <item>90 secondi</item>
+        <item>120 secondi</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Tutte le chiamate in arrivo</item>
+        <item>Solo contatti salvati</item>
+        <item>Solo numeri sconosciuti</item>
+    </string-array>
+    <string name="local_voicemail_title">Segreteria locale</string>
+    <string name="local_voicemail_summary">Rispondi alle chiamate in arrivo localmente sul dispositivo senza servizi operatore</string>
+    <string name="local_voicemail_enable_title">Attiva segreteria sul dispositivo</string>
+    <string name="local_voicemail_enable_summary">Risponde automaticamente alle chiamate in arrivo dopo un ritardo e registra i messaggi del chiamante direttamente in memoria</string>
+    <string name="local_voicemail_ring_delay_title">Ritardo squillo prima della risposta</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Scegli un ritardo inferiore al timeout delle chiamate senza risposta dell\'operatore.</string>
+    <string name="local_voicemail_save_pending">Impossibile aggiungere il messaggio vocale alla casella di posta. La registrazione è conservata per un nuovo tentativo.</string>
+    <string name="local_voicemail_max_duration_title">Durata massima della registrazione</string>
+    <string name="local_voicemail_filter_title">Rispondi alle chiamate da</string>
+    <string name="local_voicemail_greeting_title">Annuncio della segreteria</string>
+    <string name="local_voicemail_greeting_summary">Riproduci il messaggio di benvenuto al chiamante</string>
+    <string name="local_voicemail_greeting_play">Anteprima del messaggio predefinito</string>
+    <string name="local_voicemail_greeting_record">Registra un messaggio personalizzato</string>
+    <string name="local_voicemail_greeting_reset">Ripristina il messaggio predefinito</string>
+    <string name="local_voicemail_greeting_recorded_toast">Messaggio personalizzato salvato</string>
+    <string name="local_voicemail_send_to_voicemail">"Invia alla segreteria"</string>
+    <string name="local_voicemail_recording_notification_title">Registrazione della segreteria locale</string>
+    <string name="local_voicemail_recording_notification_text">Il chiamante sta lasciando un messaggio</string>
+    <string name="local_voicemail_notification_channel_name">Segreteria locale</string>
+    <string name="local_voicemail_pick_up">Rispondi</string>
+    <string name="local_voicemail_ending_call">Chiusura della chiamata in segreteria</string>
+    <string name="local_voicemail_playing_greeting">Riproduzione del messaggio di benvenuto</string>
+    <string name="local_voicemail_failed">La segreteria locale non può accedere all\'audio della chiamata</string>
+    <string name="local_voicemail_unsupported">La segreteria locale richiede audio di chiamata cellulare supportato e il permesso del microfono. Sblocca il telefono per configurarla.</string>
+    <string name="local_voicemail_greeting_recording">Registrazione del messaggio…</string>
+    <string name="local_voicemail_greeting_recording_body">Pronuncia il messaggio, poi salvalo. La registrazione si interrompe dopo 30 secondi. Per il chiamante viene aggiunto un segnale acustico.</string>
+    <string name="local_voicemail_greeting_record_failed">Impossibile registrare il messaggio</string>
+    <string name="local_voicemail_greeting_save">Salva messaggio</string>
+    <string name="local_voicemail_greeting_reset_done">Messaggio predefinito ripristinato</string>
+</resources>

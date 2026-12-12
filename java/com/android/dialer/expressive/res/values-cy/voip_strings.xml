@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_notification_access">Mynediad at hysbysiadau</string>
+    <string name="voip_answer">Ateb</string>
+    <string name="voip_decline">Gwrthod</string>
+    <string name="voip_hang_up">Gorffen yr alwad</string>
+    <string name="voip_call_ended">Galwad wedi dod i ben</string>
+    <string name="voip_start_recording">Recordio\'r galwad</string>
+    <string name="voip_stop_recording">Stopio recordio</string>
+</resources>

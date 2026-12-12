@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"অন্য ছেটিং"</string>
+    <string name="call_recording_autostart_title">স্বয়ংক্ৰিয়ভাৱে কল ৰেকৰ্ডিং আৰম্ভ কৰক</string>
+    <string name="call_recording_autostart_mode_title">স্বয়ংক্ৰিয় ৰেকৰ্ডিং মোড</string>
+    <string name="call_recording_autostart_mode_summary">%s। কন্টেক্টভিত্তিক ছেটিঙে অগ্ৰাধিকাৰ পায়।</string>
+    <string name="call_recording_autostart_mode_all">সকলো কল</string>
+    <string name="call_recording_autostart_mode_saved_contacts">সঞ্চিত কন্টেক্ট</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">অজ্ঞাত নম্বৰ (সঞ্চয় কৰা নহয়)</string>
+    <string name="disable_proximity_sensor_title">নিকটতা ছেন্সৰ অক্ষম কৰক</string>
+    <string name="disable_proximity_sensor_summary">নিকটতা ছেন্সৰৰ ওপৰত ভিত্তি কৰি কলৰ সময়ত টাচস্ক্ৰীন আৰু ডিছপ্লে বন্ধ নকৰিব</string>
+    <string name="auto_answer_external_audio_title">বাহ্যিক অডিঅ\'ত স্বয়ংক্ৰিয়ভাৱে উত্তৰ দিয়ক</string>
+    <string name="auto_answer_external_audio_summary">ব্লুটুথ, ৱায়াৰ্ড বা USB অডিঅ\' সংযোগ কৰিলে অহা কলৰ স্বয়ংক্ৰিয়ভাৱে উত্তৰ দিয়ক</string>
+    <string name="smart_category_title">"অন্য বিকল্পসমূহ"</string>
+    <string name="smart_mute_title">স্মাৰ্ট মিউট</string>
+    <string name="smart_mute_summary">ডিভাইচ উলটাই অহা কল মিউট কৰক</string>
+    <string name="fullscreen_caller_photo_title">পূৰ্ণ স্ক্ৰীন কলাৰ</string>
+    <string name="fullscreen_caller_photo_summary">পূৰ্ণ স্ক্ৰীনৰ কলাৰ ফটো বা অবতাৰ ব্যৱহাৰ কৰক। বন্ধ কৰিলে কলাৰৰ নাম আৰু নম্বৰৰ ওপৰত গোলাকাৰ অবতাৰ দেখুৱায়।</string>
+    <string name="hide_call_status_bar_title">কল স্ক্ৰীনত স্থিতি দণ্ড লুকুৱাওক</string>
+    <string name="hide_call_status_bar_summary">কলৰ সময়ত স্থিতি দণ্ড দৃশ্যমান ৰাখিবলৈ বন্ধ কৰক</string>
+    <string name="enable_post_call_title">কলৰ পিছত স্ন্যাকবাৰ</string>
+    <string name="enable_post_call_summary">স্ক্ৰীনৰ তলত কলৰ পিছৰ জাননী সক্ষম কৰক</string>
+</resources>

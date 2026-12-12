@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekundit (vaikimisi)</item>
+        <item>"15 sekundit"</item>
+        <item>20 sekundit</item>
+        <item>"30 sekundit"</item>
+        <item>45 sekundit</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekundit"</item>
+        <item>60 sekundit (vaikimisi)</item>
+        <item>90 sekundit</item>
+        <item>120 sekundit</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Kõik saabuvad kõned</item>
+        <item>Ainult salvestatud kontaktid</item>
+        <item>Ainult tundmatud numbrid</item>
+    </string-array>
+    <string name="local_voicemail_title">Kohalik kõneposti</string>
+    <string name="local_voicemail_summary">Võta saabuvad kõned vastu seadmes kohapeal ilma operaatori teenusteta</string>
+    <string name="local_voicemail_enable_title">Luba seadmesisene kõneposti</string>
+    <string name="local_voicemail_enable_summary">Võtab saabuvad kõned viivitusega automaatselt vastu ja salvestab helistajate sõnumid otse mällu</string>
+    <string name="local_voicemail_ring_delay_title">Helinaviivitus enne vastamist</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Vali viivitus, mis on lühem kui sinu operaatori vastamata kõne ajalimiit.</string>
+    <string name="local_voicemail_save_pending">Kõnepostitust ei õnnestunud postkasti lisada. Salvestis hoitakse uuesti proovimiseks.</string>
+    <string name="local_voicemail_max_duration_title">Maksimaalne salvestuse kestus</string>
+    <string name="local_voicemail_filter_title">Vasta kõnedele numbritelt</string>
+    <string name="local_voicemail_greeting_title">Kõneposti tervitus</string>
+    <string name="local_voicemail_greeting_summary">Esita helistajatele tervituslause</string>
+    <string name="local_voicemail_greeting_play">Esita vaikimisi tervitus</string>
+    <string name="local_voicemail_greeting_record">Salvesta kohandatud tervitus</string>
+    <string name="local_voicemail_greeting_reset">Lähtesta vaikimisi tervitusele</string>
+    <string name="local_voicemail_greeting_recorded_toast">Kohandatud tervitus salvestatud</string>
+    <string name="local_voicemail_send_to_voicemail">"Saada kõneposti"</string>
+    <string name="local_voicemail_recording_notification_title">Kohaliku kõnepostituse salvestamine</string>
+    <string name="local_voicemail_recording_notification_text">Helistaja jätab sõnumi</string>
+    <string name="local_voicemail_notification_channel_name">Kohalik kõneposti</string>
+    <string name="local_voicemail_pick_up">Võta vastu</string>
+    <string name="local_voicemail_ending_call">Kõnepostituse kõne lõpetamine</string>
+    <string name="local_voicemail_playing_greeting">Kõnepostituse tervituse esitamine</string>
+    <string name="local_voicemail_failed">Kohalik kõnepostitus ei pääsenud kõne helile ligi</string>
+    <string name="local_voicemail_unsupported">Kohalik kõnepostitus nõuab toetatud mobiilikõne heli ja mikrofoni luba. Seadistamiseks ava telefon.</string>
+    <string name="local_voicemail_greeting_recording">Tervituse salvestamine…</string>
+    <string name="local_voicemail_greeting_recording_body">Ütle oma tervitus ja salvesta see. Salvestamine peatub 30 sekundi pärast. Helistajatele lisatakse piiks.</string>
+    <string name="local_voicemail_greeting_record_failed">Tervituse salvestamine ei õnnestunud</string>
+    <string name="local_voicemail_greeting_save">Salvesta tervitus</string>
+    <string name="local_voicemail_greeting_reset_done">Vaikimisi tervitus taastatud</string>
+</resources>

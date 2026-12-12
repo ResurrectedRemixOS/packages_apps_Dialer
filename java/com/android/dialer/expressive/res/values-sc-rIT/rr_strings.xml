@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="call_statistics_today">Oe</string>
+    <string name="call_statistics_seven_days">7 dies</string>
+    <string name="call_statistics_all">Totu</string>
+    <string name="expressive_phone">Telèfonu</string>
+    <string name="expressive_recents">Reghentes</string>
+    <string name="expressive_favorites">Preferidos</string>
+    <string name="expressive_contacts">Cuntatos</string>
+    <string name="expressive_voicemail">Segreteria telefònica</string>
+    <string name="expressive_settings">Cunfiguratziones</string>
+    <string name="expressive_clear">Cantzella sa chirca</string>
+    <string name="expressive_retry">Torra·bi a proare</string>
+    <string name="expressive_continue">Sighi</string>
+    <string name="expressive_all">Totu is mutidas</string>
+    <string name="expressive_save">Sarva</string>
+    <string name="expressive_delete">Cantzella</string>
+    <string name="expressive_cancel">Annulla</string>
+    <string name="expressive_blocked">Blocadu</string>
+    <string name="expressive_stop">Firma</string>
+    <string name="expressive_back">In segus</string>
+    <string name="expressive_manage_conference">Gesti</string>
+    <string name="expressive_end_call">Acabba sa mutida</string>
+    <string name="expressive_incoming_call">Mutida in intrada</string>
+    <string name="expressive_audio">Àudio</string>
+    <string name="expressive_stop_recording">Firma sa registratzione</string>
+    <string name="expressive_decline">Refuda</string>
+    <string name="expressive_answer">Risponde</string>
+    <string name="expressive_edit_contact">Modìfica su cuntatu</string>
+    <string name="expressive_work">Traballu</string>
+    <string name="expressive_speaker">Altoparlante</string>
+    <string name="expressive_earpiece">Telèfonu</string>
+    <string name="expressive_choose_audio">Mutidas de àudio</string>
+    <string name="expressive_speed_dial_assign">Imposta</string>
+</resources>

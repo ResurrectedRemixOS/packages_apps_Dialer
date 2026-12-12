@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"অন্যান্য সেটিংস"</string>
+    <string name="call_recording_autostart_title">স্বয়ংক্রিয়ভাবে কলরেকর্ড চালু।</string>
+    <string name="call_recording_autostart_mode_title">অটো রেকর্ডিং মোড</string>
+    <string name="call_recording_autostart_mode_summary">%s। প্রতি-কন্টাক্ট সেটিংস অগ্রাধিকার পায়।</string>
+    <string name="call_recording_autostart_mode_all">সব কল</string>
+    <string name="call_recording_autostart_mode_saved_contacts">সংরক্ষিত কন্টাক্ট</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">অজানা নম্বর (সংরক্ষিত নয়)</string>
+    <string name="disable_proximity_sensor_title">প্রক্সিমিটি সেন্সর নিষ্ক্রিয় করুন</string>
+    <string name="disable_proximity_sensor_summary">কলে থাকার সময় প্রক্সিমিটি সেন্সরের উপর ভিত্তি করে টাচস্ক্রিন এবং ডিসপ্লে বন্ধ করবেন না</string>
+    <string name="auto_answer_external_audio_title">বাহ্যিক অডিওতে স্বয়ংক্রিয় উত্তর</string>
+    <string name="auto_answer_external_audio_summary">ব্লুটুথ, তারযুক্ত বা USB অডিও সংযুক্ত থাকলে আসা কলে স্বয়ংক্রিয়ভাবে সাড়া দিন</string>
+    <string name="smart_category_title">"অন্যান্য বিকল্প"</string>
+    <string name="smart_mute_title">স্মার্ট নিঃশব্দ</string>
+    <string name="smart_mute_summary">ডিভাইসটি ফ্লিপ করে ইনকামিং কলটি মিউট করুন</string>
+    <string name="fullscreen_caller_photo_title">ফুলস্ক্রিন ছবি</string>
+    <string name="fullscreen_caller_photo_summary">ইনকামিং এবং আউটগোয়িং কলের জন্য পূর্ণ-স্ক্রীন ফটো প্রদর্শন করুন</string>
+    <string name="hide_call_status_bar_title">কল স্ক্রিনে স্ট্যাটাস বার লুকান</string>
+    <string name="hide_call_status_bar_summary">কলের সময় স্ট্যাটাস বার দৃশ্যমান রাখতে বন্ধ করুন</string>
+    <string name="enable_post_call_title">কল-পরবর্তী স্ন্যাকবার</string>
+    <string name="enable_post_call_summary">স্ক্রিনের নীচে পোস্ট কল বিজ্ঞপ্তিগুলি সক্ষম করুন৷</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 seconds (Default) → 10 վայրկյան (կանխադրված)</item>
+        <item>"15 վայրկյան"</item>
+        <item>20 վայրկյան</item>
+        <item>"30 վայրկյան"</item>
+        <item>45 վայրկյան</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 վայրկյան"</item>
+        <item>60 seconds (Default) → 60 վայրկյան (կանխադրված)</item>
+        <item>90 seconds → 90 վայրկյան</item>
+        <item>120 seconds → 120 վայրկյան</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>All incoming calls → Բոլոր մուտքային զանգերը</item>
+        <item>Saved contacts only → Միայն պահված կոնտակտները</item>
+        <item>Unknown numbers only → Միայն անհայտ համարները</item>
+    </string-array>
+    <string name="local_voicemail_title">Local Voicemail → Տեղային ձայնային փոստ</string>
+    <string name="local_voicemail_summary">Answer incoming calls locally on your device without carrier services → Պատասխանել մուտքային զանգերին սարքի վրա՝ առանց օպերատորի ծառայությունների</string>
+    <string name="local_voicemail_enable_title">Enable on-device voicemail → Միացնել սարքի ձայնային փոստը</string>
+    <string name="local_voicemail_enable_summary">Automatically answers incoming calls after a delay and records caller messages directly to storage → Մուտքային զանգերին ավտոմատ պատասխանում է որոշ ուշացումից հետո և զանգահարողների հաղորդագրությունները ուղղակիորեն գրանցում հիշողության մեջ</string>
+    <string name="local_voicemail_ring_delay_title">Ring delay before answering → Զանգի ուշացում մինչև պատասխանելը</string>
+    <string name="local_voicemail_ring_delay_summary">%s։ Ընտրեք այն ուշացումը, որը ձեր օպերատորի անպատասխան զանգի ժամանակի սահմանից կարճ է։</string>
+    <string name="local_voicemail_save_pending">Voicemail could not be added to your inbox. The recording is kept for retry. → Ձայնային փոստը չհաջողվեց ավելացնել մուտքի արկղում։ Ձայնագրությունը պահպանվել է նորից փորձելու համար։</string>
+    <string name="local_voicemail_max_duration_title">Maximum recording duration → Ձայնագրման առավելագույն տևողություն</string>
+    <string name="local_voicemail_filter_title">Respond to calls from → Պատասխանել զանգերին՝</string>
+    <string name="local_voicemail_greeting_title">Ձայնային փոստի ողջույն</string>
+    <string name="local_voicemail_greeting_summary">Play greeting prompt to callers → Զանգահարողներին նվագարկել ողջույնի հաղորդագրություն</string>
+    <string name="local_voicemail_greeting_play">Preview default greeting → Նախադիտել կանխադրված ողջույնը</string>
+    <string name="local_voicemail_greeting_record">Record custom greeting → Ձայնագրել սեփական ողջույնը</string>
+    <string name="local_voicemail_greeting_reset">Reset to default greeting → Վերադառնալ կանխադրված ողջույնին</string>
+    <string name="local_voicemail_greeting_recorded_toast">Custom greeting saved → Սեփական ողջույնը պահպանված է</string>
+    <string name="local_voicemail_send_to_voicemail">"Ուղարկել ձայնային փոստին"</string>
+    <string name="local_voicemail_recording_notification_title">Recording local voicemail → Տեղային ձայնային փոստի ձայնագրում</string>
+    <string name="local_voicemail_recording_notification_text">Caller is leaving a message → Զանգահարողը թողնում է հաղորդագրություն</string>
+    <string name="local_voicemail_notification_channel_name">Local Voicemail → Տեղային ձայնային փոստ</string>
+    <string name="local_voicemail_pick_up">Pick up → Պատասխանել</string>
+    <string name="local_voicemail_ending_call">Ending voicemail call → Ձայնային փոստի զանգի ավարտում</string>
+    <string name="local_voicemail_playing_greeting">Playing voicemail greeting → Ձայնային փոստի ողջույնի նվագարկում</string>
+    <string name="local_voicemail_failed">Local voicemail could not access call audio → Տեղային ձայնային փոստը չի կարողանում մուտք գործել զանգի ձայնին</string>
+    <string name="local_voicemail_unsupported">Local voicemail requires supported cellular call audio and microphone permission. Unlock your phone to configure it. → Տեղային ձայնային փոստը պահանջում է աջակցվող բջջային զանգի ձայն և խոսափողի թույլտվություն։ Կարգավորելու համար ապակողպեք հեռախոսը։</string>
+    <string name="local_voicemail_greeting_recording">Recording greeting… → Ողջույնի ձայնագրում…</string>
+    <string name="local_voicemail_greeting_recording_body">Speak your greeting, then save it. Recording stops after 30 seconds. A beep is added for callers. → Ասեք ձեր ողջույնը և պահպանեք այն։ Ձայնագրությունը դադարում է 30 վայրկյան հետո։ Զանգահարողների համար ավելացվում է ազդանշան։</string>
+    <string name="local_voicemail_greeting_record_failed">Could not record your greeting → Չհաջողվեց ձայնագրել ողջույնը</string>
+    <string name="local_voicemail_greeting_save">Save greeting → Պահպանել ողջույնը</string>
+    <string name="local_voicemail_greeting_reset_done">Default greeting restored → Կանխադրված ողջույնը վերականգնված է</string>
+</resources>

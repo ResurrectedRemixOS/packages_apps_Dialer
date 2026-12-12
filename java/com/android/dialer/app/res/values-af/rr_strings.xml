@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Styl vir oproepskerm</string>
+    <string name="caller_screen_style_fullscreen">"Volskerm"</string>
+    <string name="caller_screen_style_cookie">Koekie</string>
+    <string name="caller_screen_style_hyperos">HyperOS-styl</string>
+    <string name="rounded_call_screen_controls_title">Beheer vir oproepskerm-koppelvlak</string>
+    <string name="rounded_call_screen_controls_summary">Gebruik afgeronde knoppe en sleutelbord met enige oproepskermstyl.</string>
+    <string name="caller_name_announcement_title">Aankondiging van oproeper se naam</string>
+    <string name="caller_name_announcement_summary">Lees die name van inkomende oproepers hardop voor. Stil-, vibreer- en Moenie Steur Nie-modusse word gerespekteer.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Gebruik gestoorde kontaknaam</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Kondig die naam wat in Kontakte gestoor is aan in plaas van die oproepernaam wat deur die netwerk verskaf word.</string>
+    <string name="caller_announcement_incoming">Inkomende oproep van %1$s</string>
+    <string name="caller_announcement_unknown">Inkomende oproep van \'n onbekende oproeper</string>
+    <string name="caller_announcement_private">Inkomende oproep van \'n privaat oproeper</string>
+    <string name="call_history_backup_title">Rugsteun van oproepgeskiedenis</string>
+    <string name="call_history_backup_summary">Voer oproepgeskiedenis in of uit sonder om kontakte te verander</string>
+    <string name="export_call_history_title">Voer oproepgeskiedenis uit</string>
+    <string name="export_call_history_summary">Stoor jou onlangse oproepe in \'n JSON-rugsteunlêer</string>
+    <string name="import_call_history_title">Voer oproepgeskiedenis in</string>
+    <string name="import_call_history_summary">Herstel oproepe uit \'n JSON-rugsteun sonder om kontakte te skep</string>
+    <string name="call_history_permission_required">Toestemming vir oproeplog is nodig</string>
+    <string name="call_history_export_complete">Oproepgeskiedenis uitgevoer</string>
+    <string name="call_history_export_failed">Kon nie oproepgeskiedenis uitvoer nie</string>
+    <string name="call_history_import_complete">%1$d oproep(e) ingevoer</string>
+    <string name="call_history_import_failed">Kon nie oproepgeskiedenis invoer nie</string>
+    <string name="compact_floating_bar_title">Kompakte swewende navigasiebalk</string>
+    <string name="compact_floating_bar_summary">Wys slegs ikone in die swewende navigasiebalk</string>
+    <string name="hidden_nav_items_title">Verberg navigasiebalkikone</string>
+    <string name="hidden_nav_items_summary">Kies tot 2 ikone om van die navigasiebalk te verberg</string>
+    <string name="hidden_nav_items_max_limit_toast">Jy kan hoogstens 2 ikone verberg</string>
+    <string name="hide_keyboard_on_scroll_title">Verberg sleutelbord tydens blaai</string>
+    <string name="hide_keyboard_on_scroll_summary">Verberg die soeksleutelbord outomaties wanneer resultate deurblaai word</string>
+    <string name="group_contacts_by_name_title">Groepeer kontakte volgens naam</string>
+    <string name="group_contacts_by_name_summary">Wys kontakte met dieselfde naam saam met al hul telefoonnommers</string>
+</resources>

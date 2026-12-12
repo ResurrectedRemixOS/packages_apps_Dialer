@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="call_statistics_today">Hjoed</string>
+    <string name="expressive_phone">Telefoan</string>
+    <string name="expressive_favorites">Blêdwizers</string>
+    <string name="expressive_settings">Ynstellingen</string>
+    <string name="expressive_all">Alle oproppen</string>
+    <string name="expressive_save">Bewarje</string>
+    <string name="expressive_delete">Fuortsmite</string>
+    <string name="expressive_cancel">Annulearje</string>
+    <string name="expressive_stop">Stopje</string>
+    <string name="expressive_back">Tebek</string>
+    <string name="expressive_end_call">Petear beëinigje</string>
+    <string name="expressive_stop_recording">Opnimmen stopje</string>
+    <string name="expressive_work">Wurk</string>
+    <string name="expressive_speaker">Lûdsprekker</string>
+    <string name="expressive_earpiece">Telefoan</string>
+</resources>

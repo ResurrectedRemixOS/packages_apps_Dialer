@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stil för samtalsskärm</string>
+    <string name="caller_screen_style_fullscreen">"Helskärm"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS-stil</string>
+    <string name="rounded_call_screen_controls_title">Gränssnitt för samtalskontroller</string>
+    <string name="rounded_call_screen_controls_summary">Använd runda kontroller och knappsats med alla stilar för samtalsskärmen.</string>
+    <string name="caller_name_announcement_title">Uppläsning av namn på den som ringer</string>
+    <string name="caller_name_announcement_summary">Läs upp namnen på inkommande samtal. Tyst läge, vibration och Stör ej respekteras.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Använd sparat kontaktnamn</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Läs upp namnet som är sparat i Kontakter i stället för det namn som nätverket skickar.</string>
+    <string name="caller_announcement_incoming">Inkommande samtal från %1$s</string>
+    <string name="caller_announcement_unknown">Inkommande samtal från okänt nummer</string>
+    <string name="caller_announcement_private">Inkommande samtal från dolt nummer</string>
+    <string name="call_history_backup_title">Säkerhetskopiering av samtalshistorik</string>
+    <string name="call_history_backup_summary">Importera eller exportera samtalshistorik utan att ändra kontakter</string>
+    <string name="export_call_history_title">Exportera samtalshistorik</string>
+    <string name="export_call_history_summary">Spara dina senaste samtal till en JSON-säkerhetskopia</string>
+    <string name="import_call_history_title">Importera samtalshistorik</string>
+    <string name="import_call_history_summary">Återställ samtal från en JSON-säkerhetskopia utan att skapa kontakter</string>
+    <string name="call_history_permission_required">Behörighet för samtalslogg krävs</string>
+    <string name="call_history_export_complete">Samtalshistorik exporterad</string>
+    <string name="call_history_export_failed">Kunde inte exportera samtalshistorik</string>
+    <string name="call_history_import_complete">Importerade %1$d samtal</string>
+    <string name="call_history_import_failed">Kunde inte importera samtalshistorik</string>
+    <string name="compact_floating_bar_title">Kompakt svävande navigeringsfält</string>
+    <string name="compact_floating_bar_summary">Visa endast ikoner i det svävande navigeringsfältet</string>
+    <string name="hidden_nav_items_title">Dölj ikoner i navigeringsfältet</string>
+    <string name="hidden_nav_items_summary">Välj upp till 2 ikoner att dölja i navigeringsfältet</string>
+    <string name="hidden_nav_items_max_limit_toast">Du kan dölja högst 2 ikoner</string>
+    <string name="hide_keyboard_on_scroll_title">Dölj tangentbordet vid scrollning</string>
+    <string name="hide_keyboard_on_scroll_summary">Dölj söktangentbordet automatiskt när du bläddrar bland resultaten</string>
+    <string name="group_contacts_by_name_title">Gruppera kontakter efter namn</string>
+    <string name="group_contacts_by_name_summary">Visa kontakter med samma namn tillsammans med alla deras telefonnummer</string>
+</resources>

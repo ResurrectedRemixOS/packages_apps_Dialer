@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_decline">قوشۇلما</string>
+    <string name="voip_hang_up">چاقىرىشنى ئاخىرلاشتۇر</string>
+    <string name="voip_start_recording">چاقىرىشنى خاتىرىلە</string>
+    <string name="voip_stop_recording">خاتىرىلەشنى توختات</string>
+</resources>

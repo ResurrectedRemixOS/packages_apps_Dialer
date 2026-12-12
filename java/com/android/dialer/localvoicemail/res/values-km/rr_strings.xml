@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 វិនាទី (លំនាំដើម)</item>
+        <item>"១៥ វិនាទី"</item>
+        <item>20 វិនាទី</item>
+        <item>"30 វិនាទី"</item>
+        <item>45 វិនាទី</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 វិនាទី"</item>
+        <item>60 វិនាទី (លំនាំដើម)</item>
+        <item>90 វិនាទី</item>
+        <item>120 វិនាទី</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>ការហៅចូលទាំងអស់</item>
+        <item>តែទំនាក់ទំនងដែលបានរក្សាទុកប៉ុណ្ណោះ</item>
+        <item>តែលេខដែលមិនស្គាល់ប៉ុណ្ណោះ</item>
+    </string-array>
+    <string name="local_voicemail_title">សារសំឡេងក្នុងឧបករណ៍</string>
+    <string name="local_voicemail_summary">ទទួលការហៅចូលក្នុងឧបករណ៍ដោយមិនត្រូវការសេវាអ្នកផ្តល់សេវា</string>
+    <string name="local_voicemail_enable_title">បើកសារសំឡេងក្នុងឧបករណ៍</string>
+    <string name="local_voicemail_enable_summary">ទទួលការហៅចូលដោយស្វ័យប្រវត្តិបន្ទាប់ពីពេលពន្យារ និងថតសារអ្នកហៅទៅកាន់ទំនប់ផ្ទុកដោយផ្ទាល់</string>
+    <string name="local_voicemail_ring_delay_title">ពេលរោទ៍មុនទទួល</string>
+    <string name="local_voicemail_ring_delay_summary">%s។ ជ្រើសរើសពេលពន្យារដែលខ្លីជាងពេលអស់ម៉ោងការហៅមិនបានឆ្លើយរបស់អ្នកផ្តល់សេវា។</string>
+    <string name="local_voicemail_save_pending">មិនអាចបញ្ចូលសារសំឡេងទៅក្នុងប្រអប់សំបុត្ររបស់អ្នកបានទេ។ ការថតត្រូវបានរក្សាទុកសម្រាប់ព្យាយាមម្តងទៀត។</string>
+    <string name="local_voicemail_max_duration_title">រយៈពេលថតអតិបរមា</string>
+    <string name="local_voicemail_filter_title">ឆ្លើយតបទៅការហៅពី</string>
+    <string name="local_voicemail_greeting_title">សារ​ស្វាគមន៍​ជា​សំឡេង​</string>
+    <string name="local_voicemail_greeting_summary">ចាក់សារស្វាគមន៍ទៅអ្នកហៅ</string>
+    <string name="local_voicemail_greeting_play">មើលជាមុនសារស្វាគមន៍លំនាំដើម</string>
+    <string name="local_voicemail_greeting_record">ថតសារស្វាគមន៍ផ្ទាល់ខ្លួន</string>
+    <string name="local_voicemail_greeting_reset">ត្រឡប់ទៅសារស្វាគមន៍លំនាំដើម</string>
+    <string name="local_voicemail_greeting_recorded_toast">បានរក្សាទុកសារស្វាគមន៍ផ្ទាល់ខ្លួន</string>
+    <string name="local_voicemail_send_to_voicemail">"បញ្ជូន​ទៅ​សារ​ជា​សំឡេង"</string>
+    <string name="local_voicemail_recording_notification_title">កំពុងថតសារសំឡេងក្នុងឧបករណ៍</string>
+    <string name="local_voicemail_recording_notification_text">អ្នកហៅកំពុងទុកសារ</string>
+    <string name="local_voicemail_notification_channel_name">សារសំឡេងក្នុងឧបករណ៍</string>
+    <string name="local_voicemail_pick_up">ទទួល</string>
+    <string name="local_voicemail_ending_call">កំពុងបញ្ចប់ការហៅសារសំឡេង</string>
+    <string name="local_voicemail_playing_greeting">កំពុងចាក់សារស្វាគមន៍សារសំឡេង</string>
+    <string name="local_voicemail_failed">សារសំឡេងក្នុងឧបករណ៍មិនអាចចូលប្រើសំឡេងការហៅបានទេ</string>
+    <string name="local_voicemail_unsupported">សារសំឡេងក្នុងឧបករណ៍ត្រូវការសំឡេងការហៅទូរសព្ទដែលគាំទ្រ និងការអនុញ្ញាតមីក្រូហ្វូន។ ដោះសោទូរសព្ទរបស់អ្នកដើម្បីកំណត់រចនាសម្ព័ន្ធ។</string>
+    <string name="local_voicemail_greeting_recording">កំពុងថតសារស្វាគមន៍…</string>
+    <string name="local_voicemail_greeting_recording_body">និយាយសារស្វាគមន៍របស់អ្នក បន្ទាប់មករក្សាទុក។ ការថតនឹងឈប់បន្ទាប់ពី 30 វិនាទី។ សំឡេងប៊ីបនឹងត្រូវបានបន្ថែមសម្រាប់អ្នកហៅ។</string>
+    <string name="local_voicemail_greeting_record_failed">មិនអាចថតសារស្វាគមន៍របស់អ្នកបានទេ</string>
+    <string name="local_voicemail_greeting_save">រក្សាទុកសារស្វាគមន៍</string>
+    <string name="local_voicemail_greeting_reset_done">បានស្តារសារស្វាគមន៍លំនាំដើមវិញ</string>
+</resources>

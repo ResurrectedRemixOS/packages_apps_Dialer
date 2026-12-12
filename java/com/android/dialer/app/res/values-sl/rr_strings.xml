@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Slog zaslona klicatelja</string>
+    <string name="caller_screen_style_fullscreen">"Celozaslonsko"</string>
+    <string name="caller_screen_style_cookie">Piškotek</string>
+    <string name="caller_screen_style_hyperos">Slog HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Nadzorni elementi zaslona klica</string>
+    <string name="rounded_call_screen_controls_summary">Uporabi zaokrožene kontrole in tipkovnico z vsakim slogom zaslona klicatelja.</string>
+    <string name="caller_name_announcement_title">Najava imena klicatelja</string>
+    <string name="caller_name_announcement_summary">Na glas izgovori imena dohodnih klicateljev. Upoštevani so načini tihega, vibriranja in Ne moti.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Uporabi ime iz stikov</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Namesto imena, ki ga posreduje omrežje, izgovori ime, shranjeno v Stikih.</string>
+    <string name="caller_announcement_incoming">Dohodni klic od %1$s</string>
+    <string name="caller_announcement_unknown">Dohodni klic od neznanega klicatelja</string>
+    <string name="caller_announcement_private">Dohodni klic od skritega klicatelja</string>
+    <string name="call_history_backup_title">Varnostna kopija zgodovine klicev</string>
+    <string name="call_history_backup_summary">Uvozi ali izvozi zgodovino klicev, ne da bi spremenili stike</string>
+    <string name="export_call_history_title">Izvozi zgodovino klicev</string>
+    <string name="export_call_history_summary">Shrani nedavne klice v datoteko JSON z varnostno kopijo</string>
+    <string name="import_call_history_title">Uvozi zgodovino klicev</string>
+    <string name="import_call_history_summary">Obnovi klice iz varnostne kopije JSON brez ustvarjanja stikov</string>
+    <string name="call_history_permission_required">Potrebno je dovoljenje za dnevnik klicev</string>
+    <string name="call_history_export_complete">Zgodovina klicev je izvožena</string>
+    <string name="call_history_export_failed">Zgodovine klicev ni bilo mogoče izvoziti</string>
+    <string name="call_history_import_complete">Uvoženih klicev: %1$d</string>
+    <string name="call_history_import_failed">Zgodovine klicev ni bilo mogoče uvoziti</string>
+    <string name="compact_floating_bar_title">Kompaktna plavajoča vrstica za krmarjenje</string>
+    <string name="compact_floating_bar_summary">V plavajoči vrstici za krmarjenje prikaži samo ikone</string>
+    <string name="hidden_nav_items_title">Skrij ikone vrstice za krmarjenje</string>
+    <string name="hidden_nav_items_summary">Izberite do 2 ikoni, ki ju želite skriti iz vrstice za krmarjenje</string>
+    <string name="hidden_nav_items_max_limit_toast">Skrijete lahko največ 2 ikoni</string>
+    <string name="hide_keyboard_on_scroll_title">Skrij tipkovnico med pomikanjem</string>
+    <string name="hide_keyboard_on_scroll_summary">Samodejno skrij tipkovnico za iskanje med brskanjem po rezultatih</string>
+    <string name="group_contacts_by_name_title">Razvrsti stike po imenu</string>
+    <string name="group_contacts_by_name_summary">Prikaži stike z enakim imenom skupaj z vsemi njihovimi telefonskimi številkami</string>
+</resources>

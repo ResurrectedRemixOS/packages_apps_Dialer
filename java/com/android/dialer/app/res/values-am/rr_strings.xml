@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">የደዋይ ማያ ስልት</string>
+    <string name="caller_screen_style_fullscreen">"ሙሉ ማያ"</string>
+    <string name="caller_screen_style_cookie">ኩኪ</string>
+    <string name="caller_screen_style_hyperos">HyperOS ስልት</string>
+    <string name="rounded_call_screen_controls_title">የጥሪ ማያ መቆጣጠሪያ UI</string>
+    <string name="rounded_call_screen_controls_summary">በማንኛውም የደዋይ ማያ ስልት የተጠጋጉ መቆጣጠሪያዎችን እና ኪቦርድን ተጠቀም።</string>
+    <string name="caller_name_announcement_title">የደዋይ ስም ማስታወቂያ</string>
+    <string name="caller_name_announcement_summary">የገቢ ደዋዮችን ስም በድምፅ ተናገር። ጸጥታ፣ ንዝረት እና አትረብሽ ሁነታዎች ይከበራሉ።</string>
+    <string name="caller_name_announcement_use_contact_name_title">የተቀመጠውን የእውቂያ ስም ተጠቀም</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ከአውታረ መረቡ ከተገኘው የደዋይ ስም ይልቅ በእውቂያዎች ውስጥ የተቀመጠውን ስም አስታውቅ።</string>
+    <string name="caller_announcement_incoming">ገቢ ጥሪ ከ%1$s</string>
+    <string name="caller_announcement_unknown">ካልታወቀ ደዋይ ገቢ ጥሪ</string>
+    <string name="caller_announcement_private">ከግል ደዋይ ገቢ ጥሪ</string>
+    <string name="call_history_backup_title">የጥሪ ታሪክ ምትኬ</string>
+    <string name="call_history_backup_summary">እውቂያዎችን ሳይቀይሩ የጥሪ ታሪክን ያስመጡ ወይም ይላኩ</string>
+    <string name="export_call_history_title">የጥሪ ታሪክን ላክ</string>
+    <string name="export_call_history_summary">የቅርብ ጊዜ ጥሪዎችዎን ወደ JSON የምትኬ ፋይል ያስቀምጡ</string>
+    <string name="import_call_history_title">የጥሪ ታሪክን አስመጣ</string>
+    <string name="import_call_history_summary">እውቂያዎችን ሳይፈጥሩ ጥሪዎችን ከJSON ምትኬ መልሰው ያምጡ</string>
+    <string name="call_history_permission_required">የጥሪ መዝገብ ፈቃድ ያስፈልጋል</string>
+    <string name="call_history_export_complete">የጥሪ ታሪክ ተልኳል</string>
+    <string name="call_history_export_failed">የጥሪ ታሪክ መላክ አልተቻለም</string>
+    <string name="call_history_import_complete">%1$d ጥሪ(ዎች) ገብቷል</string>
+    <string name="call_history_import_failed">የጥሪ ታሪክ ማስመጣት አልተቻለም</string>
+    <string name="compact_floating_bar_title">የታመቀ ተንሳፋፊ የአሰሳ አሞሌ</string>
+    <string name="compact_floating_bar_summary">በተንሳፋፊው የአሰሳ አሞሌ ላይ አዶዎችን ብቻ አሳይ</string>
+    <string name="hidden_nav_items_title">የአሰሳ አሞሌ አዶዎችን ደብቅ</string>
+    <string name="hidden_nav_items_summary">ከአሰሳ አሞሌው ለመደበቅ እስከ 2 አዶዎችን ምረጥ</string>
+    <string name="hidden_nav_items_max_limit_toast">ቢበዛ 2 አዶዎችን መደበቅ ትችላለህ</string>
+    <string name="hide_keyboard_on_scroll_title">በሚሸብልሉበት ጊዜ ኪቦርድን ደብቅ</string>
+    <string name="hide_keyboard_on_scroll_summary">ውጤቶችን በሚያስሱበት ጊዜ የፍለጋ ኪቦርዱን በራስ-ሰር ደብቅ</string>
+    <string name="group_contacts_by_name_title">እውቂያዎችን በስም ቧድን</string>
+    <string name="group_contacts_by_name_summary">ተመሳሳይ ስም ያላቸውን እውቂያዎች ከሁሉም የስልክ ቁጥሮቻቸው ጋር አንድ ላይ አሳይ</string>
+</resources>

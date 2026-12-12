@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 segundos (padrão)</item>
+        <item>"15 segundos"</item>
+        <item>20 segundos</item>
+        <item>"30 segundos"</item>
+        <item>45 segundos</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 segundos"</item>
+        <item>60 segundos (padrão)</item>
+        <item>90 segundos</item>
+        <item>120 segundos</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Todas as chamadas recebidas</item>
+        <item>Somente contatos salvos</item>
+        <item>Somente números desconhecidos</item>
+    </string-array>
+    <string name="local_voicemail_title">Correio de voz local</string>
+    <string name="local_voicemail_summary">Atende chamadas recebidas localmente no seu aparelho, sem serviços da operadora</string>
+    <string name="local_voicemail_enable_title">Ativar correio de voz no aparelho</string>
+    <string name="local_voicemail_enable_summary">Atende automaticamente chamadas recebidas após um atraso e grava as mensagens do chamador diretamente no armazenamento</string>
+    <string name="local_voicemail_ring_delay_title">Atraso antes de atender</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Escolha um atraso menor que o tempo limite de chamada não atendida da sua operadora.</string>
+    <string name="local_voicemail_save_pending">Não foi possível adicionar o correio de voz à sua caixa de entrada. A gravação foi mantida para nova tentativa.</string>
+    <string name="local_voicemail_max_duration_title">Duração máxima da gravação</string>
+    <string name="local_voicemail_filter_title">Atender chamadas de</string>
+    <string name="local_voicemail_greeting_title">Gravação do correio de voz</string>
+    <string name="local_voicemail_greeting_summary">Tocar mensagem de saudação para quem ligar</string>
+    <string name="local_voicemail_greeting_play">Visualizar saudação padrão</string>
+    <string name="local_voicemail_greeting_record">Gravar saudação personalizada</string>
+    <string name="local_voicemail_greeting_reset">Restaurar saudação padrão</string>
+    <string name="local_voicemail_greeting_recorded_toast">Saudação personalizada guardada</string>
+    <string name="local_voicemail_send_to_voicemail">"Enviar para o correio de voz"</string>
+    <string name="local_voicemail_recording_notification_title">A gravar correio de voz local</string>
+    <string name="local_voicemail_recording_notification_text">Quem ligou está a deixar uma mensagem</string>
+    <string name="local_voicemail_notification_channel_name">Correio de voz local</string>
+    <string name="local_voicemail_pick_up">Atender</string>
+    <string name="local_voicemail_ending_call">A encerrar chamada do correio de voz</string>
+    <string name="local_voicemail_playing_greeting">A reproduzir saudação do correio de voz</string>
+    <string name="local_voicemail_failed">O correio de voz local não conseguiu acessar o áudio da chamada</string>
+    <string name="local_voicemail_unsupported">O correio de voz local requer áudio de chamada celular compatível e permissão de microfone. Desbloqueie seu celular para configurar.</string>
+    <string name="local_voicemail_greeting_recording">A gravar saudação…</string>
+    <string name="local_voicemail_greeting_recording_body">Fale sua saudação e depois guarde. A gravação para após 30 segundos. Um bipe é adicionado para quem ligar.</string>
+    <string name="local_voicemail_greeting_record_failed">Não foi possível gravar sua saudação</string>
+    <string name="local_voicemail_greeting_save">Guardar saudação</string>
+    <string name="local_voicemail_greeting_reset_done">Saudação padrão restaurada</string>
+</resources>

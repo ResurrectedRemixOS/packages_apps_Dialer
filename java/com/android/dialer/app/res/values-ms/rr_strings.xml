@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Gaya skrin pemanggil</string>
+    <string name="caller_screen_style_fullscreen">"Skrin penuh"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Gaya HyperOS</string>
+    <string name="rounded_call_screen_controls_title">UI kawalan skrin panggilan</string>
+    <string name="rounded_call_screen_controls_summary">Gunakan kawalan bulat dan papan kekunci dengan mana-mana gaya skrin pemanggil.</string>
+    <string name="caller_name_announcement_title">Pengumuman nama pemanggil</string>
+    <string name="caller_name_announcement_summary">Umumkan nama pemanggil masuk secara lisan. Mod senyap, getar dan Jangan Ganggu dihormati.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Gunakan nama kenalan tersimpan</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Umumkan nama yang disimpan dalam Kenalan dan bukannya nama pemanggil yang disediakan rangkaian.</string>
+    <string name="caller_announcement_incoming">Panggilan masuk daripada %1$s</string>
+    <string name="caller_announcement_unknown">Panggilan masuk daripada pemanggil tidak diketahui</string>
+    <string name="caller_announcement_private">Panggilan masuk daripada pemanggil persendirian</string>
+    <string name="call_history_backup_title">Sandaran sejarah panggilan</string>
+    <string name="call_history_backup_summary">Import atau eksport sejarah panggilan tanpa menukar kenalan</string>
+    <string name="export_call_history_title">Eksport sejarah panggilan</string>
+    <string name="export_call_history_summary">Simpan panggilan terkini anda ke fail sandaran JSON</string>
+    <string name="import_call_history_title">Import sejarah panggilan</string>
+    <string name="import_call_history_summary">Pulihkan panggilan daripada sandaran JSON tanpa mencipta kenalan</string>
+    <string name="call_history_permission_required">Kebenaran log panggilan diperlukan</string>
+    <string name="call_history_export_complete">Sejarah panggilan dieksport</string>
+    <string name="call_history_export_failed">Sejarah panggilan tidak dapat dieksport</string>
+    <string name="call_history_import_complete">Diimport %1$d panggilan</string>
+    <string name="call_history_import_failed">Sejarah panggilan tidak dapat diimport</string>
+    <string name="compact_floating_bar_title">Bar navigasi terapung padat</string>
+    <string name="compact_floating_bar_summary">Tunjukkan hanya ikon dalam bar navigasi terapung</string>
+    <string name="hidden_nav_items_title">Sembunyikan ikon bar navigasi</string>
+    <string name="hidden_nav_items_summary">Pilih sehingga 2 ikon untuk disembunyikan daripada bar navigasi</string>
+    <string name="hidden_nav_items_max_limit_toast">Anda hanya boleh menyembunyikan paling banyak 2 ikon</string>
+    <string name="hide_keyboard_on_scroll_title">Sembunyikan papan kekunci semasa skrol</string>
+    <string name="hide_keyboard_on_scroll_summary">Sembunyikan papan kekunci carian secara automatik apabila melayari hasil</string>
+    <string name="group_contacts_by_name_title">Kumpulkan kenalan mengikut nama</string>
+    <string name="group_contacts_by_name_summary">Tunjukkan kenalan dengan nama yang sama bersama semua nombor telefonnya</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 سیکنڈ (ڈیفالٹ)</item>
+        <item>"15 سیکنڈ"</item>
+        <item>20 سیکنڈ</item>
+        <item>"30 سیکنڈ"</item>
+        <item>45 سیکنڈ</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 سیکنڈ"</item>
+        <item>60 سیکنڈ (ڈیفالٹ)</item>
+        <item>90 سیکنڈ</item>
+        <item>120 سیکنڈ</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>تمام آنے والی کالیں</item>
+        <item>صرف محفوظ شدہ رابطے</item>
+        <item>صرف نامعلوم نمبرز</item>
+    </string-array>
+    <string name="local_voicemail_title">مقامی وائس میل</string>
+    <string name="local_voicemail_summary">کیریئر سروسز کے بغیر اپنے آلے پر مقامی طور پر کالز کا جواب دیں</string>
+    <string name="local_voicemail_enable_title">آن ڈیوائس وائس میل فعال کریں</string>
+    <string name="local_voicemail_enable_summary">آنے والی کالز کا وقفے کے بعد خودکار جواب دیں اور کالر کے پیغامات براہ راست اسٹوریج میں ریکارڈ کریں</string>
+    <string name="local_voicemail_ring_delay_title">جواب دینے سے پہلے رنگ کا وقفہ</string>
+    <string name="local_voicemail_ring_delay_summary">%s۔ وقفہ اپنے کیریئر کے غیر جوابی کال ٹائم آؤٹ سے کم رکھیں۔</string>
+    <string name="local_voicemail_save_pending">وائس میل آپ کے ان باکس میں شامل نہیں ہو سکا۔ دوبارہ کوشش کے لیے ریکارڈنگ محفوظ ہے۔</string>
+    <string name="local_voicemail_max_duration_title">زیادہ سے زیادہ ریکارڈنگ کا دورانیہ</string>
+    <string name="local_voicemail_filter_title">ان سے کالز کا جواب دیں</string>
+    <string name="local_voicemail_greeting_title">صوتی میل استقبالیہ</string>
+    <string name="local_voicemail_greeting_summary">کالرز کو گریٹنگ پرامپٹ چلائیں</string>
+    <string name="local_voicemail_greeting_play">ڈیفالٹ گریٹنگ کا پیش نظارہ</string>
+    <string name="local_voicemail_greeting_record">حسب ضرورت گریٹنگ ریکارڈ کریں</string>
+    <string name="local_voicemail_greeting_reset">ڈیفالٹ گریٹنگ پر واپس جائیں</string>
+    <string name="local_voicemail_greeting_recorded_toast">حسب ضرورت گریٹنگ محفوظ ہو گئی</string>
+    <string name="local_voicemail_send_to_voicemail">"صوتی میل پر بھیجیں"</string>
+    <string name="local_voicemail_recording_notification_title">مقامی وائس میل ریکارڈ ہو رہا ہے</string>
+    <string name="local_voicemail_recording_notification_text">کالر پیغام چھوڑ رہا ہے</string>
+    <string name="local_voicemail_notification_channel_name">مقامی وائس میل</string>
+    <string name="local_voicemail_pick_up">اٹھائیں</string>
+    <string name="local_voicemail_ending_call">وائس میل کال ختم ہو رہی ہے</string>
+    <string name="local_voicemail_playing_greeting">وائس میل گریٹنگ چل رہی ہے</string>
+    <string name="local_voicemail_failed">مقامی وائس میل کال آڈیو تک رسائی نہیں دے سکا</string>
+    <string name="local_voicemail_unsupported">مقامی وائس میل کے لیے معاون سیلولر کال آڈیو اور مائیکروفون کی اجازت درکار ہے۔ ترتیب دینے کے لیے فون غیر مقفل کریں۔</string>
+    <string name="local_voicemail_greeting_recording">گریٹنگ ریکارڈ ہو رہی ہے…</string>
+    <string name="local_voicemail_greeting_recording_body">اپنی گریٹنگ بولیں، پھر محفوظ کریں۔ ریکارڈنگ 30 سیکنڈ بعد رک جاتی ہے۔ کالرز کے لیے بیپ شامل کی جاتی ہے۔</string>
+    <string name="local_voicemail_greeting_record_failed">آپ کی گریٹنگ ریکارڈ نہیں ہو سکی</string>
+    <string name="local_voicemail_greeting_save">گریٹنگ محفوظ کریں</string>
+    <string name="local_voicemail_greeting_reset_done">ڈیفالٹ گریٹنگ بحال کر دی گئی</string>
+</resources>

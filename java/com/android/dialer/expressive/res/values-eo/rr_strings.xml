@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="expressive_custom_response_hint">Mesaĝo</string>
+    <string name="call_statistics_today">Hodiaŭ</string>
+    <string name="call_statistics_seven_days">7 tagoj</string>
+    <string name="expressive_phone">Telefono</string>
+    <string name="expressive_contacts">Kontaktoj</string>
+    <string name="expressive_settings">Agordoj</string>
+    <string name="expressive_retry">Reprovi</string>
+    <string name="expressive_message">Mesaĝo</string>
+    <string name="expressive_save">Konservi</string>
+    <string name="expressive_delete">Forigi</string>
+    <string name="expressive_cancel">Nuligi</string>
+    <string name="expressive_edit_contact">Redakti kontakton</string>
+    <string name="expressive_speaker">Laŭtparolilo</string>
+    <string name="expressive_earpiece">Telefono</string>
+</resources>

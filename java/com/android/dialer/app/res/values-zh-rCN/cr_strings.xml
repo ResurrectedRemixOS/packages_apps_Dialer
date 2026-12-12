@@ -32,4 +32,13 @@
     <!-- Dialer postcall -->
     <string name="enable_post_call_title">通话结束后通知</string>
     <string name="enable_post_call_summary">在屏幕底部启用呼叫通知</string>
+    <string name="call_recording_autostart_mode_title">自动录音模式</string>
+    <string name="call_recording_autostart_mode_summary">%s。单个联系人的设置优先。</string>
+    <string name="call_recording_autostart_mode_all">所有呼叫</string>
+    <string name="call_recording_autostart_mode_saved_contacts">已保存的联系人</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">未知号码（未保存）</string>
+    <string name="auto_answer_external_audio_title">外接音频时自动接听</string>
+    <string name="auto_answer_external_audio_summary">连接蓝牙、有线或 USB 音频时自动接听来电</string>
+    <string name="hide_call_status_bar_title">通话界面隐藏状态栏</string>
+    <string name="hide_call_status_bar_summary">关闭后，通话期间保持显示状态栏</string>
 </resources>

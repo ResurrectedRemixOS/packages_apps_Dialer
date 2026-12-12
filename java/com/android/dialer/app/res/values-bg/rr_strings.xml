@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Стил на екрана за обаждащ се</string>
+    <string name="caller_screen_style_fullscreen">"Цял екран"</string>
+    <string name="caller_screen_style_cookie">Бисквитка</string>
+    <string name="caller_screen_style_hyperos">HyperOS стил</string>
+    <string name="rounded_call_screen_controls_title">Интерфейс за управление на екрана за обаждане</string>
+    <string name="rounded_call_screen_controls_summary">Използвайте закръглени бутони и клавиатура с всеки стил на екрана за обаждащ се.</string>
+    <string name="caller_name_announcement_title">Съобщаване на името на обаждащия се</string>
+    <string name="caller_name_announcement_summary">Гласово съобщава имената на входящите обаждащи се. Режимите \"Беззвучен\", \"Вибрация\" и \"Не безпокойте\" се зачитат.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Използване на името от контактите</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Съобщава името, запазено в Контакти, вместо името, предоставено от мрежата.</string>
+    <string name="caller_announcement_incoming">Входящо обаждане от %1$s</string>
+    <string name="caller_announcement_unknown">Входящо обаждане от непознат номер</string>
+    <string name="caller_announcement_private">Входящо обаждане от скрит номер</string>
+    <string name="call_history_backup_title">Резервно копие на историята на обажданията</string>
+    <string name="call_history_backup_summary">Импортиране или експортиране на историята на обажданията без промяна на контактите</string>
+    <string name="export_call_history_title">Експортиране на историята на обажданията</string>
+    <string name="export_call_history_summary">Запазва последните ви обаждания във файл с резервно копие в JSON</string>
+    <string name="import_call_history_title">Импортиране на историята на обажданията</string>
+    <string name="import_call_history_summary">Възстановява обажданията от резервно копие в JSON, без да създава контакти</string>
+    <string name="call_history_permission_required">Необходимо е разрешение за журнала на обажданията</string>
+    <string name="call_history_export_complete">Историята на обажданията е експортирана</string>
+    <string name="call_history_export_failed">Историята на обажданията не можа да бъде експортирана</string>
+    <string name="call_history_import_complete">Импортирани обаждания: %1$d</string>
+    <string name="call_history_import_failed">Историята на обажданията не можа да бъде импортирана</string>
+    <string name="compact_floating_bar_title">Компактна плаваща лента за навигация</string>
+    <string name="compact_floating_bar_summary">Показва само иконите в плаващата лента за навигация</string>
+    <string name="hidden_nav_items_title">Скриване на иконите от лентата за навигация</string>
+    <string name="hidden_nav_items_summary">Изберете до 2 икони за скриване от лентата за навигация</string>
+    <string name="hidden_nav_items_max_limit_toast">Можете да скриете най-много 2 икони</string>
+    <string name="hide_keyboard_on_scroll_title">Скриване на клавиатурата при превъртане</string>
+    <string name="hide_keyboard_on_scroll_summary">Автоматично скрива клавиатурата за търсене при разглеждане на резултатите</string>
+    <string name="group_contacts_by_name_title">Групиране на контактите по име</string>
+    <string name="group_contacts_by_name_summary">Показва контактите с едно и също име заедно с всички техни телефонни номера</string>
+</resources>

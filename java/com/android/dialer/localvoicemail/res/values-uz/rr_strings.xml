@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 soniya (standart)</item>
+        <item>"15 soniya"</item>
+        <item>20 soniya</item>
+        <item>"30 soniya"</item>
+        <item>45 soniya</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 soniya"</item>
+        <item>60 soniya (standart)</item>
+        <item>90 soniya</item>
+        <item>120 soniya</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Barcha kiruvchi qo‘ng‘iroqlar</item>
+        <item>Faqat saqlangan kontaktlar</item>
+        <item>Faqat noma\'lum raqamlar</item>
+    </string-array>
+    <string name="local_voicemail_title">Mahalliy ovozli xabar</string>
+    <string name="local_voicemail_summary">Qo‘ng‘iroqlarga operator xizmatisiz qurilmada mahalliy javob berish</string>
+    <string name="local_voicemail_enable_title">Qurilmadagi ovozli xabarni yoqish</string>
+    <string name="local_voicemail_enable_summary">Qo‘ng‘iroqlarga belgilangan kechikishdan keyin avtomatik javob beradi va qo‘ng‘iroq qiluvchilarning xabarlarini to‘g‘ridan-to‘g‘ri xotiraga yozadi</string>
+    <string name="local_voicemail_ring_delay_title">Javob berishdan oldingi jiringlash kechikishi</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Operatorning javobsiz qo‘ng‘iroq vaqt chegarasidan qisqaroq kechikish tanlang.</string>
+    <string name="local_voicemail_save_pending">Ovozli xabar kiruvchilar qutisiga qo‘shilmadi. Yozuv qayta urinish uchun saqlanadi.</string>
+    <string name="local_voicemail_max_duration_title">Yozuvning maksimal davomiyligi</string>
+    <string name="local_voicemail_filter_title">Quyidagilarga javob berish</string>
+    <string name="local_voicemail_greeting_title">Ovozli pochta salomlashuvi</string>
+    <string name="local_voicemail_greeting_summary">Qo‘ng‘iroq qiluvchilarga salomlashuv matnini ijro etish</string>
+    <string name="local_voicemail_greeting_play">Standart salomlashuvni eshitish</string>
+    <string name="local_voicemail_greeting_record">Maxsus salomlashuvni yozish</string>
+    <string name="local_voicemail_greeting_reset">Standart salomlashuvni tiklash</string>
+    <string name="local_voicemail_greeting_recorded_toast">Maxsus salomlashuv saqlandi</string>
+    <string name="local_voicemail_send_to_voicemail">"Ovozli pochtaga yuborish"</string>
+    <string name="local_voicemail_recording_notification_title">Mahalliy ovozli xabar yozilmoqda</string>
+    <string name="local_voicemail_recording_notification_text">Qo‘ng‘iroq qiluvchi xabar qoldirmoqda</string>
+    <string name="local_voicemail_notification_channel_name">Mahalliy ovozli xabar</string>
+    <string name="local_voicemail_pick_up">Javob berish</string>
+    <string name="local_voicemail_ending_call">Ovozli xabar qo‘ng‘irog‘i tugatilmoqda</string>
+    <string name="local_voicemail_playing_greeting">Ovozli xabar salomlashuvi ijro etilmoqda</string>
+    <string name="local_voicemail_failed">Mahalliy ovozli xabar qo‘ng‘iroq audiosiga kira olmadi</string>
+    <string name="local_voicemail_unsupported">Mahalliy ovozli xabar uchun qo‘llab-quvvatlanadigan mobil qo‘ng‘iroq audiosi va mikrofon ruxsati talab etiladi. Sozlash uchun telefon qulfini oching.</string>
+    <string name="local_voicemail_greeting_recording">Salomlashuv yozilmoqda…</string>
+    <string name="local_voicemail_greeting_recording_body">Salomlashuvingizni ayting, so‘ng saqlang. Yozuv 30 soniyadan keyin to‘xtaydi. Qo‘ng‘iroq qiluvchilar uchun signal qo‘shiladi.</string>
+    <string name="local_voicemail_greeting_record_failed">Salomlashuvni yozib bo‘lmadi</string>
+    <string name="local_voicemail_greeting_save">Salomlashuvni saqlash</string>
+    <string name="local_voicemail_greeting_reset_done">Standart salomlashuv tiklandi</string>
+</resources>

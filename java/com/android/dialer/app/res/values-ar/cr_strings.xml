@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"إعدادات أخرى"</string>
+    <string name="call_recording_autostart_title">تشغيل تلقائي لتسجيل المكالمات</string>
+    <string name="call_recording_autostart_mode_title">وضع التسجيل التلقائي</string>
+    <string name="call_recording_autostart_mode_summary">%s. تُعطى الإعدادات الخاصة بكل جهة اتصال الأولوية.</string>
+    <string name="call_recording_autostart_mode_all">جميع المكالمات</string>
+    <string name="call_recording_autostart_mode_saved_contacts">جهات الاتصال المحفوظة</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">أرقام غير محفوظة (غير موجودة في جهات الاتصال)</string>
+    <string name="disable_proximity_sensor_title">تعطيل مستشعر التقارب</string>
+    <string name="disable_proximity_sensor_summary">لا تقم بإيقاف تشغيل الشاشة و اللمس خلال المكالمة بناءً على مستشعر القرب</string>
+    <string name="auto_answer_external_audio_title">الرد التلقائي عند استخدام الصوت الخارجي</string>
+    <string name="auto_answer_external_audio_summary">الرد تلقائيًا على المكالمات الواردة عند توصيل سماعة بلوتوث أو سلكية أو صوت USB</string>
+    <string name="smart_category_title">"خيارات أخرى"</string>
+    <string name="smart_mute_title">كتم الصوت الذكي</string>
+    <string name="smart_mute_summary">كتم المكالمات المستلمة بقلب الجهاز</string>
+    <string name="fullscreen_caller_photo_title">الصورة بكامل الشاشة</string>
+    <string name="fullscreen_caller_photo_summary">عرض صورة ملء الشاشة للمكالمات الواردة والصادرة</string>
+    <string name="hide_call_status_bar_title">إخفاء شريط الحالة على شاشة المكالمة</string>
+    <string name="hide_call_status_bar_summary">أوقف هذا الخيار لإبقاء شريط الحالة ظاهرًا أثناء المكالمات</string>
+    <string name="enable_post_call_title">إشعار ما بعد المكالمة</string>
+    <string name="enable_post_call_summary">تفعيل إشعارات بعد الإتصال في أسفل الشاشة</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Opkaldsskærmens stil</string>
+    <string name="caller_screen_style_fullscreen">"Fuld skærm"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS-stil</string>
+    <string name="rounded_call_screen_controls_title">Brugerflade for opkaldsskærmens knapper</string>
+    <string name="rounded_call_screen_controls_summary">Brug afrundede knapper og taltastatur med alle stile for opkaldsskærm.</string>
+    <string name="caller_name_announcement_title">Oplæsning af opkalderens navn</string>
+    <string name="caller_name_announcement_summary">Læs navnene på indgående opkaldere højt. Lydløs, vibration og Forstyr ikke respekteres.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Brug gemt kontaktnavn</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Læs navnet gemt i Kontakter op i stedet for det navn, netværket sender.</string>
+    <string name="caller_announcement_incoming">Indgående opkald fra %1$s</string>
+    <string name="caller_announcement_unknown">Indgående opkald fra et ukendt nummer</string>
+    <string name="caller_announcement_private">Indgående opkald fra et skjult nummer</string>
+    <string name="call_history_backup_title">Sikkerhedskopi af opkaldshistorik</string>
+    <string name="call_history_backup_summary">Importér eller eksportér opkaldshistorik uden at ændre kontakter</string>
+    <string name="export_call_history_title">Eksportér opkaldshistorik</string>
+    <string name="export_call_history_summary">Gem dine seneste opkald i en JSON-sikkerhedskopifil</string>
+    <string name="import_call_history_title">Importér opkaldshistorik</string>
+    <string name="import_call_history_summary">Gendan opkald fra en JSON-sikkerhedskopi uden at oprette kontakter</string>
+    <string name="call_history_permission_required">Tilladelse til opkaldslog er påkrævet</string>
+    <string name="call_history_export_complete">Opkaldshistorik eksporteret</string>
+    <string name="call_history_export_failed">Opkaldshistorikken kunne ikke eksporteres</string>
+    <string name="call_history_import_complete">Importerede %1$d opkald</string>
+    <string name="call_history_import_failed">Opkaldshistorikken kunne ikke importeres</string>
+    <string name="compact_floating_bar_title">Kompakt svævende navigationslinje</string>
+    <string name="compact_floating_bar_summary">Vis kun ikoner i den svævende navigationslinje</string>
+    <string name="hidden_nav_items_title">Skjul ikoner i navigationslinjen</string>
+    <string name="hidden_nav_items_summary">Vælg op til 2 ikoner, der skal skjules i navigationslinjen</string>
+    <string name="hidden_nav_items_max_limit_toast">Du kan skjule højst 2 ikoner</string>
+    <string name="hide_keyboard_on_scroll_title">Skjul tastatur ved scrolning</string>
+    <string name="hide_keyboard_on_scroll_summary">Skjul søgetastaturet automatisk, når du gennemser resultater</string>
+    <string name="group_contacts_by_name_title">Gruppér kontakter efter navn</string>
+    <string name="group_contacts_by_name_summary">Vis kontakter med samme navn sammen med alle deres telefonnumre</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_notification_access">Varselstilgang</string>
+    <string name="voip_answer">Svar</string>
+    <string name="voip_decline">Avvis</string>
+    <string name="voip_hang_up">Avslutt samtalen</string>
+    <string name="voip_call_ended">Samtalen er ferdig</string>
+    <string name="voip_start_recording">Ta opp samtale</string>
+    <string name="voip_stop_recording">Stopp opptak</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Mtindo wa skrini ya mpigaji</string>
+    <string name="caller_screen_style_fullscreen">"Skrini nzima"</string>
+    <string name="caller_screen_style_cookie">Kuki</string>
+    <string name="caller_screen_style_hyperos">Mtindo wa HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Kiolesura cha udhibiti wa skrini ya simu</string>
+    <string name="rounded_call_screen_controls_summary">Tumia vidhibiti vya mviringo na kibodi ya namba kwa mtindo wowote wa skrini ya mpigaji.</string>
+    <string name="caller_name_announcement_title">Tangazo la jina la mpigaji</string>
+    <string name="caller_name_announcement_summary">Sema majina ya wanaopiga simu zinazoingia kwa sauti. Hali za kimya, mtetemo na Usinisumbue zinaheshimiwa.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Tumia jina lililohifadhiwa</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Tangaza jina lililohifadhiwa kwenye Anwani badala ya jina linalotolewa na mtandao.</string>
+    <string name="caller_announcement_incoming">Simu inayoingia kutoka kwa %1$s</string>
+    <string name="caller_announcement_unknown">Simu inayoingia kutoka kwa mpigaji asiyejulikana</string>
+    <string name="caller_announcement_private">Simu inayoingia kutoka kwa mpigaji wa faragha</string>
+    <string name="call_history_backup_title">Hifadhi nakala ya historia ya simu</string>
+    <string name="call_history_backup_summary">Ingiza au hamisha historia ya simu bila kubadilisha anwani</string>
+    <string name="export_call_history_title">Hamisha historia ya simu</string>
+    <string name="export_call_history_summary">Hifadhi simu zako za hivi karibuni kwenye faili la nakala la JSON</string>
+    <string name="import_call_history_title">Ingiza historia ya simu</string>
+    <string name="import_call_history_summary">Rejesha simu kutoka nakala ya JSON bila kuunda anwani</string>
+    <string name="call_history_permission_required">Ruhusa ya kumbukumbu ya simu inahitajika</string>
+    <string name="call_history_export_complete">Historia ya simu imehamishwa</string>
+    <string name="call_history_export_failed">Historia ya simu haikuweza kuhamishwa</string>
+    <string name="call_history_import_complete">Simu %1$d zimeingizwa</string>
+    <string name="call_history_import_failed">Historia ya simu haikuweza kuingizwa</string>
+    <string name="compact_floating_bar_title">Upau wa kusogeza unaoelea uliobana</string>
+    <string name="compact_floating_bar_summary">Onyesha aikoni pekee kwenye upau wa kusogeza unaoelea</string>
+    <string name="hidden_nav_items_title">Ficha aikoni za upau wa kusogeza</string>
+    <string name="hidden_nav_items_summary">Chagua aikoni hadi 2 za kuficha kwenye upau wa kusogeza</string>
+    <string name="hidden_nav_items_max_limit_toast">Unaweza kuficha aikoni 2 zaidi</string>
+    <string name="hide_keyboard_on_scroll_title">Ficha kibodi unaposogeza</string>
+    <string name="hide_keyboard_on_scroll_summary">Ficha kibodi ya utafutaji kiotomatiki unapovinjari matokeo</string>
+    <string name="group_contacts_by_name_title">Panga anwani kwa jina</string>
+    <string name="group_contacts_by_name_summary">Onyesha anwani zenye jina sawa pamoja na namba zao zote za simu</string>
+</resources>

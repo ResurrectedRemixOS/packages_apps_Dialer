@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 giây (Mặc định)</item>
+        <item>"15 giây"</item>
+        <item>20 giây</item>
+        <item>"30 giây"</item>
+        <item>45 giây</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 giây"</item>
+        <item>60 giây (Mặc định)</item>
+        <item>90 giây</item>
+        <item>120 giây</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Tất cả cuộc gọi đến</item>
+        <item>Chỉ danh bạ đã lưu</item>
+        <item>Chỉ số không xác định</item>
+    </string-array>
+    <string name="local_voicemail_title">Hộp thư thoại cục bộ</string>
+    <string name="local_voicemail_summary">Trả lời cuộc gọi đến ngay trên thiết bị mà không cần dịch vụ nhà mạng</string>
+    <string name="local_voicemail_enable_title">Bật hộp thư thoại trên thiết bị</string>
+    <string name="local_voicemail_enable_summary">Tự động trả lời cuộc gọi đến sau một khoảng trễ và ghi lại lời nhắn của người gọi trực tiếp vào bộ nhớ</string>
+    <string name="local_voicemail_ring_delay_title">Thời gian đổ chuông trước khi trả lời</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Hãy chọn khoảng trễ ngắn hơn thời gian chờ cuộc gọi không trả lời của nhà mạng.</string>
+    <string name="local_voicemail_save_pending">Không thể thêm thư thoại vào hộp thư đến. Bản ghi được giữ lại để thử lại.</string>
+    <string name="local_voicemail_max_duration_title">Thời lượng ghi âm tối đa</string>
+    <string name="local_voicemail_filter_title">Trả lời cuộc gọi từ</string>
+    <string name="local_voicemail_greeting_title">Lời chào thư thoại</string>
+    <string name="local_voicemail_greeting_summary">Phát lời chào cho người gọi</string>
+    <string name="local_voicemail_greeting_play">Xem trước lời chào mặc định</string>
+    <string name="local_voicemail_greeting_record">Ghi lời chào tùy chỉnh</string>
+    <string name="local_voicemail_greeting_reset">Khôi phục lời chào mặc định</string>
+    <string name="local_voicemail_greeting_recorded_toast">Đã lưu lời chào tùy chỉnh</string>
+    <string name="local_voicemail_send_to_voicemail">"Chuyển tới thư thoại"</string>
+    <string name="local_voicemail_recording_notification_title">Đang ghi hộp thư thoại cục bộ</string>
+    <string name="local_voicemail_recording_notification_text">Người gọi đang để lại lời nhắn</string>
+    <string name="local_voicemail_notification_channel_name">Hộp thư thoại cục bộ</string>
+    <string name="local_voicemail_pick_up">Nhấc máy</string>
+    <string name="local_voicemail_ending_call">Đang kết thúc cuộc gọi thư thoại</string>
+    <string name="local_voicemail_playing_greeting">Đang phát lời chào thư thoại</string>
+    <string name="local_voicemail_failed">Hộp thư thoại cục bộ không truy cập được âm thanh cuộc gọi</string>
+    <string name="local_voicemail_unsupported">Hộp thư thoại cục bộ cần âm thanh cuộc gọi di động và quyền micro được hỗ trợ. Mở khóa điện thoại để cấu hình.</string>
+    <string name="local_voicemail_greeting_recording">Đang ghi lời chào…</string>
+    <string name="local_voicemail_greeting_recording_body">Hãy đọc lời chào rồi lưu lại. Ghi âm sẽ dừng sau 30 giây. Một tiếng bíp sẽ được thêm cho người gọi.</string>
+    <string name="local_voicemail_greeting_record_failed">Không thể ghi lời chào của bạn</string>
+    <string name="local_voicemail_greeting_save">Lưu lời chào</string>
+    <string name="local_voicemail_greeting_reset_done">Đã khôi phục lời chào mặc định</string>
+</resources>

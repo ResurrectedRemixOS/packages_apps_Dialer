@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">سبک صفحه تماس</string>
+    <string name="caller_screen_style_fullscreen">"تمام‌صفحه"</string>
+    <string name="caller_screen_style_cookie">کوکی</string>
+    <string name="caller_screen_style_hyperos">سبک HyperOS</string>
+    <string name="rounded_call_screen_controls_title">رابط کاربری کنترل صفحه تماس</string>
+    <string name="rounded_call_screen_controls_summary">کنترل‌های گرد و صفحه کلید را با هر سبک صفحه تماس استفاده کنید.</string>
+    <string name="caller_name_announcement_title">اعلام نام تماس‌گیرنده</string>
+    <string name="caller_name_announcement_summary">نام تماس‌گیرنده‌های ورودی را با صدای بلند اعلام کن. حالت‌های بی‌صدا، لرزش و مزاحم نشوید رعایت می‌شوند.</string>
+    <string name="caller_name_announcement_use_contact_name_title">استفاده از نام ذخیره‌شده در مخاطبین</string>
+    <string name="caller_name_announcement_use_contact_name_summary">به‌جای نامی که شبکه ارسال می‌کند، نامی را که در مخاطبین ذخیره شده اعلام کن.</string>
+    <string name="caller_announcement_incoming">تماس ورودی از %1$s</string>
+    <string name="caller_announcement_unknown">تماس ورودی از تماس‌گیرنده ناشناس</string>
+    <string name="caller_announcement_private">تماس ورودی از تماس‌گیرنده خصوصی</string>
+    <string name="call_history_backup_title">پشتیبان‌گیری از سابقه تماس</string>
+    <string name="call_history_backup_summary">وارد کردن یا خروجی گرفتن از سابقه تماس بدون تغییر مخاطبین</string>
+    <string name="export_call_history_title">خروجی گرفتن از سابقه تماس</string>
+    <string name="export_call_history_summary">ذخیره تماس‌های اخیر در یک فایل پشتیبان JSON</string>
+    <string name="import_call_history_title">وارد کردن سابقه تماس</string>
+    <string name="import_call_history_summary">بازیابی تماس‌ها از یک پشتیبان JSON بدون ایجاد مخاطب</string>
+    <string name="call_history_permission_required">دسترسی به سابقه تماس لازم است</string>
+    <string name="call_history_export_complete">سابقه تماس خروجی گرفته شد</string>
+    <string name="call_history_export_failed">خروجی گرفتن از سابقه تماس انجام نشد</string>
+    <string name="call_history_import_complete">%1$d تماس وارد شد</string>
+    <string name="call_history_import_failed">وارد کردن سابقه تماس انجام نشد</string>
+    <string name="compact_floating_bar_title">نوار پیمایش شناور فشرده</string>
+    <string name="compact_floating_bar_summary">فقط نماد‌ها را در نوار پیمایش شناور نشان بده</string>
+    <string name="hidden_nav_items_title">پنهان کردن نماد‌های نوار پیمایش</string>
+    <string name="hidden_nav_items_summary">حداکثر ۲ نماد را برای پنهان شدن از نوار پیمایش انتخاب کن</string>
+    <string name="hidden_nav_items_max_limit_toast">حداکثر می‌توانید ۲ نماد را پنهان کنید</string>
+    <string name="hide_keyboard_on_scroll_title">پنهان کردن صفحه کلید هنگام اسکرول</string>
+    <string name="hide_keyboard_on_scroll_summary">وقتی در نتایج جستجو مرور می‌کنید، صفحه کلید جستجو به‌طور خودکار پنهان شود</string>
+    <string name="group_contacts_by_name_title">گروه‌بندی مخاطبین بر اساس نام</string>
+    <string name="group_contacts_by_name_summary">مخاطبین با نام یکسان را همراه با همه شماره‌های تلفنشان کنار هم نشان بده</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"इतर सेटिंग्ज"</string>
+    <string name="call_recording_autostart_title">कॉल रेकॉर्डिंग आपोआप सुरू करा</string>
+    <string name="call_recording_autostart_mode_title">स्वयंचलित रेकॉर्डिंग मोड</string>
+    <string name="call_recording_autostart_mode_summary">%s. संपर्कनिहाय सेटिंग्जला प्राधान्य मिळेल.</string>
+    <string name="call_recording_autostart_mode_all">सर्व कॉल</string>
+    <string name="call_recording_autostart_mode_saved_contacts">सेव्ह केलेले संपर्क</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">अज्ञात नंबर (सेव्ह केलेले नाहीत)</string>
+    <string name="disable_proximity_sensor_title">प्रॉक्सिमिटी सेन्सर बंद करा</string>
+    <string name="disable_proximity_sensor_summary">कॉल दरम्यान प्रॉक्सिमिटी सेन्सरच्या आधारे टचस्क्रीन आणि डिस्प्ले बंद करू नका</string>
+    <string name="auto_answer_external_audio_title">बाह्य ऑडिओवर स्वयंचलित उत्तर</string>
+    <string name="auto_answer_external_audio_summary">ब्लूटूथ, वायर्ड किंवा USB ऑडिओ जोडलेला असताना येणाऱ्या कॉलना आपोआप उत्तर द्या</string>
+    <string name="smart_category_title">"इतर पर्याय"</string>
+    <string name="smart_mute_title">स्मार्ट म्यूट</string>
+    <string name="smart_mute_summary">डिव्हाइस फ्लिप करून येणारा कॉल म्यूट करा</string>
+    <string name="fullscreen_caller_photo_title">फुल स्क्रीन कॉलर</string>
+    <string name="fullscreen_caller_photo_summary">कॉलरचा पूर्ण स्क्रीन फोटो किंवा अवतार वापरा. कॉलरच्या नावाच्या आणि नंबरच्या वर गोल अवतार दाखवण्यासाठी बंद करा.</string>
+    <string name="hide_call_status_bar_title">कॉल स्क्रीनवर स्टेटस बार लपवा</string>
+    <string name="hide_call_status_bar_summary">कॉल दरम्यान स्टेटस बार दृश्यमान ठेवण्यासाठी बंद करा</string>
+    <string name="enable_post_call_title">कॉल नंतर स्नॅकबार</string>
+    <string name="enable_post_call_summary">स्क्रीनच्या तळाशी कॉल नंतरच्या सूचना सक्षम करा</string>
+</resources>

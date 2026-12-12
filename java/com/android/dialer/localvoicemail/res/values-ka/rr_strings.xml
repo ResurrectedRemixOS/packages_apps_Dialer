@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 წამი (ნაგულისხმევი)</item>
+        <item>"15 წამი"</item>
+        <item>20 წამი</item>
+        <item>"30 წამი"</item>
+        <item>45 წამი</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 წამი"</item>
+        <item>60 წამი (ნაგულისხმევი)</item>
+        <item>90 წამი</item>
+        <item>120 წამი</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>ყველა შემომავალი ზარი</item>
+        <item>მხოლოდ შენახული კონტაქტები</item>
+        <item>მხოლოდ უცნობი ნომრები</item>
+    </string-array>
+    <string name="local_voicemail_title">ლოკალური ხმოვანი ფოსტა</string>
+    <string name="local_voicemail_summary">შემომავალი ზარებზე პასუხი მოწყობილობაზე ოპერატორის სერვისების გარეშე</string>
+    <string name="local_voicemail_enable_title">მოწყობილობაზე ხმოვანი ფოსტის ჩართვა</string>
+    <string name="local_voicemail_enable_summary">ავტომატურად პასუხობს შემომავალ ზარებს დაგვიანებით და ჩაწერს დამრეკის შეტყობინებებს პირდაპირ მეხსიერებაში</string>
+    <string name="local_voicemail_ring_delay_title">ზარის დაგვიანება პასუხამდე</string>
+    <string name="local_voicemail_ring_delay_summary">%s. აირჩიეთ დაგვიანება, რომელიც ოპერატორის უპასუხო ზარის ვადაზე მოკლეა.</string>
+    <string name="local_voicemail_save_pending">ხმოვანი ფოსტა ვერ დაემატა შემომავალ ფოსტას. ჩანაწერი შენარჩუნებულია ხელახალი ცდისთვის.</string>
+    <string name="local_voicemail_max_duration_title">ჩანაწერის მაქსიმალური ხანგრძლივობა</string>
+    <string name="local_voicemail_filter_title">ვის ზარებზე უპასუხოს</string>
+    <string name="local_voicemail_greeting_title">ხმოვანი ფოსტის მისალმება</string>
+    <string name="local_voicemail_greeting_summary">დამრეკებისთვის მისალმების ხმის დაკვრა</string>
+    <string name="local_voicemail_greeting_play">ნაგულისხმევი მისალმების მოსმენა</string>
+    <string name="local_voicemail_greeting_record">მორგებული მისალმების ჩაწერა</string>
+    <string name="local_voicemail_greeting_reset">ნაგულისხმევ მისალმებაზე დაბრუნება</string>
+    <string name="local_voicemail_greeting_recorded_toast">მორგებული მისალმება შენახულია</string>
+    <string name="local_voicemail_send_to_voicemail">"ხმოვან ფოსტაში გაგზავნა"</string>
+    <string name="local_voicemail_recording_notification_title">ლოკალური ხმოვანი ფოსტის ჩაწერა</string>
+    <string name="local_voicemail_recording_notification_text">დამრეკი შეტყობინებას ტოვებს</string>
+    <string name="local_voicemail_notification_channel_name">ლოკალური ხმოვანი ფოსტა</string>
+    <string name="local_voicemail_pick_up">აღება</string>
+    <string name="local_voicemail_ending_call">ხმოვანი ფოსტის ზარის დასრულება</string>
+    <string name="local_voicemail_playing_greeting">ხმოვანი ფოსტის მისალმების დაკვრა</string>
+    <string name="local_voicemail_failed">ლოკალურ ხმოვან ფოსტას ზარის აუდიოზე წვდომა არ ჰქონდა</string>
+    <string name="local_voicemail_unsupported">ლოკალურ ხმოვან ფოსტას სჭირდება მხარდაჭერილი ზარის ხმა და მიკროფონის ნებართვა. ასაწყობად განბლოკეთ ტელეფონი.</string>
+    <string name="local_voicemail_greeting_recording">მისალმების ჩაწერა…</string>
+    <string name="local_voicemail_greeting_recording_body">თქვით მისალმება და შეინახეთ. ჩაწერა 30 წამის შემდეგ შეჩერდება. დამრეკებისთვის ხმოვანი სიგნალი დაემატება.</string>
+    <string name="local_voicemail_greeting_record_failed">მისალმების ჩაწერა ვერ მოხერხდა</string>
+    <string name="local_voicemail_greeting_save">მისალმების შენახვა</string>
+    <string name="local_voicemail_greeting_reset_done">ნაგულისხმევი მისალმება აღდგენილია</string>
+</resources>

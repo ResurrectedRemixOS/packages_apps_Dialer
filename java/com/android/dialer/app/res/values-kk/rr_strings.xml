@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Қоңырау экранының стилі</string>
+    <string name="caller_screen_style_fullscreen">"Толық экран"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS стилі</string>
+    <string name="rounded_call_screen_controls_title">Қоңырау экранының басқару интерфейсі</string>
+    <string name="rounded_call_screen_controls_summary">Кез келген қоңырау экранының стилімен дөңгелектенген басқару элементтері мен перне тақтасын пайдаланыңыз.</string>
+    <string name="caller_name_announcement_title">Қоңырау шалушының атын айтып хабарлау</string>
+    <string name="caller_name_announcement_summary">Кіріс қоңырау шалушылардың атын дауыстап айтыңыз. Үнсіз, дірілдеу және Мазаламау режимдері ескеріледі.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Сақталған контакт атын пайдалану</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Желі берген қоңырау шалушы атының орнына Контактілерде сақталған атты айтыңыз.</string>
+    <string name="caller_announcement_incoming">%1$s нөмірінен кіріс қоңырау</string>
+    <string name="caller_announcement_unknown">Белгісіз қоңырау шалушыдан кіріс қоңырау</string>
+    <string name="caller_announcement_private">Жасырын қоңырау шалушыдан кіріс қоңырау</string>
+    <string name="call_history_backup_title">Қоңырау тарихының сақтық көшірмесі</string>
+    <string name="call_history_backup_summary">Контактілерді өзгертпей қоңырау тарихын импорттау немесе экспорттау</string>
+    <string name="export_call_history_title">Қоңырау тарихын экспорттау</string>
+    <string name="export_call_history_summary">Соңғы қоңыраулардыңызды JSON сақтық көшірме файлына сақтаңыз</string>
+    <string name="import_call_history_title">Қоңырау тарихын импорттау</string>
+    <string name="import_call_history_summary">Контактілер жасамай, JSON сақтық көшірмесінен қоңыраулар қалпына келтіріңіз</string>
+    <string name="call_history_permission_required">Қоңырау журналына рұқсат қажет</string>
+    <string name="call_history_export_complete">Қоңырау тарихы экспортталды</string>
+    <string name="call_history_export_failed">Қоңырау тарихын экспорттау мүмкін болмады</string>
+    <string name="call_history_import_complete">%1$d қоңырау импортталды</string>
+    <string name="call_history_import_failed">Қоңырау тарихын импорттау мүмкін болмады</string>
+    <string name="compact_floating_bar_title">Ықшам қалқымалы навигация жолағы</string>
+    <string name="compact_floating_bar_summary">Қалқымалы навигация жолағында тек белгішелерді көрсету</string>
+    <string name="hidden_nav_items_title">Навигация жолағы белгішелерін жасыру</string>
+    <string name="hidden_nav_items_summary">Навигация жолағынан жасыру үшін 2 белгішеге дейін таңдаңыз</string>
+    <string name="hidden_nav_items_max_limit_toast">Ең көбі 2 белгішені жасыруға болады</string>
+    <string name="hide_keyboard_on_scroll_title">Айналдырғанда пернетақтаны жасыру</string>
+    <string name="hide_keyboard_on_scroll_summary">Нәтижелерді шолу кезінде іздеу пернетақтасын автоматты жасыру</string>
+    <string name="group_contacts_by_name_title">Контактілерді аты бойынша топтастыру</string>
+    <string name="group_contacts_by_name_summary">Бірдей атты контактілерді барлық телефон нөмірлерімен бірге көрсету</string>
+</resources>

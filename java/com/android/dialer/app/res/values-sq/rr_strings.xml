@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stili i ekranit të thirrësit</string>
+    <string name="caller_screen_style_fullscreen">"Ekrani i plotë"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Stili HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Ndërfaqja e kontrolleve të ekranit të thirrjes</string>
+    <string name="rounded_call_screen_controls_summary">Përdor kontrolle dhe tastierë të rrumbullakosura me çdo stil ekrani thirrësi.</string>
+    <string name="caller_name_announcement_title">Njoftimi i emrit të thirrësit</string>
+    <string name="caller_name_announcement_summary">Lexo me zë emrat e thirrësve hyrës. Modalitetet e heshtur, dridhje dhe Mos shqetëso respektohen.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Përdor emrin e ruajtur të kontaktit</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Lexo emrin e ruajtur në Kontakte në vend të emrit të dhënë nga rrjeti.</string>
+    <string name="caller_announcement_incoming">Thirrje hyrëse nga %1$s</string>
+    <string name="caller_announcement_unknown">Thirrje hyrëse nga një thirrës i panjohur</string>
+    <string name="caller_announcement_private">Thirrje hyrëse nga një thirrës privat</string>
+    <string name="call_history_backup_title">Rezervimi i historikut të thirrjeve</string>
+    <string name="call_history_backup_summary">Importo ose eksporto historikun e thirrjeve pa ndryshuar kontaktet</string>
+    <string name="export_call_history_title">Eksporto historikun e thirrjeve</string>
+    <string name="export_call_history_summary">Ruaj thirrjet e fundit në një skedar rezervë JSON</string>
+    <string name="import_call_history_title">Importo historikun e thirrjeve</string>
+    <string name="import_call_history_summary">Rikthe thirrjet nga një rezervë JSON pa krijuar kontakte</string>
+    <string name="call_history_permission_required">Kërkohet leje për regjistrin e thirrjeve</string>
+    <string name="call_history_export_complete">Historiku i thirrjeve u eksportua</string>
+    <string name="call_history_export_failed">Historiku i thirrjeve nuk mund të eksportohej</string>
+    <string name="call_history_import_complete">U importuan %1$d thirrje</string>
+    <string name="call_history_import_failed">Historiku i thirrjeve nuk mund të importohej</string>
+    <string name="compact_floating_bar_title">Shiriti lundrues kompakt i navigimit</string>
+    <string name="compact_floating_bar_summary">Shfaq vetëm ikonat në shiritin lundrues të navigimit</string>
+    <string name="hidden_nav_items_title">Fshih ikonat e shiritit të navigimit</string>
+    <string name="hidden_nav_items_summary">Zgjidh deri në 2 ikona për t\'i fshehur nga shiriti i navigimit</string>
+    <string name="hidden_nav_items_max_limit_toast">Mund të fshehësh më së shumti 2 ikona</string>
+    <string name="hide_keyboard_on_scroll_title">Fshih tastierën gjatë lëvizjes</string>
+    <string name="hide_keyboard_on_scroll_summary">Fshih automatikisht tastierën e kërkimit kur shfleton rezultatet</string>
+    <string name="group_contacts_by_name_title">Grupo kontaktet sipas emrit</string>
+    <string name="group_contacts_by_name_summary">Shfaq kontaktet me të njëjtin emër bashkë me të gjithë numrat e tyre të telefonit</string>
+</resources>

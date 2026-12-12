@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stil ecran apel</string>
+    <string name="caller_screen_style_fullscreen">"Ecran complet"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Stil HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Interfață de control al apelului</string>
+    <string name="rounded_call_screen_controls_summary">Folosește comenzi și tastatură rotunjite cu orice stil de ecran de apel.</string>
+    <string name="caller_name_announcement_title">Anunțarea numelui apelantului</string>
+    <string name="caller_name_announcement_summary">Rostește cu voce tare numele apelanților care sună. Modurile silențios, vibrație și Nu deranja sunt respectate.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Folosește numele din agendă</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Anunță numele salvat în Agendă în locul numelui trimis de rețea.</string>
+    <string name="caller_announcement_incoming">Apel sosit de la %1$s</string>
+    <string name="caller_announcement_unknown">Apel sosit de la un apelant necunoscut</string>
+    <string name="caller_announcement_private">Apel de intrare de la un apelant privat</string>
+    <string name="call_history_backup_title">Copie de rezervă a istoricului apelurilor</string>
+    <string name="call_history_backup_summary">Importă sau exportă istoricul apelurilor fără a modifica agenda</string>
+    <string name="export_call_history_title">Exportă istoricul apelurilor</string>
+    <string name="export_call_history_summary">Salvează apelurile recente într-un fișier de rezervă JSON</string>
+    <string name="import_call_history_title">Importă istoricul apelurilor</string>
+    <string name="import_call_history_summary">Restaurează apelurile dintr-o copie de rezervă JSON fără a crea contacte</string>
+    <string name="call_history_permission_required">Este necesară permisiunea pentru jurnalul apelurilor</string>
+    <string name="call_history_export_complete">Istoricul apelurilor a fost exportat</string>
+    <string name="call_history_export_failed">Istoricul apelurilor nu a putut fi exportat</string>
+    <string name="call_history_import_failed">Istoricul apelurilor nu a putut fi importat</string>
+    <string name="compact_floating_bar_title">Bară de navigare plutitoare compactă</string>
+    <string name="compact_floating_bar_summary">Afișează doar pictogramele în bara de navigare plutitoare</string>
+    <string name="hidden_nav_items_title">Ascunde pictogramele barei de navigare</string>
+    <string name="hidden_nav_items_summary">Alege până la 2 pictograme de ascuns din bara de navigare</string>
+    <string name="hidden_nav_items_max_limit_toast">Poți ascunde cel mult 2 pictograme</string>
+    <string name="hide_keyboard_on_scroll_title">Ascunde tastatura la derulare</string>
+    <string name="hide_keyboard_on_scroll_summary">Ascunde automat tastatura de căutare când răsfoiești rezultatele</string>
+    <string name="group_contacts_by_name_title">Grupează contactele după nume</string>
+    <string name="group_contacts_by_name_summary">Afișează împreună contactele cu același nume și toate numerele lor de telefon</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">کالر اسکرین کا انداز</string>
+    <string name="caller_screen_style_fullscreen">"مکمل اسکرین"</string>
+    <string name="caller_screen_style_cookie">کُکی</string>
+    <string name="caller_screen_style_hyperos">HyperOS اسٹائل</string>
+    <string name="rounded_call_screen_controls_title">کال اسکرین کنٹرول UI</string>
+    <string name="rounded_call_screen_controls_summary">کسی بھی کالر اسکرین انداز کے ساتھ گول کنٹرولز اور کی پیڈ استعمال کریں۔</string>
+    <string name="caller_name_announcement_title">کالر کا نام اعلان</string>
+    <string name="caller_name_announcement_summary">آنے والے کالرز کے نام بلند آواز سے بولیں۔ خاموش، وائبریٹ اور ڈسٹرب نہ کریں موڈز کا احترام کیا جاتا ہے۔</string>
+    <string name="caller_name_announcement_use_contact_name_title">محفوظ رابطے کا نام استعمال کریں</string>
+    <string name="caller_name_announcement_use_contact_name_summary">نیٹ ورک سے موصول نام کے بجائے رابطوں میں محفوظ نام کا اعلان کریں۔</string>
+    <string name="caller_announcement_incoming">%1$s کی آنے والی کال</string>
+    <string name="caller_announcement_unknown">نامعلوم کالر کی آنے والی کال</string>
+    <string name="caller_announcement_private">نجی کالر کی آنے والی کال</string>
+    <string name="call_history_backup_title">کال ہسٹری بیک اپ</string>
+    <string name="call_history_backup_summary">رابطوں میں تبدیلی کے بغیر کال ہسٹری درآمد یا برآمد کریں</string>
+    <string name="export_call_history_title">کال ہسٹری برآمد کریں</string>
+    <string name="export_call_history_summary">حالیہ کالز کو JSON بیک اپ فائل میں محفوظ کریں</string>
+    <string name="import_call_history_title">کال ہسٹری درآمد کریں</string>
+    <string name="import_call_history_summary">رابطے بنائے بغیر JSON بیک اپ سے کالز بحال کریں</string>
+    <string name="call_history_permission_required">کال لاگ کی اجازت درکار ہے</string>
+    <string name="call_history_export_complete">کال ہسٹری برآمد ہو گئی</string>
+    <string name="call_history_export_failed">کال ہسٹری برآمد نہیں ہو سکی</string>
+    <string name="call_history_import_complete">%1$d کال(یں) درآمد ہو گئیں</string>
+    <string name="call_history_import_failed">کال ہسٹری درآمد نہیں ہو سکی</string>
+    <string name="compact_floating_bar_title">کمپیکٹ فلوٹنگ نیویگیشن بار</string>
+    <string name="compact_floating_bar_summary">فلوٹنگ نیویگیشن بار میں صرف آئیکنز دکھائیں</string>
+    <string name="hidden_nav_items_title">نیویگیشن بار کے آئیکنز چھپائیں</string>
+    <string name="hidden_nav_items_summary">نیویگیشن بار سے زیادہ سے زیادہ 2 آئیکنز چھپانے کے لیے منتخب کریں</string>
+    <string name="hidden_nav_items_max_limit_toast">آپ زیادہ سے زیادہ 2 آئیکنز چھپا سکتے ہیں</string>
+    <string name="hide_keyboard_on_scroll_title">اسکرول کرتے وقت کی بورڈ چھپائیں</string>
+    <string name="hide_keyboard_on_scroll_summary">نتائج دیکھتے وقت خودکار طور پر سرچ کی بورڈ چھپائیں</string>
+    <string name="group_contacts_by_name_title">رابطے نام کے لحاظ سے گروپ کریں</string>
+    <string name="group_contacts_by_name_summary">ایک ہی نام والے رابطے ان کے تمام فون نمبرز کے ساتھ اکٹھے دکھائیں</string>
+</resources>

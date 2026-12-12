@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10초 (기본값)</item>
+        <item>"15초"</item>
+        <item>20초</item>
+        <item>"30초"</item>
+        <item>45초</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30초"</item>
+        <item>60초 (기본값)</item>
+        <item>90초</item>
+        <item>120초</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>모든 수신 전화</item>
+        <item>저장된 연락처만</item>
+        <item>알 수 없는 번호만</item>
+    </string-array>
+    <string name="local_voicemail_title">로컬 음성사서함</string>
+    <string name="local_voicemail_summary">통신사 서비스 없이 기기에서 수신 전화를 직접 응답합니다</string>
+    <string name="local_voicemail_enable_title">기기 내 음성사서함 사용</string>
+    <string name="local_voicemail_enable_summary">수신 전화에 지연 후 자동으로 응답하고 발신자 메시지를 저장소에 바로 녹음합니다</string>
+    <string name="local_voicemail_ring_delay_title">응답 전 벨 지연 시간</string>
+    <string name="local_voicemail_ring_delay_summary">%s. 통신사의 부재중 전화 제한 시간보다 짧은 지연 시간을 선택하세요.</string>
+    <string name="local_voicemail_save_pending">음성사서함을 받은편지함에 추가할 수 없습니다. 재시도를 위해 녹음을 보관합니다.</string>
+    <string name="local_voicemail_max_duration_title">최대 녹음 시간</string>
+    <string name="local_voicemail_filter_title">다음 발신자에게 응답</string>
+    <string name="local_voicemail_greeting_title">음성사서함 인사말</string>
+    <string name="local_voicemail_greeting_summary">발신자에게 안내 인사말 재생</string>
+    <string name="local_voicemail_greeting_play">기본 인사말 미리 듣기</string>
+    <string name="local_voicemail_greeting_record">사용자 지정 인사말 녹음</string>
+    <string name="local_voicemail_greeting_reset">기본 인사말로 되돌리기</string>
+    <string name="local_voicemail_greeting_recorded_toast">사용자 지정 인사말이 저장되었습니다</string>
+    <string name="local_voicemail_send_to_voicemail">"음성사서함으로 보내기"</string>
+    <string name="local_voicemail_recording_notification_title">로컬 음성사서함 녹음 중</string>
+    <string name="local_voicemail_recording_notification_text">발신자가 메시지를 남기는 중</string>
+    <string name="local_voicemail_notification_channel_name">로컬 음성사서함</string>
+    <string name="local_voicemail_pick_up">받기</string>
+    <string name="local_voicemail_ending_call">음성사서함 통화 종료 중</string>
+    <string name="local_voicemail_playing_greeting">음성사서함 인사말 재생 중</string>
+    <string name="local_voicemail_failed">로컬 음성사서함이 통화 오디오에 접근할 수 없습니다</string>
+    <string name="local_voicemail_unsupported">로컬 음성사서함을 사용하려면 지원되는 셀룰러 통화 오디오와 마이크 권한이 필요합니다. 휴대폰 잠금을 해제한 후 설정하세요.</string>
+    <string name="local_voicemail_greeting_recording">인사말 녹음 중…</string>
+    <string name="local_voicemail_greeting_recording_body">인사말을 말한 뒤 저장하세요. 녹음은 30초 후 자동으로 멈추며, 발신자에게는 삐 소리가 추가됩니다.</string>
+    <string name="local_voicemail_greeting_record_failed">인사말을 녹음할 수 없습니다</string>
+    <string name="local_voicemail_greeting_save">인사말 저장</string>
+    <string name="local_voicemail_greeting_reset_done">기본 인사말이 복원되었습니다</string>
+</resources>

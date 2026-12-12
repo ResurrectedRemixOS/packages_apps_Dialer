@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ການຕັ້ງຄ່າອື່ນໆ"</string>
+    <string name="call_recording_autostart_title">ເປີດການບັນທຶກສາຍໂທອັດຕະໂນມັດ</string>
+    <string name="call_recording_autostart_mode_title">ໂໝດບັນທຶກອັດຕະໂນມັດ</string>
+    <string name="call_recording_autostart_mode_summary">%s. ການຕັ້ງຄ່າແຕ່ລະລາຍຊື່ຈະມີຄວາມສຳຄັນກວ່າ.</string>
+    <string name="call_recording_autostart_mode_all">ທຸກການໂທ</string>
+    <string name="call_recording_autostart_mode_saved_contacts">ລາຍຊື່ທີ່ບັນທຶກໄວ້</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">ເບີທີ່ບໍ່ຮູ້ຈັກ (ບໍ່ໄດ້ບັນທຶກ)</string>
+    <string name="disable_proximity_sensor_title">ປິດເຊັນເຊີໃກ້ຕົວ</string>
+    <string name="disable_proximity_sensor_summary">ບໍ່ປິດໜ້າຈໍສຳຜັດ ແລະ ຈໍສະແດງຜົນຕາມເຊັນເຊີໃກ້ຕົວຕອນໂທ</string>
+    <string name="auto_answer_external_audio_title">ຮັບສາຍອັດຕະໂນມັດດ້ວຍອຸປະກອນສຽງພາຍນອກ</string>
+    <string name="auto_answer_external_audio_summary">ຮັບສາຍເຂົ້າອັດຕະໂນມັດເມື່ອເຊື່ອມຕໍ່ສຽງ Bluetooth, ສາຍ ຫຼື USB</string>
+    <string name="smart_category_title">"ໂຕເລືອກ​ອື່ນໆ"</string>
+    <string name="smart_mute_title">ປິດສຽງອັດສະລິຍະ</string>
+    <string name="smart_mute_summary">ປິດສຽງສາຍເຂົ້າໂດຍການພັບ ຫຼື ຫັນອຸປະກອນ</string>
+    <string name="fullscreen_caller_photo_title">ໜ້າຈໍຜູ້ໂທເຕັມຈໍ</string>
+    <string name="fullscreen_caller_photo_summary">ໃຊ້ຮູບຜູ້ໂທ ຫຼື ອາວາຕ້າເຕັມຈໍ. ປິດເພື່ອສະແດງອາວາຕ້າມົນເໜືອຊື່ ແລະ ເບີຜູ້ໂທ.</string>
+    <string name="hide_call_status_bar_title">ເຊື່ອງແຖບສະຖານະໃນໜ້າຈໍສາຍໂທ</string>
+    <string name="hide_call_status_bar_summary">ປິດເພື່ອໃຫ້ແຖບສະຖານະສະແດງຢູ່ລະຫວ່າງການໂທ</string>
+    <string name="enable_post_call_title">ແຖບແຈ້ງເຕືອນຫຼັງໂທ</string>
+    <string name="enable_post_call_summary">ເປີດການແຈ້ງເຕືອນຫຼັງໂທຢູ່ດ້ານລຸ່ມຂອງໜ້າຈໍ</string>
+</resources>

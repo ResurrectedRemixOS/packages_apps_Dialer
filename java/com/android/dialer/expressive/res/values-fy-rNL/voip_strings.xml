@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_hang_up">Petear beëinigje</string>
+    <string name="voip_start_recording">Petear opnimme</string>
+    <string name="voip_stop_recording">Opnimmen stopje</string>
+</resources>

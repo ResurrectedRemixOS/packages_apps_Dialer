@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"മറ്റ് ക്രമീകരണം"</string>
+    <string name="call_recording_autostart_title">കോൾ റെക്കോർഡിംഗ് ഓട്ടോസ്റ്റാർട്ട്</string>
+    <string name="call_recording_autostart_mode_title">ഓട്ടോ റെക്കോർഡിംഗ് മോഡ്</string>
+    <string name="call_recording_autostart_mode_summary">%s. കോൺടാക്റ്റ് അനുസരിച്ചുള്ള ക്രമീകരണങ്ങൾക്കാണ് മുൻഗണന.</string>
+    <string name="call_recording_autostart_mode_all">എല്ലാ കോളുകളും</string>
+    <string name="call_recording_autostart_mode_saved_contacts">സേവ് ചെയ്ത കോൺടാക്റ്റുകൾ</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">അജ്ഞാത നമ്പറുകൾ (സേവ് ചെയ്യാത്തത്)</string>
+    <string name="disable_proximity_sensor_title">പ്രോക്സിമിറ്റി സെൻസർ പ്രവർത്തനരഹിതമാക്കുക</string>
+    <string name="disable_proximity_sensor_summary">പ്രോക്സിമിറ്റി സെൻസർ അടിസ്ഥാനമാക്കി കോളിൽ ടച്ച്‌സ്‌ക്രീനും ഡിസ്‌പ്ലേയും ഓഫാക്കരുത്</string>
+    <string name="auto_answer_external_audio_title">ബാഹ്യ ഓഡിയോയിൽ ഓട്ടോ-ആൻസർ</string>
+    <string name="auto_answer_external_audio_summary">ബ്ലൂടൂത്ത്, വയർഡ് അല്ലെങ്കിൽ USB ഓഡിയോ കണക്ട് ചെയ്യുമ്പോൾ ഇൻകമിംഗ് കോളുകൾക്ക് ഓട്ടോമാറ്റിക്കായി മറുപടി നൽകുക</string>
+    <string name="smart_category_title">"മറ്റ് ഓപ്‌ഷനുകൾ"</string>
+    <string name="smart_mute_title">സ്മാർട്ട് മ്യൂട്ട്</string>
+    <string name="smart_mute_summary">ഉപകരണം മറിച്ചിട്ട് ഇൻകമിംഗ് കോൾ മ്യൂട്ട് ചെയ്യുക</string>
+    <string name="fullscreen_caller_photo_title">ഫുൾ സ്ക്രീൻ കോളർ</string>
+    <string name="fullscreen_caller_photo_summary">ഫുൾ-സ്ക്രീൻ കോളർ ഫോട്ടോ അല്ലെങ്കിൽ അവതാർ ഉപയോഗിക്കുക. ഓഫാക്കിയാൽ വിളിക്കുന്നയാളുടെ പേരിനും നമ്പറിനും മുകളിൽ വൃത്താകൃതിയിലുള്ള അവതാർ കാണിക്കും.</string>
+    <string name="hide_call_status_bar_title">കോൾ സ്ക്രീനിൽ സ്റ്റാറ്റസ് ബാർ മറയ്ക്കുക</string>
+    <string name="hide_call_status_bar_summary">കോൾ സമയത്ത് സ്റ്റാറ്റസ് ബാർ ദൃശ്യമായി നിലനിർത്താൻ ഓഫാക്കുക</string>
+    <string name="enable_post_call_title">കോൾ കഴിഞ്ഞുള്ള സ്നാക്ക്ബാർ</string>
+    <string name="enable_post_call_summary">സ്ക്രീനിന്റെ അടിഭാഗത്ത് കോൾ കഴിഞ്ഞുള്ള അറിയിപ്പുകൾ പ്രവർത്തനക്ഷമമാക്കുക</string>
+</resources>

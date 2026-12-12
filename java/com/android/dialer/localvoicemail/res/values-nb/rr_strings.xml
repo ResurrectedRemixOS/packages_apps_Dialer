@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekunder (standard)</item>
+        <item>"15 sekunder"</item>
+        <item>20 sekunder</item>
+        <item>"30 sekunder"</item>
+        <item>45 sekunder</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekunder"</item>
+        <item>60 sekunder (standard)</item>
+        <item>90 sekunder</item>
+        <item>120 sekunder</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Alle innkommende anrop</item>
+        <item>Bare lagrede kontakter</item>
+        <item>Bare ukjente numre</item>
+    </string-array>
+    <string name="local_voicemail_title">Lokal talepostkasse</string>
+    <string name="local_voicemail_summary">Besvar innkommende anrop lokalt på enheten uten operatørtjenester</string>
+    <string name="local_voicemail_enable_title">Aktiver talepostkasse på enheten</string>
+    <string name="local_voicemail_enable_summary">Besvarer innkommende anrop automatisk etter en forsinkelse og lagrer beskjeder fra oppringere direkte på lagringen</string>
+    <string name="local_voicemail_ring_delay_title">Ringeforsinkelse før svar</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Velg en forsinkelse som er kortere enn operatørens tidsgrense for ubesvarte anrop.</string>
+    <string name="local_voicemail_save_pending">Taleposten kunne ikke legges til i innboksen. Opptaket beholdes for nytt forsøk.</string>
+    <string name="local_voicemail_max_duration_title">Maksimal opptakslengde</string>
+    <string name="local_voicemail_filter_title">Svar på anrop fra</string>
+    <string name="local_voicemail_greeting_title">Taleposthilsen</string>
+    <string name="local_voicemail_greeting_summary">Spill av hilsen for oppringere</string>
+    <string name="local_voicemail_greeting_play">Forhåndslytt standardhilsen</string>
+    <string name="local_voicemail_greeting_record">Ta opp egendefinert hilsen</string>
+    <string name="local_voicemail_greeting_reset">Tilbakestill til standardhilsen</string>
+    <string name="local_voicemail_greeting_recorded_toast">Egendefinert hilsen lagret</string>
+    <string name="local_voicemail_send_to_voicemail">"Send til talepost"</string>
+    <string name="local_voicemail_recording_notification_title">Tar opp lokal talepost</string>
+    <string name="local_voicemail_recording_notification_text">Oppringer legger igjen en beskjed</string>
+    <string name="local_voicemail_notification_channel_name">Lokal talepostkasse</string>
+    <string name="local_voicemail_pick_up">Ta av</string>
+    <string name="local_voicemail_ending_call">Avslutter talepostsamtale</string>
+    <string name="local_voicemail_playing_greeting">Spiller av talepostens hilsen</string>
+    <string name="local_voicemail_failed">Lokal talepostkasse fikk ikke tilgang til samtalelyd</string>
+    <string name="local_voicemail_unsupported">Lokal talepostkasse krever støttet mobil samtalelyd og tillatelse til mikrofon. Lås opp telefonen for å konfigurere den.</string>
+    <string name="local_voicemail_greeting_recording">Tar opp hilsen …</string>
+    <string name="local_voicemail_greeting_recording_body">Si hilsenen din, og lagre den. Opptaket stopper etter 30 sekunder. Et pip legges til for oppringere.</string>
+    <string name="local_voicemail_greeting_record_failed">Kunne ikke ta opp hilsenen din</string>
+    <string name="local_voicemail_greeting_save">Lagre hilsen</string>
+    <string name="local_voicemail_greeting_reset_done">Standardhilsen er gjenopprettet</string>
+</resources>

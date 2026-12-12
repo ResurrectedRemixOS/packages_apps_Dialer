@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">அழைப்புத் திரை பாணி</string>
+    <string name="caller_screen_style_fullscreen">"முழுத்திரை"</string>
+    <string name="caller_screen_style_cookie">குக்கி</string>
+    <string name="caller_screen_style_hyperos">HyperOS பாணி</string>
+    <string name="rounded_call_screen_controls_title">அழைப்புத் திரை கட்டுப்பாட்டு UI</string>
+    <string name="rounded_call_screen_controls_summary">எந்த அழைப்புத் திரை பாணியிலும் வட்டமான கட்டுப்பாடுகளையும் விசைப்பலகையையும் பயன்படுத்து.</string>
+    <string name="caller_name_announcement_title">அழைப்பாளர் பெயர் அறிவிப்பு</string>
+    <string name="caller_name_announcement_summary">உள்வரும் அழைப்பாளர் பெயர்களை உரக்கச் சொல். அமைதி, அதிர்வு மற்றும் தொந்தரவு செய்ய வேண்டாம் முறைகள் மதிக்கப்படும்.</string>
+    <string name="caller_name_announcement_use_contact_name_title">சேமிக்கப்பட்ட தொடர்புப் பெயரைப் பயன்படுத்து</string>
+    <string name="caller_name_announcement_use_contact_name_summary">நெட்வொர்க் வழங்கிய அழைப்பாளர் பெயருக்குப் பதிலாக தொடர்புகளில் சேமிக்கப்பட்ட பெயரை அறிவி.</string>
+    <string name="caller_announcement_incoming">%1$s-இலிருந்து உள்வரும் அழைப்பு</string>
+    <string name="caller_announcement_unknown">அறியப்படாத அழைப்பாளரிடமிருந்து உள்வரும் அழைப்பு</string>
+    <string name="caller_announcement_private">தனிப்பட்ட அழைப்பாளரிடமிருந்து உள்வரும் அழைப்பு</string>
+    <string name="call_history_backup_title">அழைப்பு வரலாற்றுக் காப்புப் பிரதி</string>
+    <string name="call_history_backup_summary">தொடர்புகளை மாற்றாமல் அழைப்பு வரலாற்றை இறக்குமதி அல்லது ஏற்றுமதி செய்</string>
+    <string name="export_call_history_title">அழைப்பு வரலாற்றை ஏற்றுமதி செய்</string>
+    <string name="export_call_history_summary">உங்கள் சமீபத்திய அழைப்புகளை JSON காப்புப் பிரதி கோப்பாகச் சேமி</string>
+    <string name="import_call_history_title">அழைப்பு வரலாற்றை இறக்குமதி செய்</string>
+    <string name="import_call_history_summary">தொடர்புகளை உருவாக்காமல் JSON காப்புப் பிரதியிலிருந்து அழைப்புகளை மீட்டெடு</string>
+    <string name="call_history_permission_required">அழைப்புப் பதிவு அனுமதி தேவை</string>
+    <string name="call_history_export_complete">அழைப்பு வரலாறு ஏற்றுமதி செய்யப்பட்டது</string>
+    <string name="call_history_export_failed">அழைப்பு வரலாற்றை ஏற்றுமதி செய்ய முடியவில்லை</string>
+    <string name="call_history_import_complete">%1$d அழைப்பு(கள்) இறக்குமதி செய்யப்பட்டன</string>
+    <string name="call_history_import_failed">அழைப்பு வரலாற்றை இறக்குமதி செய்ய முடியவில்லை</string>
+    <string name="compact_floating_bar_title">சுருக்கமான மிதக்கும் வழிசெலுத்தல் பட்டி</string>
+    <string name="compact_floating_bar_summary">மிதக்கும் வழிசெலுத்தல் பட்டியில் ஐகான்களை மட்டும் காட்டு</string>
+    <string name="hidden_nav_items_title">வழிசெலுத்தல் பட்டி ஐகான்களை மறை</string>
+    <string name="hidden_nav_items_summary">வழிசெலுத்தல் பட்டியிலிருந்து மறைக்க அதிகபட்சம் 2 ஐகான்களைத் தேர்ந்தெடு</string>
+    <string name="hidden_nav_items_max_limit_toast">அதிகபட்சம் 2 ஐகான்களை மட்டுமே மறைக்க முடியும்</string>
+    <string name="hide_keyboard_on_scroll_title">உருட்டும்போது விசைப்பலகையை மறை</string>
+    <string name="hide_keyboard_on_scroll_summary">முடிவுகளை உலாவும்போது தேடல் விசைப்பலகையைத் தானாக மறை</string>
+    <string name="group_contacts_by_name_title">பெயர் வாரியாகத் தொடர்புகளைக் குழுவாக்கு</string>
+    <string name="group_contacts_by_name_summary">ஒரே பெயருள்ள தொடர்புகளை அவர்களின் அனைத்து தொலைபேசி எண்களுடன் சேர்த்துக் காட்டு</string>
+</resources>

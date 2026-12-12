@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Digər ayarlar"</string>
+    <string name="call_recording_autostart_title">Zəng qeyd etməni avtomatik başlatma</string>
+    <string name="call_recording_autostart_mode_title">Avtomatik yazma rejimi</string>
+    <string name="call_recording_autostart_mode_summary">%s. Kontaktlara görə ayarlar üstünlük təşkil edir.</string>
+    <string name="call_recording_autostart_mode_all">Bütün zənglər</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Yadda saxlanmış kontaktlar</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Naməlum nömrələr (yadda saxlanılmayan)</string>
+    <string name="disable_proximity_sensor_title">Yaxınlıq sensorunu söndür</string>
+    <string name="disable_proximity_sensor_summary">Toxunma ekranını və yaxınlıq sensoruna əsaslanan hüceyrə ekranını söndürməyin</string>
+    <string name="auto_answer_external_audio_title">Xarici audioda avtomatik cavab</string>
+    <string name="auto_answer_external_audio_summary">Bluetooth, kabel və ya USB audio qoşulduqda gələn zənglərə avtomatik cavab verin</string>
+    <string name="smart_category_title">"Digər seçimlər"</string>
+    <string name="smart_mute_title">Ağıllı susdurma</string>
+    <string name="smart_mute_summary">Cihazı çevirərək gələn zəngi susdur</string>
+    <string name="fullscreen_caller_photo_title">Tam ekran şəkil</string>
+    <string name="fullscreen_caller_photo_summary">Gələn və gedən zənglər üçün tam ekran fotoşəkilini göstərin</string>
+    <string name="hide_call_status_bar_title">Zəng ekranında status panelini gizlədin</string>
+    <string name="hide_call_status_bar_summary">Zənglər zamanı status panelini görünən saxlamaq üçün söndürün</string>
+    <string name="enable_post_call_title">Üzən zəng çubuğunu göstərin</string>
+    <string name="enable_post_call_summary">Ekranın altındakı zəngdən sonra bildirişləri aktivləşdirin</string>
+</resources>

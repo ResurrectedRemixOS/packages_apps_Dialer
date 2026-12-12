@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ఇతర సెట్టింగ్‌లు"</string>
+    <string name="call_recording_autostart_title">కాల్ రికార్డింగ్‌ను ఆటోస్టార్ట్ చేయండి</string>
+    <string name="call_recording_autostart_mode_title">ఆటో రికార్డింగ్ మోడ్</string>
+    <string name="call_recording_autostart_mode_summary">%s. కాంటాక్ట్‌కు సంబంధించిన సెట్టింగ్‌లకు ప్రాధాన్యత ఉంటుంది.</string>
+    <string name="call_recording_autostart_mode_all">అన్ని కాల్స్</string>
+    <string name="call_recording_autostart_mode_saved_contacts">సేవ్ చేసిన కాంటాక్ట్‌లు</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">తెలియని నంబర్‌లు (సేవ్ చేయనివి)</string>
+    <string name="disable_proximity_sensor_title">ప్రాక్సిమిటీ సెన్సార్‌ను ఆపివేయండి</string>
+    <string name="disable_proximity_sensor_summary">ప్రాక్సిమిటీ సెన్సార్ ఆధారంగా కాల్ సమయంలో టచ్‌స్క్రీన్ మరియు డిస్‌ప్లేను ఆపివేయవద్దు</string>
+    <string name="auto_answer_external_audio_title">బాహ్య ఆడియోపై ఆటో-ఆన్సర్</string>
+    <string name="auto_answer_external_audio_summary">బ్లూటూత్, వైర్డ్ లేదా USB ఆడియో కనెక్ట్ అయినప్పుడు ఇన్‌కమింగ్ కాల్స్‌కు ఆటోమేటిక్‌గా సమాధానం ఇవ్వండి</string>
+    <string name="smart_category_title">"ఇతర ఆప్షన్‌లు"</string>
+    <string name="smart_mute_title">స్మార్ట్ మ్యూట్</string>
+    <string name="smart_mute_summary">డివైస్‌ను తిప్పడం ద్వారా ఇన్‌కమింగ్ కాల్‌ను మ్యూట్ చేయండి</string>
+    <string name="fullscreen_caller_photo_title">ఫుల్ స్క్రీన్ కాలర్</string>
+    <string name="fullscreen_caller_photo_summary">ఫుల్-స్క్రీన్ కాలర్ ఫోటో లేదా అవతార్‌ను ఉపయోగించండి. ఆఫ్ చేస్తే కాలర్ పేరు మరియు నంబర్ పైన రౌండెడ్ అవతార్ చూపబడుతుంది.</string>
+    <string name="hide_call_status_bar_title">కాల్ స్క్రీన్‌పై స్టేటస్‌ బార్‌ను దాచండి</string>
+    <string name="hide_call_status_bar_summary">కాల్స్ సమయంలో స్టేటస్‌ బార్ కనిపించాలంటే ఆఫ్ చేయండి</string>
+    <string name="enable_post_call_title">కాల్ తర్వాత స్నాక్‌బార్</string>
+    <string name="enable_post_call_summary">స్క్రీన్ దిగువన కాల్ తర్వాత నోటిఫికేషన్‌లను ఎనేబుల్ చేయండి</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">ਕਾਲ ਸਕ੍ਰੀਨ ਸਟਾਈਲ</string>
+    <string name="caller_screen_style_fullscreen">"ਪੂਰੀ-ਸਕ੍ਰੀਨ"</string>
+    <string name="caller_screen_style_cookie">ਕੁਕੀ</string>
+    <string name="caller_screen_style_hyperos">HyperOS ਸਟਾਈਲ</string>
+    <string name="rounded_call_screen_controls_title">ਕਾਲ ਸਕ੍ਰੀਨ ਕੰਟਰੋਲ UI</string>
+    <string name="rounded_call_screen_controls_summary">ਕਿਸੇ ਵੀ ਕਾਲ ਸਕ੍ਰੀਨ ਸਟਾਈਲ ਨਾਲ ਗੋਲ ਕੰਟਰੋਲ ਅਤੇ ਕੀਪੈਡ ਵਰਤੋ।</string>
+    <string name="caller_name_announcement_title">ਕਾਲਰ ਦਾ ਨਾਮ ਐਲਾਨ</string>
+    <string name="caller_name_announcement_summary">ਆਉਣ ਵਾਲੀਆਂ ਕਾਲਾਂ ਦੇ ਕਾਲਰ ਨਾਮ ਉੱਚੀ ਬੋਲੋ। ਸਾਈਲੈਂਟ, ਵਾਈਬ੍ਰੇਟ ਅਤੇ ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਮੋਡ ਦਾ ਆਦਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="caller_name_announcement_use_contact_name_title">ਸੇਵ ਕੀਤਾ ਸੰਪਰਕ ਨਾਮ ਵਰਤੋ</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ਨੈੱਟਵਰਕ ਵੱਲੋਂ ਦਿੱਤੇ ਕਾਲਰ ਨਾਮ ਦੀ ਥਾਂ ਸੰਪਰਕਾਂ ਵਿੱਚ ਸੇਵ ਕੀਤਾ ਨਾਮ ਐਲਾਨੋ।</string>
+    <string name="caller_announcement_incoming">%1$s ਵੱਲੋਂ ਆਉਣ ਵਾਲੀ ਕਾਲ</string>
+    <string name="caller_announcement_unknown">ਅਣਜਾਣ ਕਾਲਰ ਵੱਲੋਂ ਆਉਣ ਵਾਲੀ ਕਾਲ</string>
+    <string name="caller_announcement_private">ਨਿੱਜੀ ਕਾਲਰ ਵੱਲੋਂ ਆਉਣ ਵਾਲੀ ਕਾਲ</string>
+    <string name="call_history_backup_title">ਕਾਲ ਇਤਿਹਾਸ ਬੈਕਅੱਪ</string>
+    <string name="call_history_backup_summary">ਸੰਪਰਕ ਬਦਲੇ ਬਿਨਾਂ ਕਾਲ ਇਤਿਹਾਸ ਆਯਾਤ ਜਾਂ ਨਿਰਯਾਤ ਕਰੋ</string>
+    <string name="export_call_history_title">ਕਾਲ ਇਤਿਹਾਸ ਨਿਰਯਾਤ ਕਰੋ</string>
+    <string name="export_call_history_summary">ਆਪਣੀਆਂ ਹਾਲੀਆ ਕਾਲਾਂ ਨੂੰ JSON ਬੈਕਅੱਪ ਫਾਈਲ ਵਿੱਚ ਸੇਵ ਕਰੋ</string>
+    <string name="import_call_history_title">ਕਾਲ ਇਤਿਹਾਸ ਆਯਾਤ ਕਰੋ</string>
+    <string name="import_call_history_summary">ਸੰਪਰਕ ਬਣਾਏ ਬਿਨਾਂ JSON ਬੈਕਅੱਪ ਤੋਂ ਕਾਲਾਂ ਬਹਾਲ ਕਰੋ</string>
+    <string name="call_history_permission_required">ਕਾਲ ਲੌਗ ਦੀ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ</string>
+    <string name="call_history_export_complete">ਕਾਲ ਇਤਿਹਾਸ ਨਿਰਯਾਤ ਹੋ ਗਿਆ</string>
+    <string name="call_history_export_failed">ਕਾਲ ਇਤਿਹਾਸ ਨਿਰਯਾਤ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="call_history_import_complete">%1$d ਕਾਲ(ਾਂ) ਆਯਾਤ ਕੀਤੀਆਂ ਗਈਆਂ</string>
+    <string name="call_history_import_failed">ਕਾਲ ਇਤਿਹਾਸ ਆਯਾਤ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="compact_floating_bar_title">ਸੰਖੇਪ ਫਲੋਟਿੰਗ ਨੈਵੀਗੇਸ਼ਨ ਵਾਲੀ ਪੱਟੀ</string>
+    <string name="compact_floating_bar_summary">ਫਲੋਟਿੰਗ ਨੈਵੀਗੇਸ਼ਨ ਵਾਲੀ ਪੱਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਆਈਕਨ ਦਿਖਾਓ</string>
+    <string name="hidden_nav_items_title">ਨੈਵੀਗੇਸ਼ਨ ਵਾਲੀ ਪੱਟੀ ਦੇ ਆਈਕਨ ਲੁਕਾਓ</string>
+    <string name="hidden_nav_items_summary">ਨੈਵੀਗੇਸ਼ਨ ਵਾਲੀ ਪੱਟੀ ਤੋਂ ਵੱਧ ਤੋਂ ਵੱਧ 2 ਆਈਕਨ ਚੁਣੋ ਜੋ ਲੁਕਾਉਣੇ ਹਨ</string>
+    <string name="hidden_nav_items_max_limit_toast">ਤੁਸੀਂ ਵੱਧ ਤੋਂ ਵੱਧ 2 ਆਈਕਨ ਲੁਕਾ ਸਕਦੇ ਹੋ</string>
+    <string name="hide_keyboard_on_scroll_title">ਸਕ੍ਰੋਲ ਕਰਨ ਵੇਲੇ ਕੀਬੋਰਡ ਲੁਕਾਓ</string>
+    <string name="hide_keyboard_on_scroll_summary">ਨਤੀਜੇ ਵੇਖਣ ਵੇਲੇ ਖੋਜ ਕੀਬੋਰਡ ਆਪਣੇ ਆਪ ਲੁਕਾਓ</string>
+    <string name="group_contacts_by_name_title">ਸੰਪਰਕ ਨਾਮ ਅਨੁਸਾਰ ਗਰੁੱਪ ਕਰੋ</string>
+    <string name="group_contacts_by_name_summary">ਇੱਕੋ ਨਾਮ ਵਾਲੇ ਸੰਪਰਕ ਉਨ੍ਹਾਂ ਦੇ ਸਾਰੇ ਫ਼ੋਨ ਨੰਬਰਾਂ ਸਮੇਤ ਇਕੱਠੇ ਵਿਖਾਓ</string>
+</resources>

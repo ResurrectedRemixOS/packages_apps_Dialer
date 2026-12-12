@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ሌሎች ቅንብሮች"</string>
+    <string name="call_recording_autostart_title">ጥሪ በራስ-ሰር መቅዳት</string>
+    <string name="call_recording_autostart_mode_title">የራስ-ሰር መቅዳት ሁነታ</string>
+    <string name="call_recording_autostart_mode_summary">%s። የእውቂያ-ተኮር ቅንብሮች ቅድሚያ ይኖራቸዋል።</string>
+    <string name="call_recording_autostart_mode_all">ሁሉም ጥሪዎች</string>
+    <string name="call_recording_autostart_mode_saved_contacts">የተቀመጡ እውቂያዎች</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">ያልታወቁ ቁጥሮች (ያልተቀመጡ)</string>
+    <string name="disable_proximity_sensor_title">የቅርበት ዳሳሽ አጥፋ</string>
+    <string name="disable_proximity_sensor_summary">በቅርበት ዳሳሽ ላይ ተመስርቶ በጥሪ ጊዜ የንክኪ ማያ እና ማሳያውን አታጥፋ</string>
+    <string name="auto_answer_external_audio_title">በውጫዊ ድምፅ ላይ በራስ-መልስ</string>
+    <string name="auto_answer_external_audio_summary">ብሉቱዝ፣ ባለገመድ ወይም USB ድምፅ ሲገናኝ ገቢ ጥሪዎችን በራስ-ሰር መልስ</string>
+    <string name="smart_category_title">"ሌሎች አማራጮች"</string>
+    <string name="smart_mute_title">ብልጥ ድምፅ ማጥፋት</string>
+    <string name="smart_mute_summary">መሣሪያውን በማገላበጥ ገቢ ጥሪውን ድምፅ አጥፋ</string>
+    <string name="fullscreen_caller_photo_title">ሙሉ ማያ ደዋይ</string>
+    <string name="fullscreen_caller_photo_summary">ሙሉ ማያ የደዋይ ፎቶ ወይም አምሳያ ተጠቀም። ሲጠፋ ከደዋዩ ስም እና ቁጥር በላይ የተጠጋጋ አምሳያ ያሳያል።</string>
+    <string name="hide_call_status_bar_title">በጥሪ ማያ ላይ የሁኔታ አሞሌን ደብቅ</string>
+    <string name="hide_call_status_bar_summary">በጥሪዎች ጊዜ የሁኔታ አሞሌው እንዲታይ ለማድረግ አጥፋ</string>
+    <string name="enable_post_call_title">ከጥሪ በኋላ ማሳወቂያ</string>
+    <string name="enable_post_call_summary">ከጥሪ በኋላ ማሳወቂያዎችን በማያ ግርጌ አንቃ</string>
+</resources>

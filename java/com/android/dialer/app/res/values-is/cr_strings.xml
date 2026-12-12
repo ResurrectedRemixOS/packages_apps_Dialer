@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Aðrar stillingar"</string>
+    <string name="call_recording_autostart_title">Sjálfvirk upptaka símtala</string>
+    <string name="call_recording_autostart_mode_title">Sjálfvirkur upptökuhamur</string>
+    <string name="call_recording_autostart_mode_summary">%s. Stillingar fyrir hvern tengilið hafa forgang.</string>
+    <string name="call_recording_autostart_mode_all">Öll símtöl</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Vistaðir tengiliðir</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Óþekkt númer (ekki vistuð)</string>
+    <string name="disable_proximity_sensor_title">Slökkva á nálægðarskynjara</string>
+    <string name="disable_proximity_sensor_summary">Ekki slökkva á snertiskjá og skjá í símtali út frá nálægðarskynjara</string>
+    <string name="auto_answer_external_audio_title">Svara sjálfkrafa um ytra hljóð</string>
+    <string name="auto_answer_external_audio_summary">Svara innhringingum sjálfkrafa þegar Bluetooth-, snúru- eða USB-hljóðbúnaður er tengdur</string>
+    <string name="smart_category_title">"Aðrir valkostir"</string>
+    <string name="smart_mute_title">Snjallþöggun</string>
+    <string name="smart_mute_summary">Þagga niður í innhringingu með því að snúa tækinu við</string>
+    <string name="fullscreen_caller_photo_title">Símtalandi á öllum skjánum</string>
+    <string name="fullscreen_caller_photo_summary">Nota mynd eða auðkenni símtalanda á öllum skjánum. Slökktu á þessu til að sýna ávalt auðkenni fyrir ofan nafn og númer símtalanda.</string>
+    <string name="hide_call_status_bar_title">Fela stöðustiku á símtalsskjá</string>
+    <string name="hide_call_status_bar_summary">Slökktu á þessu til að hafa stöðustikuna sýnilega í símtölum</string>
+    <string name="enable_post_call_title">Skilaboð eftir símtal</string>
+    <string name="enable_post_call_summary">Virkja tilkynningar eftir símtal neðst á skjánum</string>
+</resources>

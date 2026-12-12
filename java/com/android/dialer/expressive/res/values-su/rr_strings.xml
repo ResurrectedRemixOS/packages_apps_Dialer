@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="expressive_phone">Telepon</string>
+    <string name="expressive_contacts">Kontak</string>
+    <string name="expressive_voicemail">Surélékswara</string>
+    <string name="expressive_settings">Sétingan</string>
+    <string name="expressive_earpiece">Telepon</string>
+</resources>

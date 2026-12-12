@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Дуудлагын дэлгэцийн хэв маяг</string>
+    <string name="caller_screen_style_fullscreen">"Бүтэн дэлгэц"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS хэв маяг</string>
+    <string name="rounded_call_screen_controls_title">Дуудлагын дэлгэцийн удирдлагын интерфэйс</string>
+    <string name="rounded_call_screen_controls_summary">Ямар ч дуудлагын дэлгэцийн хэв маягтай дугуй удирдлага, товчлуурын самбарыг ашиглана.</string>
+    <string name="caller_name_announcement_title">Дуудагчийн нэрийг хэлэх</string>
+    <string name="caller_name_announcement_summary">Ирж буй дуудагчийн нэрийг дуугаар хэлнэ. Чимээгүй, чичирхийлэх болон Бүү саад бол горимыг дагана.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Хадгалагдсан харилцагчийн нэрийг ашиглах</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Сүлжээнээс ирсэн нэрийн оронд Харилцагчид хадгалсан нэрийг зарлана.</string>
+    <string name="caller_announcement_incoming">%1$s-аас ирж буй дуудлага</string>
+    <string name="caller_announcement_unknown">Үл мэдэгдэх дугаараас ирж буй дуудлага</string>
+    <string name="caller_announcement_private">Нууцлагдсан дугаараас ирж буй дуудлага</string>
+    <string name="call_history_backup_title">Дуудлагын түүхийн нөөц</string>
+    <string name="call_history_backup_summary">Харилцагчдад өөрчлөлт оруулалгүйгээр дуудлагын түүхийг импортлох эсвэл экспортлох</string>
+    <string name="export_call_history_title">Дуудлагын түүхийг экспортлох</string>
+    <string name="export_call_history_summary">Сүүлийн дуудлагуудаа JSON нөөц файлд хадгалах</string>
+    <string name="import_call_history_title">Дуудлагын түүхийг импортлох</string>
+    <string name="import_call_history_summary">JSON нөөцөөс дуудлагуудыг харилцагч үүсгэлгүйгээр сэргээх</string>
+    <string name="call_history_permission_required">Дуудлагын бүртгэлийн зөвшөөрөл шаардлагатай</string>
+    <string name="call_history_export_complete">Дуудлагын түүхийг экспортлолоо</string>
+    <string name="call_history_export_failed">Дуудлагын түүхийг экспортлож чадсангүй</string>
+    <string name="call_history_import_complete">%1$d дуудлагыг импортлолоо</string>
+    <string name="call_history_import_failed">Дуудлагын түүхийг импортлож чадсангүй</string>
+    <string name="compact_floating_bar_title">Шахуу хөвөгч навигацын самбар</string>
+    <string name="compact_floating_bar_summary">Хөвөгч навигацын самбарт зөвхөн дүрсийг харуулах</string>
+    <string name="hidden_nav_items_title">Навигацын самбарын дүрсийг нуух</string>
+    <string name="hidden_nav_items_summary">Навигацын самбараас нуух 2 хүртэл дүрс сонгоно уу</string>
+    <string name="hidden_nav_items_max_limit_toast">Дээд тал нь 2 дүрсийг нуух боломжтой</string>
+    <string name="hide_keyboard_on_scroll_title">Гүйлгэх үед гарыг нуух</string>
+    <string name="hide_keyboard_on_scroll_summary">Үр дүнг үзэх үед хайлтын гарыг автоматаар нуух</string>
+    <string name="group_contacts_by_name_title">Харилцагчдыг нэрээр бүлэглэх</string>
+    <string name="group_contacts_by_name_summary">Ижил нэртэй харилцагчдыг бүх утасны дугаартай нь хамт харуулах</string>
+</resources>

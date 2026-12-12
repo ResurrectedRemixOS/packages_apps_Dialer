@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_notification_access">Inntrigeadh do bhrathan</string>
+    <string name="voip_answer">Freagair</string>
+    <string name="voip_decline">Diùlt</string>
+    <string name="voip_hang_up">Cuir crìoch air a’ ghairm</string>
+    <string name="voip_call_ended">Crìoch na gairm</string>
+    <string name="voip_start_recording">Clàraich a’ ghairm</string>
+    <string name="voip_stop_recording">Cuir stad air a’ chlàradh</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Ander instellings"</string>
+    <string name="call_recording_autostart_title">Begin oproepopname outomaties</string>
+    <string name="call_recording_autostart_mode_title">Outomatiese opnamemodus</string>
+    <string name="call_recording_autostart_mode_summary">%s. Instellings per kontak het voorrang.</string>
+    <string name="call_recording_autostart_mode_all">Alle oproepe</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Gestoorde kontakte</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Onbekende nommers (nie gestoor nie)</string>
+    <string name="disable_proximity_sensor_title">Skakel nabyheidsensor uit</string>
+    <string name="disable_proximity_sensor_summary">Moenie die raakskerm en skerm tydens \'n oproep afskakel op grond van die nabyheidsensor nie</string>
+    <string name="auto_answer_external_audio_title">Outomatiese antwoord op eksterne klank</string>
+    <string name="auto_answer_external_audio_summary">Beantwoord inkomende oproepe outomaties wanneer Bluetooth-, bedrade of USB-klank gekoppel is</string>
+    <string name="smart_category_title">"Ander opsies"</string>
+    <string name="smart_mute_title">Slim demp</string>
+    <string name="smart_mute_summary">Demp die inkomende oproep deur die toestel om te draai</string>
+    <string name="fullscreen_caller_photo_title">Volskerm-oproeper</string>
+    <string name="fullscreen_caller_photo_summary">Gebruik \'n volskerm-foto of avatar van die oproeper. Skakel af om \'n afgeronde avatar bo die oproeper se naam en nommer te wys.</string>
+    <string name="hide_call_status_bar_title">Verberg statusbalk op oproepskerm</string>
+    <string name="hide_call_status_bar_summary">Skakel af om die statusbalk tydens oproepe sigbaar te hou</string>
+    <string name="enable_post_call_title">Snackbar na oproep</string>
+    <string name="enable_post_call_summary">Skakel kennisgewings na oproepe onderaan die skerm in</string>
+</resources>

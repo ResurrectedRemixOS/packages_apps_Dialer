@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Tetapan lain"</string>
+    <string name="call_recording_autostart_title">Mula rakam panggilan secara automatik</string>
+    <string name="call_recording_autostart_mode_title">Mod rakaman automatik</string>
+    <string name="call_recording_autostart_mode_summary">%s. Tetapan setiap kenalan diutamakan.</string>
+    <string name="call_recording_autostart_mode_all">Semua panggilan</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Kenalan tersimpan</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Nombor tidak diketahui (tidak disimpan)</string>
+    <string name="disable_proximity_sensor_title">Lumpuhkan sensor kedekatan</string>
+    <string name="disable_proximity_sensor_summary">Jangan matikan skrin sentuh dan paparan semasa panggilan berdasarkan sensor kedekatan</string>
+    <string name="auto_answer_external_audio_title">Jawab automatik pada audio luaran</string>
+    <string name="auto_answer_external_audio_summary">Jawab panggilan masuk secara automatik apabila audio Bluetooth, berwayar atau USB disambungkan</string>
+    <string name="smart_category_title">"Pilihan lain"</string>
+    <string name="smart_mute_title">Senyap pintar</string>
+    <string name="smart_mute_summary">Senyapkan panggilan masuk dengan membalikkan peranti</string>
+    <string name="fullscreen_caller_photo_title">Pemanggil Skrin Penuh</string>
+    <string name="fullscreen_caller_photo_summary">Gunakan foto atau avatar pemanggil skrin penuh. Matikan untuk memaparkan avatar bulat di atas nama dan nombor pemanggil.</string>
+    <string name="hide_call_status_bar_title">Sembunyikan bar status pada skrin panggilan</string>
+    <string name="hide_call_status_bar_summary">Matikan untuk mengekalkan bar status kelihatan semasa panggilan</string>
+    <string name="enable_post_call_title">Snackbar selepas panggilan</string>
+    <string name="enable_post_call_summary">Dayakan pemberitahuan selepas panggilan di bahagian bawah skrin</string>
+</resources>

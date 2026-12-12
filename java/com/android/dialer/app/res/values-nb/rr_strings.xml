@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stil for oppringerskjerm</string>
+    <string name="caller_screen_style_fullscreen">"Fullskjerm"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS-stil</string>
+    <string name="rounded_call_screen_controls_title">Brukergrensesnitt for kontroller på samtaleskjerm</string>
+    <string name="rounded_call_screen_controls_summary">Bruk avrundede kontroller og tastatur med alle stiler for oppringerskjerm.</string>
+    <string name="caller_name_announcement_title">Opplesing av oppringers navn</string>
+    <string name="caller_name_announcement_summary">Les opp navnene til innkommende oppringere høyt. Lydløs, vibrasjon og Ikke forstyrr respekteres.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Bruk lagret kontaktnavn</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Les opp navnet som er lagret i Kontakter, i stedet for navnet fra nettverket.</string>
+    <string name="caller_announcement_incoming">Innkommende anrop fra %1$s</string>
+    <string name="caller_announcement_unknown">Innkommende anrop fra ukjent oppringer</string>
+    <string name="caller_announcement_private">Innkommende anrop fra skjult oppringer</string>
+    <string name="call_history_backup_title">Sikkerhetskopi av anropslogg</string>
+    <string name="call_history_backup_summary">Importer eller eksporter anropslogg uten å endre kontakter</string>
+    <string name="export_call_history_title">Eksporter anropslogg</string>
+    <string name="export_call_history_summary">Lagre de nylige anropene dine i en JSON-sikkerhetskopifil</string>
+    <string name="import_call_history_title">Importer anropslogg</string>
+    <string name="import_call_history_summary">Gjenopprett anrop fra en JSON-sikkerhetskopi uten å opprette kontakter</string>
+    <string name="call_history_permission_required">Tillatelse til anropslogg kreves</string>
+    <string name="call_history_export_complete">Anropslogg eksportert</string>
+    <string name="call_history_export_failed">Kunne ikke eksportere anropslogg</string>
+    <string name="call_history_import_complete">Importerte %1$d anrop</string>
+    <string name="call_history_import_failed">Kunne ikke importere anropslogg</string>
+    <string name="compact_floating_bar_title">Kompakt flytende navigasjonsrad</string>
+    <string name="compact_floating_bar_summary">Vis bare ikoner i den flytende navigasjonsraden</string>
+    <string name="hidden_nav_items_title">Skjul ikoner i navigasjonsraden</string>
+    <string name="hidden_nav_items_summary">Velg opptil 2 ikoner å skjule i navigasjonsraden</string>
+    <string name="hidden_nav_items_max_limit_toast">Du kan skjule høyst 2 ikoner</string>
+    <string name="hide_keyboard_on_scroll_title">Skjul tastatur ved rulling</string>
+    <string name="hide_keyboard_on_scroll_summary">Skjul søketastaturet automatisk når du blar i resultatene</string>
+    <string name="group_contacts_by_name_title">Gruppér kontakter etter navn</string>
+    <string name="group_contacts_by_name_summary">Vis kontakter med samme navn sammen med alle telefonnumrene deres</string>
+</resources>

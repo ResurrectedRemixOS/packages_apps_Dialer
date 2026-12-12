@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_notification_access">Rochtain fógraí</string>
+    <string name="voip_answer">Freagra</string>
+    <string name="voip_decline">Diúltú</string>
+    <string name="voip_hang_up">Críochnaigh an glao</string>
+    <string name="voip_call_ended">Glao críochnaithe</string>
+    <string name="voip_start_recording">Taifead glaoch</string>
+    <string name="voip_stop_recording">Stop taifeadadh</string>
+</resources>

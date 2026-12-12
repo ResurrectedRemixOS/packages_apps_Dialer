@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Chế độ cài đặt khác"</string>
+    <string name="call_recording_autostart_title">Tự động ghi âm cuộc gọi</string>
+    <string name="call_recording_autostart_mode_title">Chế độ tự động ghi âm</string>
+    <string name="call_recording_autostart_mode_summary">%s. Cài đặt riêng cho từng liên hệ được ưu tiên.</string>
+    <string name="call_recording_autostart_mode_all">Tất cả các cuộc gọi</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Liên hệ đã lưu</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Số không xác định (chưa lưu)</string>
+    <string name="disable_proximity_sensor_title">Tắt cảm biến tiệm cận</string>
+    <string name="disable_proximity_sensor_summary">Màn hình sẽ không tắt khi đang có cuộc gọi</string>
+    <string name="auto_answer_external_audio_title">Tự động trả lời khi có âm thanh ngoài</string>
+    <string name="auto_answer_external_audio_summary">Tự động trả lời cuộc gọi đến khi kết nối âm thanh Bluetooth, có dây hoặc USB</string>
+    <string name="smart_category_title">"Tùy chọn khác"</string>
+    <string name="smart_mute_title">Tắt tiếng thông minh</string>
+    <string name="smart_mute_summary">Úp điện thoại để tắt tiếng cuộc gọi đến</string>
+    <string name="fullscreen_caller_photo_title">Ảnh toàn màn hình</string>
+    <string name="fullscreen_caller_photo_summary">Hiển thị hình ảnh người gọi toàn màn hình</string>
+    <string name="hide_call_status_bar_title">Ẩn thanh trạng thái trên màn hình cuộc gọi</string>
+    <string name="hide_call_status_bar_summary">Tắt để giữ thanh trạng thái hiển thị trong cuộc gọi</string>
+    <string name="enable_post_call_title">Hiện cuộc gọi trên thanh tạm thời</string>
+    <string name="enable_post_call_summary">Bật thông tin cuộc gọi ở dưới cùng của màn hình</string>
+</resources>

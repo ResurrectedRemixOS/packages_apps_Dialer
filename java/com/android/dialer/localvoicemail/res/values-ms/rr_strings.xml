@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 saat (Lalai)</item>
+        <item>"15 saat"</item>
+        <item>20 saat</item>
+        <item>"30 saat"</item>
+        <item>45 saat</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 saat"</item>
+        <item>60 saat (Lalai)</item>
+        <item>90 saat</item>
+        <item>120 saat</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Semua panggilan masuk</item>
+        <item>Kenalan tersimpan sahaja</item>
+        <item>Nombor tidak diketahui sahaja</item>
+    </string-array>
+    <string name="local_voicemail_title">Mel suara tempatan</string>
+    <string name="local_voicemail_summary">Jawab panggilan masuk secara tempatan pada peranti anda tanpa perkhidmatan pembawa</string>
+    <string name="local_voicemail_enable_title">Dayakan mel suara pada peranti</string>
+    <string name="local_voicemail_enable_summary">Jawab panggilan masuk secara automatik selepas kelewatan dan rakam mesej pemanggil terus ke storan</string>
+    <string name="local_voicemail_ring_delay_title">Kelewatan dering sebelum menjawab</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Pilih kelewatan yang lebih pendek daripada had masa panggilan tidak dijawab pembawa anda.</string>
+    <string name="local_voicemail_save_pending">Mel suara tidak dapat ditambah ke peti masuk anda. Rakaman disimpan untuk dicuba semula.</string>
+    <string name="local_voicemail_max_duration_title">Tempoh rakaman maksimum</string>
+    <string name="local_voicemail_filter_title">Balas panggilan daripada</string>
+    <string name="local_voicemail_greeting_title">Sapaan mel suara</string>
+    <string name="local_voicemail_greeting_summary">Mainkan gesaan salam kepada pemanggil</string>
+    <string name="local_voicemail_greeting_play">Pratonton salam lalai</string>
+    <string name="local_voicemail_greeting_record">Rakam ucapan tersuai</string>
+    <string name="local_voicemail_greeting_reset">Tetapkan semula kepada ucapan lalai</string>
+    <string name="local_voicemail_greeting_recorded_toast">Ucapan tersuai disimpan</string>
+    <string name="local_voicemail_send_to_voicemail">"Hantar ke Mel Suara"</string>
+    <string name="local_voicemail_recording_notification_title">Merakam mel suara tempatan</string>
+    <string name="local_voicemail_recording_notification_text">Pemanggil sedang meninggalkan mesej</string>
+    <string name="local_voicemail_notification_channel_name">Mel suara tempatan</string>
+    <string name="local_voicemail_pick_up">Angkat</string>
+    <string name="local_voicemail_ending_call">Menamatkan panggilan mel suara</string>
+    <string name="local_voicemail_playing_greeting">Memainkan ucapan mel suara</string>
+    <string name="local_voicemail_failed">Mel suara tempatan tidak dapat mengakses audio panggilan</string>
+    <string name="local_voicemail_unsupported">Mel suara tempatan memerlukan audio panggilan selular yang disokong dan kebenaran mikrofon. Buka kunci telefon anda untuk mengkonfigurasinya.</string>
+    <string name="local_voicemail_greeting_recording">Merakam ucapan…</string>
+    <string name="local_voicemail_greeting_recording_body">Tuturkan ucapan anda, kemudian simpannya. Rakaman berhenti selepas 30 saat. Bunyi bip ditambah untuk pemanggil.</string>
+    <string name="local_voicemail_greeting_record_failed">Ucapan anda tidak dapat dirakam</string>
+    <string name="local_voicemail_greeting_save">Simpan salam</string>
+    <string name="local_voicemail_greeting_reset_done">Salam lalai dipulihkan</string>
+</resources>

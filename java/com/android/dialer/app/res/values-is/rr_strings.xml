@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stíll símtalsskjás</string>
+    <string name="caller_screen_style_fullscreen">"Allur skjárinn"</string>
+    <string name="caller_screen_style_cookie">Smákaka</string>
+    <string name="caller_screen_style_hyperos">HyperOS-stíll</string>
+    <string name="rounded_call_screen_controls_title">Viðmót stjórnunar á símtalsskjá</string>
+    <string name="rounded_call_screen_controls_summary">Nota ávöl stjórntæki og talnaborð með hvaða stíl símtalsskjás sem er.</string>
+    <string name="caller_name_announcement_title">Upplestur nafns símtalanda</string>
+    <string name="caller_name_announcement_summary">Lesa upp nöfn símtalenda við innhringingu. Þöglar stillingar, titringur og Ónáðið ekki eru virt.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Nota vistað nafn tengiliðs</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Lesa upp nafnið sem er vistað í tengiliðum í stað nafns sem kemur frá símkerfinu.</string>
+    <string name="caller_announcement_incoming">Innhringing frá %1$s</string>
+    <string name="caller_announcement_unknown">Innhringing frá óþekktum símtalenda</string>
+    <string name="caller_announcement_private">Innhringing frá földu númeri</string>
+    <string name="call_history_backup_title">Öryggisafrit símtalaferils</string>
+    <string name="call_history_backup_summary">Flytja inn eða út símtalaferil án þess að breyta tengiliðum</string>
+    <string name="export_call_history_title">Flytja út símtalaferil</string>
+    <string name="export_call_history_summary">Vista nýleg símtöl í JSON-öryggisafritaskrá</string>
+    <string name="import_call_history_title">Flytja inn símtalaferil</string>
+    <string name="import_call_history_summary">Endurheimta símtöl úr JSON-öryggisafriti án þess að búa til tengiliði</string>
+    <string name="call_history_permission_required">Heimild fyrir símtalaskrá er nauðsynleg</string>
+    <string name="call_history_export_complete">Símtalaferill fluttur út</string>
+    <string name="call_history_export_failed">Ekki tókst að flytja út símtalaferil</string>
+    <string name="call_history_import_complete">Innflutt símtöl: %1$d</string>
+    <string name="call_history_import_failed">Ekki tókst að flytja inn símtalaferil</string>
+    <string name="compact_floating_bar_title">Þétt fljótandi yfirlitsstika</string>
+    <string name="compact_floating_bar_summary">Sýna aðeins tákn í fljótandi yfirlitsstiku</string>
+    <string name="hidden_nav_items_title">Fela tákn yfirlitsstikunnar</string>
+    <string name="hidden_nav_items_summary">Veldu allt að 2 tákn til að fela á yfirlitsstikunni</string>
+    <string name="hidden_nav_items_max_limit_toast">Þú getur falið mest 2 tákn</string>
+    <string name="hide_keyboard_on_scroll_title">Fela lyklaborð við skrun</string>
+    <string name="hide_keyboard_on_scroll_summary">Fela leitarlyklaborðið sjálfkrafa við skoðun niðurstaðna</string>
+    <string name="group_contacts_by_name_title">Flokka tengiliði eftir nafni</string>
+    <string name="group_contacts_by_name_summary">Sýna tengiliði með sama nafni saman ásamt öllum símanúmerum þeirra</string>
+</resources>

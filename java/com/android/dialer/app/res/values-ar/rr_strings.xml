@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">نمط شاشة المتصل</string>
+    <string name="caller_screen_style_fullscreen">"ملء الشاشة"</string>
+    <string name="caller_screen_style_cookie">كوكي</string>
+    <string name="caller_screen_style_hyperos">نمط HyperOS</string>
+    <string name="rounded_call_screen_controls_title">واجهة التحكم في شاشة المكالمة</string>
+    <string name="rounded_call_screen_controls_summary">استخدم عناصر تحكم دائرية ولوحة المفاتيح مع أي نمط لشاشة المتصل.</string>
+    <string name="caller_name_announcement_title">الإعلان عن اسم المتصل</string>
+    <string name="caller_name_announcement_summary">النطق بأسماء المتصلين الواردين بصوت عالٍ. يُحترم وضع الصامت والاهتزاز وعدم الإزعاج.</string>
+    <string name="caller_name_announcement_use_contact_name_title">استخدام اسم جهة الاتصال المحفوظ</string>
+    <string name="caller_name_announcement_use_contact_name_summary">الإعلان عن الاسم المحفوظ في جهات الاتصال بدلًا من الاسم الذي تقدمه الشبكة.</string>
+    <string name="caller_announcement_incoming">مكالمة واردة من %1$s</string>
+    <string name="caller_announcement_unknown">مكالمة واردة من متصل غير معروف</string>
+    <string name="caller_announcement_private">مكالمة واردة من متصل خاص</string>
+    <string name="call_history_backup_title">النسخ الاحتياطي لسجل المكالمات</string>
+    <string name="call_history_backup_summary">استيراد سجل المكالمات أو تصديره دون تغيير جهات الاتصال</string>
+    <string name="export_call_history_title">تصدير سجل المكالمات</string>
+    <string name="export_call_history_summary">حفظ المكالمات الأخيرة في ملف نسخ احتياطي بصيغة JSON</string>
+    <string name="import_call_history_title">استيراد سجل المكالمات</string>
+    <string name="import_call_history_summary">استعادة المكالمات من نسخة احتياطية بصيغة JSON دون إنشاء جهات اتصال</string>
+    <string name="call_history_permission_required">يلزم إذن سجل المكالمات</string>
+    <string name="call_history_export_complete">تم تصدير سجل المكالمات</string>
+    <string name="call_history_export_failed">تعذّر تصدير سجل المكالمات</string>
+    <string name="call_history_import_complete">تم استيراد %1$d مكالمة</string>
+    <string name="call_history_import_failed">تعذّر استيراد سجل المكالمات</string>
+    <string name="compact_floating_bar_title">شريط التنقل العائم المضغوط</string>
+    <string name="compact_floating_bar_summary">إظهار الأيقونات فقط في شريط التنقل العائم</string>
+    <string name="hidden_nav_items_title">إخفاء أيقونات شريط التنقل</string>
+    <string name="hidden_nav_items_summary">اختر حتى أيقونتين لإخفائهما من شريط التنقل</string>
+    <string name="hidden_nav_items_max_limit_toast">يمكنك إخفاء أيقونتين كحد أقصى</string>
+    <string name="hide_keyboard_on_scroll_title">إخفاء لوحة المفاتيح عند التمرير</string>
+    <string name="hide_keyboard_on_scroll_summary">أخفِ لوحة المفاتيح تلقائيًا عند تصفح النتائج</string>
+    <string name="group_contacts_by_name_title">تجميع جهات الاتصال حسب الاسم</string>
+    <string name="group_contacts_by_name_summary">إظهار جهات الاتصال ذات الاسم نفسه معًا مع جميع أرقام هواتفها</string>
+</resources>

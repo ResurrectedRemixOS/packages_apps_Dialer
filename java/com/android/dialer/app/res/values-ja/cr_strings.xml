@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"その他の設定"</string>
+    <string name="call_recording_autostart_title">通話を自動的に録音する</string>
+    <string name="call_recording_autostart_mode_title">自動録音モード</string>
+    <string name="call_recording_autostart_mode_summary">%s。連絡先ごとの設定が優先されます。</string>
+    <string name="call_recording_autostart_mode_all">すべての通話</string>
+    <string name="call_recording_autostart_mode_saved_contacts">保存済みの連絡先</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">不明な番号（未保存）</string>
+    <string name="disable_proximity_sensor_title">近接センサーを無効化</string>
+    <string name="disable_proximity_sensor_summary">近接センサーが有効でも通話中にタッチパネルを消灯しない</string>
+    <string name="auto_answer_external_audio_title">外部オーディオで自動応答</string>
+    <string name="auto_answer_external_audio_summary">Bluetooth、有線、または USB オーディオが接続されている場合、着信に自動で応答します</string>
+    <string name="smart_category_title">"その他のオプション"</string>
+    <string name="smart_mute_title">スマートミュート</string>
+    <string name="smart_mute_summary">端末を裏返しにして着信をミュートする</string>
+    <string name="fullscreen_caller_photo_title">全画面の写真</string>
+    <string name="fullscreen_caller_photo_summary">電話の着信や発信時に全画面の写真を表示する</string>
+    <string name="hide_call_status_bar_title">通話画面でステータスバーを非表示</string>
+    <string name="hide_call_status_bar_summary">オフにすると、通話中もステータスバーが表示されます</string>
+    <string name="enable_post_call_title">通話後のスナックバー</string>
+    <string name="enable_post_call_summary">画面の下部に通話後の通知を表示します</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Beste ezarpen batzuk"</string>
+    <string name="call_recording_autostart_title">Deiaren grabazioa automatikoki hasi</string>
+    <string name="call_recording_autostart_mode_title">Grabaketa modu automatikoa</string>
+    <string name="call_recording_autostart_mode_summary">%s. Kontaktu bakoitzeko ezarpenek lehentasuna dute.</string>
+    <string name="call_recording_autostart_mode_all">Dei guztiak</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Gordetako kontaktuak</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Zenbaki ezezagunak (gorde gabeak)</string>
+    <string name="disable_proximity_sensor_title">Desgaitu gertutasun sentsorea</string>
+    <string name="disable_proximity_sensor_summary">Ez itzali ukipen-pantaila eta pantaila deian gertutasun sentsorearen arabera</string>
+    <string name="auto_answer_external_audio_title">Automatikoki erantzun kanpoko audioan</string>
+    <string name="auto_answer_external_audio_summary">Erantzun automatikoki sarrerako deiei Bluetooth, kable bidezko edo USB audioa konektatuta dagoenean</string>
+    <string name="smart_category_title">"Beste aukera batzuk"</string>
+    <string name="smart_mute_title">Mutu adimentsua</string>
+    <string name="smart_mute_summary">Isildu sarrerako deia gailua buruz behera jarriz</string>
+    <string name="fullscreen_caller_photo_title">Deitzailea pantaila osoan</string>
+    <string name="fullscreen_caller_photo_summary">Erabili deitzailearen argazki edo avatar pantaila osoan. Desaktibatuta, avatar biribildua erakutsiko da deitzailearen izenaren eta zenbakiaren gainean.</string>
+    <string name="hide_call_status_bar_title">Ezkutatu egoera-barra dei pantailan</string>
+    <string name="hide_call_status_bar_summary">Desaktibatu egoera-barra deietan ikusgai mantentzeko</string>
+    <string name="enable_post_call_title">Deiaren ondorengo jakinarazpen-barra</string>
+    <string name="enable_post_call_summary">Gaitu deiaren ondorengo jakinarazpenak pantailaren behealdean</string>
+</resources>

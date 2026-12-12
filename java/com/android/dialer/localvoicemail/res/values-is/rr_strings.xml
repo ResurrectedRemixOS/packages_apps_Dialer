@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekúndur (sjálfgefið)</item>
+        <item>"15 sekúndur"</item>
+        <item>20 sekúndur</item>
+        <item>"30 sekúndur"</item>
+        <item>45 sekúndur</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekúndur"</item>
+        <item>60 sekúndur (sjálfgefið)</item>
+        <item>90 sekúndur</item>
+        <item>120 sekúndur</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Öll innhringiköll</item>
+        <item>Aðeins vistaðir tengiliðir</item>
+        <item>Aðeins óþekkt númer</item>
+    </string-array>
+    <string name="local_voicemail_title">Staðbundið talhólf</string>
+    <string name="local_voicemail_summary">Svara innhringingum staðbundið í tækinu án símafyrirtækisþjónustu</string>
+    <string name="local_voicemail_enable_title">Virkja talhólf í tæki</string>
+    <string name="local_voicemail_enable_summary">Svarar innhringingum sjálfkrafa eftir töf og vistar skilaboð hringjenda beint í geymslu</string>
+    <string name="local_voicemail_ring_delay_title">Hringitöf áður en svarað er</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Veldu töf sem er styttri en tímamörk símafyrirtækisins fyrir ósvöruð símtöl.</string>
+    <string name="local_voicemail_save_pending">Ekki tókst að bæta talhólfsskilaboðinu við pósthólfið þitt. Upptakan er geymd til endurtilraunar.</string>
+    <string name="local_voicemail_max_duration_title">Hámarkslengd upptöku</string>
+    <string name="local_voicemail_filter_title">Svara símtölum frá</string>
+    <string name="local_voicemail_greeting_title">Talhólfskveðja</string>
+    <string name="local_voicemail_greeting_summary">Spila kveðjuhvatningu fyrir hringjendur</string>
+    <string name="local_voicemail_greeting_play">Forskoðun sjálfgefinnar kveðju</string>
+    <string name="local_voicemail_greeting_record">Taka upp sérsniðna kveðju</string>
+    <string name="local_voicemail_greeting_reset">Endurstilla í sjálfgefna kveðju</string>
+    <string name="local_voicemail_greeting_recorded_toast">Sérsniðin kveðja vistuð</string>
+    <string name="local_voicemail_send_to_voicemail">"Senda í talhólf"</string>
+    <string name="local_voicemail_recording_notification_title">Tek upp staðbundið talhólf</string>
+    <string name="local_voicemail_recording_notification_text">Hringjandi skilur eftir skilaboð</string>
+    <string name="local_voicemail_notification_channel_name">Staðbundið talhólf</string>
+    <string name="local_voicemail_pick_up">Svara</string>
+    <string name="local_voicemail_ending_call">Lýkur talhólfssímtali</string>
+    <string name="local_voicemail_playing_greeting">Spila kveðju talhólfs</string>
+    <string name="local_voicemail_failed">Staðbundið talhólf komst ekki í hljóð símtalsins</string>
+    <string name="local_voicemail_unsupported">Staðbundið talhólf krefst studds hljóðs farsímasímtala og hljóðnemaheimildar. Opnaðu símann til að stilla það.</string>
+    <string name="local_voicemail_greeting_recording">Tek upp kveðju…</string>
+    <string name="local_voicemail_greeting_recording_body">Talaðu kveðjuna þína og vistaðu hana. Upptakan stöðvast eftir 30 sekúndur. Piplhljóð er bætt við fyrir hringjendur.</string>
+    <string name="local_voicemail_greeting_record_failed">Ekki tókst að taka upp kveðjuna þína</string>
+    <string name="local_voicemail_greeting_save">Vista kveðju</string>
+    <string name="local_voicemail_greeting_reset_done">Sjálfgefin kveðja endurheimt</string>
+</resources>

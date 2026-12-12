@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Caller screen style → Զանգահարողի էկրանի ոճ</string>
+    <string name="caller_screen_style_fullscreen">"Լիաէկրան"</string>
+    <string name="caller_screen_style_cookie">Cookie → Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS Style → HyperOS ոճ</string>
+    <string name="rounded_call_screen_controls_title">Call screen control UI → Զանգի էկրանի կառավարման միջերես</string>
+    <string name="rounded_call_screen_controls_summary">Use rounded controls and keypad with any caller screen style. → Օգտագործել կլորացված կառավարումներ և ստեղնաշար զանգահարողի էկրանի ցանկացած ոճի դեպքում։</string>
+    <string name="caller_name_announcement_title">Caller name announcement → Զանգահարողի անվան հայտարարում</string>
+    <string name="caller_name_announcement_summary">Speak incoming caller names aloud. Silent, vibrate, and Do Not Disturb modes are respected. → Բարձրաձայն ասել մուտքային զանգահարողների անունները։ Հաշվի են առնվում անձայն, թրթռոց և Չանհանգստացնել ռեժիմները։</string>
+    <string name="caller_name_announcement_use_contact_name_title">Use saved contact name → Օգտագործել պահված կոնտակտի անունը</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Announce the name saved in Contacts instead of the network-provided caller name. → Հայտարարել Կոնտակտներում պահված անունը՝ ցանցի կողմից տրված անվան փոխարեն։</string>
+    <string name="caller_announcement_incoming">Մուտքային զանգ %1$s-ից</string>
+    <string name="caller_announcement_unknown">Incoming call from an unknown caller → Մուտքային զանգ անհայտ զանգահարողից</string>
+    <string name="caller_announcement_private">Incoming call from a private caller → Մուտքային զանգ թաքնված համարից</string>
+    <string name="call_history_backup_title">Call history backup → Զանգերի պատմության պահուստավորում</string>
+    <string name="call_history_backup_summary">Import or export call history without changing contacts → Ներմուծել կամ արտահանել զանգերի պատմությունը՝ առանց կոնտակտները փոխելու</string>
+    <string name="export_call_history_title">Export call history → Արտահանել զանգերի պատմությունը</string>
+    <string name="export_call_history_summary">Save your recent calls to a JSON backup file → Պահպանել վերջին զանգերը JSON պահուստային ֆայլում</string>
+    <string name="import_call_history_title">Import call history → Ներմուծել զանգերի պատմությունը</string>
+    <string name="import_call_history_summary">Restore calls from a JSON backup without creating contacts → Վերականգնել զանգերը JSON պահուստից՝ առանց կոնտակտներ ստեղծելու</string>
+    <string name="call_history_permission_required">Call log permission is required → Պահանջվում է զանգերի մատյանի թույլտվություն</string>
+    <string name="call_history_export_complete">Call history exported → Զանգերի պատմությունն արտահանված է</string>
+    <string name="call_history_export_failed">Could not export call history → Չհաջողվեց արտահանել զանգերի պատմությունը</string>
+    <string name="call_history_import_complete">Ներմուծվել է %1$d զանգ</string>
+    <string name="call_history_import_failed">Could not import call history → Չհաջողվեց ներմուծել զանգերի պատմությունը</string>
+    <string name="compact_floating_bar_title">Compact floating navigation bar → Սեղմված լողացող նավիգացիայի գոտի</string>
+    <string name="compact_floating_bar_summary">Show only icons in the floating navigation bar → Ցուցադրել միայն պիկտոգրամները լողացող նավիգացիայի գոտում</string>
+    <string name="hidden_nav_items_title">Hide navigation bar icons → Թաքցնել նավիգացիայի գոտու պիկտոգրամները</string>
+    <string name="hidden_nav_items_summary">Choose up to 2 icons to hide from the navigation bar → Ընտրեք մինչև 2 պիկտոգրամ՝ նավիգացիայի գոտուց թաքցնելու համար</string>
+    <string name="hidden_nav_items_max_limit_toast">You can hide at most 2 icons → Կարող եք թաքցնել առավելագույնը 2 պիկտոգրամ</string>
+    <string name="hide_keyboard_on_scroll_title">Hide keyboard when scrolling → Թաքցնել ստեղնաշարը ոլորելիս</string>
+    <string name="hide_keyboard_on_scroll_summary">Automatically hide the search keyboard when browsing results → Ավտոմատ թաքցնել որոնման ստեղնաշարը արդյունքները դիտելիս</string>
+    <string name="group_contacts_by_name_title">Group contacts by name → Խմբավորել կոնտակտները անունով</string>
+    <string name="group_contacts_by_name_summary">Show contacts with the same name together with all their phone numbers → Ցուցադրել նույն անունով կոնտակտները բոլոր հեռախոսահամարներով միասին</string>
+</resources>

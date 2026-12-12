@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">ಕರೆ ಪರದೆ ಶೈಲಿ</string>
+    <string name="caller_screen_style_fullscreen">"ಫುಲ್‌ಸ್ಕ್ರೀನ್"</string>
+    <string name="caller_screen_style_cookie">ಕುಕೀ</string>
+    <string name="caller_screen_style_hyperos">HyperOS ಶೈಲಿ</string>
+    <string name="rounded_call_screen_controls_title">ಕರೆ ಪರದೆ ನಿಯಂತ್ರಣ UI</string>
+    <string name="rounded_call_screen_controls_summary">ಯಾವುದೇ ಕರೆ ಪರದೆ ಶೈಲಿಯೊಂದಿಗೆ ದುಂಡಗಿನ ನಿಯಂತ್ರಣಗಳು ಮತ್ತು ಕೀಪ್ಯಾಡ್ ಬಳಸಿ.</string>
+    <string name="caller_name_announcement_title">ಕರೆ ಮಾಡುವವರ ಹೆಸರು ಪ್ರಕಟಣೆ</string>
+    <string name="caller_name_announcement_summary">ಒಳಬರುವ ಕರೆ ಮಾಡುವವರ ಹೆಸರುಗಳನ್ನು ಜೋರಾಗಿ ಹೇಳಿ. ಮೌನ, ವೈಬ್ರೇಟ್ ಮತ್ತು ಅಡಚಣೆ ಮಾಡಬೇಡಿ ಮೋಡ್‌ಗಳನ್ನು ಗೌರವಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="caller_name_announcement_use_contact_name_title">ಉಳಿಸಿದ ಸಂಪರ್ಕ ಹೆಸರು ಬಳಸಿ</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ನೆಟ್‌ವರ್ಕ್ ಒದಗಿಸಿದ ಕರೆ ಮಾಡುವವರ ಹೆಸರಿನ ಬದಲು ಸಂಪರ್ಕಗಳಲ್ಲಿ ಉಳಿಸಿದ ಹೆಸರನ್ನು ಪ್ರಕಟಿಸಿ.</string>
+    <string name="caller_announcement_incoming">%1$s ರಿಂದ ಒಳಬರುವ ಕರೆ</string>
+    <string name="caller_announcement_unknown">ಅಪರಿಚಿತ ಕರೆ ಮಾಡುವವರಿಂದ ಒಳಬರುವ ಕರೆ</string>
+    <string name="caller_announcement_private">ಖಾಸಗಿ ಕರೆ ಮಾಡುವವರಿಂದ ಒಳಬರುವ ಕರೆ</string>
+    <string name="call_history_backup_title">ಕರೆ ಇತಿಹಾಸ ಬ್ಯಾಕಪ್</string>
+    <string name="call_history_backup_summary">ಸಂಪರ್ಕಗಳನ್ನು ಬದಲಿಸದೆ ಕರೆ ಇತಿಹಾಸವನ್ನು ಆಮದು ಅಥವಾ ರಫ್ತು ಮಾಡಿ</string>
+    <string name="export_call_history_title">ಕರೆ ಇತಿಹಾಸ ರಫ್ತು ಮಾಡಿ</string>
+    <string name="export_call_history_summary">ಇತ್ತೀಚಿನ ಕರೆಗಳನ್ನು JSON ಬ್ಯಾಕಪ್ ಫೈಲ್‌ಗೆ ಉಳಿಸಿ</string>
+    <string name="import_call_history_title">ಕರೆ ಇತಿಹಾಸ ಆಮದು ಮಾಡಿ</string>
+    <string name="import_call_history_summary">ಸಂಪರ್ಕಗಳನ್ನು ರಚಿಸದೆ JSON ಬ್ಯಾಕಪ್‌ನಿಂದ ಕರೆಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="call_history_permission_required">ಕರೆ ಲಾಗ್ ಅನುಮತಿ ಅಗತ್ಯ</string>
+    <string name="call_history_export_complete">ಕರೆ ಇತಿಹಾಸ ರಫ್ತು ಮಾಡಲಾಗಿದೆ</string>
+    <string name="call_history_export_failed">ಕರೆ ಇತಿಹಾಸ ರಫ್ತು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="call_history_import_complete">%1$d ಕರೆ(ಗಳು) ಆಮದು ಮಾಡಲಾಗಿದೆ</string>
+    <string name="call_history_import_failed">ಕರೆ ಇತಿಹಾಸ ಆಮದು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="compact_floating_bar_title">ಸಂಕ್ಷಿಪ್ತ ತೇಲುವ ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್</string>
+    <string name="compact_floating_bar_summary">ತೇಲುವ ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್‌ನಲ್ಲಿ ಐಕಾನ್‌ಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸಿ</string>
+    <string name="hidden_nav_items_title">ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್ ಐಕಾನ್‌ಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="hidden_nav_items_summary">ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್‌ನಿಂದ ಮರೆಮಾಡಲು ಗರಿಷ್ಠ 2 ಐಕಾನ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="hidden_nav_items_max_limit_toast">ಗರಿಷ್ಠ 2 ಐಕಾನ್‌ಗಳನ್ನು ಮಾತ್ರ ಮರೆಮಾಡಬಹುದು</string>
+    <string name="hide_keyboard_on_scroll_title">ಸ್ಕ್ರಾಲ್ ಮಾಡುವಾಗ ಕೀಬೋರ್ಡ್ ಮರೆಮಾಡಿ</string>
+    <string name="hide_keyboard_on_scroll_summary">ಫಲಿತಾಂಶಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡುವಾಗ ಹುಡುಕಾಟ ಕೀಬೋರ್ಡ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರೆಮಾಡಿ</string>
+    <string name="group_contacts_by_name_title">ಹೆಸರಿನ ಪ್ರಕಾರ ಸಂಪರ್ಕಗಳನ್ನು ಗುಂಪು ಮಾಡಿ</string>
+    <string name="group_contacts_by_name_summary">ಒಂದೇ ಹೆಸರಿನ ಸಂಪರ್ಕಗಳನ್ನು ಅವರ ಎಲ್ಲಾ ಫೋನ್ ಸಂಖ್ಯೆಗಳೊಂದಿಗೆ ಒಟ್ಟಿಗೆ ತೋರಿಸಿ</string>
+</resources>

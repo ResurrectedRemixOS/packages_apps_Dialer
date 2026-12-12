@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Setelan lainnya"</string>
+    <string name="call_recording_autostart_title">Mulai otomatis perekam panggilan</string>
+    <string name="call_recording_autostart_mode_title">Mode rekam otomatis</string>
+    <string name="call_recording_autostart_mode_summary">%s. Setelan per kontak lebih diutamakan.</string>
+    <string name="call_recording_autostart_mode_all">Semua panggilan</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Kontak tersimpan</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Nomor tak dikenal (tidak tersimpan)</string>
+    <string name="disable_proximity_sensor_title">Nonaktifkan sensor jarak</string>
+    <string name="disable_proximity_sensor_summary">Jangan matikan layar sentuh dan tampilan berdasarkan sensor jarak</string>
+    <string name="auto_answer_external_audio_title">Jawab otomatis pada audio eksternal</string>
+    <string name="auto_answer_external_audio_summary">Otomatis jawab panggilan masuk saat audio Bluetooth, kabel, atau USB terhubung</string>
+    <string name="smart_category_title">"Opsi lain"</string>
+    <string name="smart_mute_title">Bisukan Cerdas</string>
+    <string name="smart_mute_summary">Bisukan panggilan masuk dengan membalik perangkat</string>
+    <string name="fullscreen_caller_photo_title">Foto layar penuh</string>
+    <string name="fullscreen_caller_photo_summary">Tampilkan foto layar penuh untuk panggilan masuk dan panggilan keluar</string>
+    <string name="hide_call_status_bar_title">Sembunyikan bilah status di layar panggilan</string>
+    <string name="hide_call_status_bar_summary">Matikan untuk tetap menampilkan bilah status selama panggilan</string>
+    <string name="enable_post_call_title">Pos panggilan mengambang</string>
+    <string name="enable_post_call_summary">Aktifkan notifikasi panggilan pos di bagian bawah layar</string>
+</resources>

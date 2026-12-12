@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekundi (podrazumevano)</item>
+        <item>"15 sekundi"</item>
+        <item>20 sekundi</item>
+        <item>"30 sekundi"</item>
+        <item>45 sekundi</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekundi"</item>
+        <item>60 sekundi (podrazumevano)</item>
+        <item>90 sekundi</item>
+        <item>120 sekundi</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Svi dolazni pozivi</item>
+        <item>Samo sačuvani kontakti</item>
+        <item>Samo nepoznati brojevi</item>
+    </string-array>
+    <string name="local_voicemail_title">Lokalna govorna pošta</string>
+    <string name="local_voicemail_summary">Odgovaraj na dolazne pozive lokalno na uređaju bez usluga operatera</string>
+    <string name="local_voicemail_enable_title">Omogući govornu poštu na uređaju</string>
+    <string name="local_voicemail_enable_summary">Automatski prihvata dolazne pozive nakon određenog vremena i snima poruke pozivalaca direktno u skladište</string>
+    <string name="local_voicemail_ring_delay_title">Kašnjenje zvona pre odgovora</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Izaberite kašnjenje kraće od vremena za neodgovorene pozive vašeg operatera.</string>
+    <string name="local_voicemail_save_pending">Govorna poruka nije mogla biti dodata u prijemno sanduče. Snimak je sačuvan za ponovni pokušaj.</string>
+    <string name="local_voicemail_max_duration_title">Najveće trajanje snimka</string>
+    <string name="local_voicemail_filter_title">Odgovori na pozive od</string>
+    <string name="local_voicemail_greeting_title">Pozdravna poruka govorne pošte</string>
+    <string name="local_voicemail_greeting_summary">Pusti pozdravnu poruku pozivaocima</string>
+    <string name="local_voicemail_greeting_play">Pregledaj podrazumevani pozdrav</string>
+    <string name="local_voicemail_greeting_record">Snimi prilagođeni pozdrav</string>
+    <string name="local_voicemail_greeting_reset">Vrati na podrazumevani pozdrav</string>
+    <string name="local_voicemail_greeting_recorded_toast">Prilagođeni pozdrav je sačuvan</string>
+    <string name="local_voicemail_send_to_voicemail">"Pošalji u govornu poštu"</string>
+    <string name="local_voicemail_recording_notification_title">Snimanje lokalne govorne pošte</string>
+    <string name="local_voicemail_recording_notification_text">Pozivalac ostavlja poruku</string>
+    <string name="local_voicemail_notification_channel_name">Lokalna govorna pošta</string>
+    <string name="local_voicemail_pick_up">Javi se</string>
+    <string name="local_voicemail_ending_call">Završavanje poziva govorne pošte</string>
+    <string name="local_voicemail_playing_greeting">Puštanje pozdrava govorne pošte</string>
+    <string name="local_voicemail_failed">Lokalna govorna pošta nije mogla da pristupi zvuku poziva</string>
+    <string name="local_voicemail_unsupported">Lokalna govorna pošta zahteva podržan zvuk mobilnog poziva i dozvolu za mikrofon. Otključajte telefon da biste je podesili.</string>
+    <string name="local_voicemail_greeting_recording">Snimanje pozdrava…</string>
+    <string name="local_voicemail_greeting_recording_body">Izgovorite pozdrav, pa ga sačuvajte. Snimanje se zaustavlja posle 30 sekundi. Pozivaocima se dodaje zvučni signal.</string>
+    <string name="local_voicemail_greeting_record_failed">Pozdrav nije mogao biti snimljen</string>
+    <string name="local_voicemail_greeting_save">Sačuvaj pozdrav</string>
+    <string name="local_voicemail_greeting_reset_done">Podrazumevani pozdrav je vraćen</string>
+</resources>

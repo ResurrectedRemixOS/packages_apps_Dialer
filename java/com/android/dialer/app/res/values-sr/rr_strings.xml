@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Стил екрана позиваоца</string>
+    <string name="caller_screen_style_fullscreen">"Преко целог екрана"</string>
+    <string name="caller_screen_style_cookie">Колачић</string>
+    <string name="caller_screen_style_hyperos">HyperOS стил</string>
+    <string name="rounded_call_screen_controls_title">UI контрола екрана позива</string>
+    <string name="rounded_call_screen_controls_summary">Користите заобљене контроле и тастатуру уз било који стил екрана позиваоца.</string>
+    <string name="caller_name_announcement_title">Најава имена позиваоца</string>
+    <string name="caller_name_announcement_summary">Наглас изговарај имена долазних позивалаца. Поштују се режими тихо, вибрација и Не узнемиравај.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Користи сачувано име контакта</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Најављуј име сачувано у контактима уместо имена које шаље мрежа.</string>
+    <string name="caller_announcement_incoming">Долазни позив од %1$s</string>
+    <string name="caller_announcement_unknown">Долазни позив од непознатог позиваоца</string>
+    <string name="caller_announcement_private">Долазни позив од приватног позиваоца</string>
+    <string name="call_history_backup_title">Резервна копија историје позива</string>
+    <string name="call_history_backup_summary">Увезите или извезите историју позива без измене контаката</string>
+    <string name="export_call_history_title">Извези историју позива</string>
+    <string name="export_call_history_summary">Сачувај недавне позиве у JSON резервну датотеку</string>
+    <string name="import_call_history_title">Увези историју позива</string>
+    <string name="import_call_history_summary">Врати позиве из JSON резервне копије без прављења контаката</string>
+    <string name="call_history_permission_required">Потребна је дозвола за дневник позива</string>
+    <string name="call_history_export_complete">Историја позива је извезена</string>
+    <string name="call_history_export_failed">Историја позива није могла бити извезена</string>
+    <string name="call_history_import_complete">Увезено позива: %1$d</string>
+    <string name="call_history_import_failed">Историја позива није могла бити увезена</string>
+    <string name="compact_floating_bar_title">Компактна плутајућа трака за навигацију</string>
+    <string name="compact_floating_bar_summary">Прикажи само иконице у плутајућој траци за навигацију</string>
+    <string name="hidden_nav_items_title">Сакриј иконице траке за навигацију</string>
+    <string name="hidden_nav_items_summary">Изаберите до 2 иконице за скривање из траке за навигацију</string>
+    <string name="hidden_nav_items_max_limit_toast">Можете сакрити највише 2 иконице</string>
+    <string name="hide_keyboard_on_scroll_title">Сакриј тастатуру при скроловању</string>
+    <string name="hide_keyboard_on_scroll_summary">Аутоматски сакриј тастатуру за претрагу при прегледању резултата</string>
+    <string name="group_contacts_by_name_title">Групиши контакте по имену</string>
+    <string name="group_contacts_by_name_summary">Прикажи контакте истог имена заједно са свим њиховим бројевима телефона</string>
+</resources>

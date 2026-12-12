@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Zvanītāja ekrāna stils</string>
+    <string name="caller_screen_style_fullscreen">"Pilnekrāna režīms"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS stils</string>
+    <string name="rounded_call_screen_controls_title">Zvanu ekrāna vadība</string>
+    <string name="rounded_call_screen_controls_summary">Izmantot noapaļotas vadīklas un ciparnīcu jebkurā zvanītāja ekrāna stilā.</string>
+    <string name="caller_name_announcement_title">Zvanītāja vārda paziņošana</string>
+    <string name="caller_name_announcement_summary">Skaļi nolasīt ienākošo zvanītāju vārdus. Ievērotas klusā, vibrācijas un Netraucēt režīmi.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Izmantot saglabāto kontakta vārdu</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Paziņot kontaktos saglabāto vārdu, nevis tīkla nodrošināto zvanītāja vārdu.</string>
+    <string name="caller_announcement_incoming">Ienākošs zvans no %1$s</string>
+    <string name="caller_announcement_unknown">Ienākošs zvans no nezināma zvanītāja</string>
+    <string name="caller_announcement_private">Ienākošs zvans no privāta zvanītāja</string>
+    <string name="call_history_backup_title">Zvanu vēstures dublēšana</string>
+    <string name="call_history_backup_summary">Importēt vai eksportēt zvanu vēsturi, nemainot kontaktus</string>
+    <string name="export_call_history_title">Eksportēt zvanu vēsturi</string>
+    <string name="export_call_history_summary">Saglabāt nesenos zvanus JSON dublēšanas failā</string>
+    <string name="import_call_history_title">Importēt zvanu vēsturi</string>
+    <string name="import_call_history_summary">Atjaunot zvanus no JSON dublēšanas faila, neveidojot kontaktus</string>
+    <string name="call_history_permission_required">Nepieciešama atļauja piekļūt zvanu žurnālam</string>
+    <string name="call_history_export_complete">Zvanu vēsture eksportēta</string>
+    <string name="call_history_export_failed">Nevarēja eksportēt zvanu vēsturi</string>
+    <string name="call_history_import_complete">Importēts %1$d zvans</string>
+    <string name="call_history_import_failed">Nevarēja importēt zvanu vēsturi</string>
+    <string name="compact_floating_bar_title">Kompakta peldošā navigācijas josla</string>
+    <string name="compact_floating_bar_summary">Rādīt tikai ikonas peldošajā navigācijas joslā</string>
+    <string name="hidden_nav_items_title">Paslēpt navigācijas joslas ikonas</string>
+    <string name="hidden_nav_items_summary">Izvēlieties līdz 2 ikonām, ko paslēpt no navigācijas joslas</string>
+    <string name="hidden_nav_items_max_limit_toast">Var paslēpt ne vairāk kā 2 ikonas</string>
+    <string name="hide_keyboard_on_scroll_title">Paslēpt tastatūru ritinot</string>
+    <string name="hide_keyboard_on_scroll_summary">Automātiski paslēpt meklēšanas tastatūru, pārlūkojot rezultātus</string>
+    <string name="group_contacts_by_name_title">Grupēt kontaktus pēc vārda</string>
+    <string name="group_contacts_by_name_summary">Rādīt kontaktus ar vienādu vārdu kopā ar visiem to tālruņa numuriem</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_filter_entries">
+        <item>Alle inkomende gesprekken</item>
+        <item>Alleen opgeslagen contacten</item>
+        <item>Alleen onbekende nummers</item>
+    </string-array>
+    <string name="local_voicemail_title">Lokale voicemail</string>
+    <string name="local_voicemail_summary">Inkomende gesprekken lokaal op je apparaat beantwoorden zonder providerdiensten</string>
+    <string name="local_voicemail_enable_title">Voicemail op het apparaat inschakelen</string>
+    <string name="local_voicemail_enable_summary">Beantwoordt inkomende gesprekken automatisch na een vertraging en slaat berichten van bellers direct op</string>
+    <string name="local_voicemail_ring_delay_title">Belvertraging voor beantwoorden</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Kies een vertraging die korter is dan de time-out van je provider voor onbeantwoorde gesprekken.</string>
+    <string name="local_voicemail_save_pending">Voicemail kon niet aan je inbox worden toegevoegd. De opname wordt bewaard om het opnieuw te proberen.</string>
+    <string name="local_voicemail_max_duration_title">Maximale opnameduur</string>
+    <string name="local_voicemail_filter_title">Gesprekken beantwoorden van</string>
+    <string name="local_voicemail_greeting_title">Voicemailbegroeting</string>
+    <string name="local_voicemail_greeting_summary">Begroeting afspelen voor bellers</string>
+    <string name="local_voicemail_greeting_play">Standaardbegroeting voorbeluisteren</string>
+    <string name="local_voicemail_greeting_record">Aangepaste begroeting opnemen</string>
+    <string name="local_voicemail_greeting_reset">Terugzetten naar standaardbegroeting</string>
+    <string name="local_voicemail_greeting_recorded_toast">Aangepaste begroeting opgeslagen</string>
+    <string name="local_voicemail_send_to_voicemail">"Naar voicemail sturen"</string>
+    <string name="local_voicemail_recording_notification_title">Lokale voicemail wordt opgenomen</string>
+    <string name="local_voicemail_recording_notification_text">Beller laat een bericht achter</string>
+    <string name="local_voicemail_notification_channel_name">Lokale voicemail</string>
+    <string name="local_voicemail_pick_up">Opnemen</string>
+    <string name="local_voicemail_ending_call">Voicemailgesprek wordt beëindigd</string>
+    <string name="local_voicemail_playing_greeting">Voicemailbegroeting wordt afgespeeld</string>
+    <string name="local_voicemail_failed">Lokale voicemail kon geen toegang krijgen tot gespreksaudio</string>
+    <string name="local_voicemail_unsupported">Lokale voicemail vereist ondersteunde gespreksaudio via mobiel netwerk en microfoontoestemming. Ontgrendel je telefoon om dit in te stellen.</string>
+    <string name="local_voicemail_greeting_recording">Begroeting opnemen…</string>
+    <string name="local_voicemail_greeting_recording_body">Spreek je begroeting in en sla die op. De opname stopt na 30 seconden. Voor bellers wordt een piep toegevoegd.</string>
+    <string name="local_voicemail_greeting_record_failed">Je begroeting kon niet worden opgenomen</string>
+    <string name="local_voicemail_greeting_save">Begroeting opslaan</string>
+    <string name="local_voicemail_greeting_reset_done">Standaardbegroeting hersteld</string>
+</resources>

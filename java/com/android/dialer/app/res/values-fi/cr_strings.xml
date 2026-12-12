@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Muut asetukset"</string>
+    <string name="call_recording_autostart_title">Automaattinen puhelunauhoitus käynnistyy</string>
+    <string name="call_recording_autostart_mode_title">Automaattisen nauhoituksen tila</string>
+    <string name="call_recording_autostart_mode_summary">%s. Yhteystietokohtaiset asetukset ovat etusijalla.</string>
+    <string name="call_recording_autostart_mode_all">Kaikki puhelut</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Tallennetut yhteystiedot</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Tuntemattomat numerot (ei tallennettu)</string>
+    <string name="disable_proximity_sensor_title">Poista läheisyysanturi käytöstä</string>
+    <string name="disable_proximity_sensor_summary">Älä sammuta kosketusnäyttöä ja näyttöä puhelun aikana läheisyysanturin perusteella</string>
+    <string name="auto_answer_external_audio_title">Vastaa automaattisesti ulkoisen äänilaitteen kautta</string>
+    <string name="auto_answer_external_audio_summary">Vastaa automaattisesti saapuviin puheluihin, kun Bluetooth-, langallinen tai USB-ääni on yhdistettynä</string>
+    <string name="smart_category_title">"Muut vaihtoehdot"</string>
+    <string name="smart_mute_title">Älykäs mykistys</string>
+    <string name="smart_mute_summary">Mykistä saapuva puhelu kääntämällä laitetta</string>
+    <string name="fullscreen_caller_photo_title">Fullscreen photo</string>
+    <string name="fullscreen_caller_photo_summary">Display full-screen photo for incoming and outgoing calls</string>
+    <string name="hide_call_status_bar_title">Piilota tilapalkki puhelunäytöllä</string>
+    <string name="hide_call_status_bar_summary">Poista käytöstä, jos tilapalkin halutaan näkyvän puheluiden aikana</string>
+    <string name="enable_post_call_title">Puhelun jälkeinen ilmoituspalkki</string>
+    <string name="enable_post_call_summary">Ota puhelun jälkeiset ilmoitukset käyttöön näytön alareunassa</string>
+</resources>

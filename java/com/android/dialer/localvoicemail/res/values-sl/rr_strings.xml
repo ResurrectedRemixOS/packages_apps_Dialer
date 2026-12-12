@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekund (privzeto)</item>
+        <item>"15 sekund"</item>
+        <item>20 sekund</item>
+        <item>"30 sekund"</item>
+        <item>45 sekund</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekund"</item>
+        <item>60 sekund (privzeto)</item>
+        <item>90 sekund</item>
+        <item>120 sekund</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Vsi dohodni klici</item>
+        <item>Samo shranjeni stiki</item>
+        <item>Samo neznane številke</item>
+    </string-array>
+    <string name="local_voicemail_title">Lokalni odzivnik</string>
+    <string name="local_voicemail_summary">Sprejemajte dohodne klice lokalno v napravi brez storitev operaterja</string>
+    <string name="local_voicemail_enable_title">Omogoči odzivnik v napravi</string>
+    <string name="local_voicemail_enable_summary">Samodejno sprejme dohodne klice po zakasnitvi in shrani sporočila klicateljev neposredno v shrambo</string>
+    <string name="local_voicemail_ring_delay_title">Zakasnitev zvonjenja pred sprejemom</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Izberite zakasnitev, krajšo od časovne omejitve neodgovorjenega klica vašega operaterja.</string>
+    <string name="local_voicemail_save_pending">Sporočila odzivnika ni bilo mogoče dodati v vaš predal. Posnetek je shranjen za ponovni poskus.</string>
+    <string name="local_voicemail_max_duration_title">Največje trajanje snemanja</string>
+    <string name="local_voicemail_filter_title">Odgovarjaj na klice od</string>
+    <string name="local_voicemail_greeting_title">Pozdravno sporočilo v odzivniku</string>
+    <string name="local_voicemail_greeting_summary">Klicateljem predvajaj uvodno sporočilo</string>
+    <string name="local_voicemail_greeting_play">Predogled privzetega pozdrava</string>
+    <string name="local_voicemail_greeting_record">Posnemi lasten pozdrav</string>
+    <string name="local_voicemail_greeting_reset">Ponastavi na privzeti pozdrav</string>
+    <string name="local_voicemail_greeting_recorded_toast">Lasten pozdrav je shranjen</string>
+    <string name="local_voicemail_send_to_voicemail">"Pošlji v odzivnik"</string>
+    <string name="local_voicemail_recording_notification_title">Snemanje lokalnega odzivnika</string>
+    <string name="local_voicemail_recording_notification_text">Klicatelj pušča sporočilo</string>
+    <string name="local_voicemail_notification_channel_name">Lokalni odzivnik</string>
+    <string name="local_voicemail_pick_up">Sprejmi</string>
+    <string name="local_voicemail_ending_call">Končujem klic odzivnika</string>
+    <string name="local_voicemail_playing_greeting">Predvajam uvodni pozdrav odzivnika</string>
+    <string name="local_voicemail_failed">Lokalni odzivnik ne more dostopati do zvoka klica</string>
+    <string name="local_voicemail_unsupported">Lokalni odzivnik zahteva podprt zvok mobilnega klica in dovoljenje za mikrofon. Za nastavitev odklenite telefon.</string>
+    <string name="local_voicemail_greeting_recording">Snemanje pozdrava…</string>
+    <string name="local_voicemail_greeting_recording_body">Povejte pozdrav in ga shranite. Snemanje se ustavi po 30 sekundah. Klicateljem se doda piskanje.</string>
+    <string name="local_voicemail_greeting_record_failed">Pozdrava ni bilo mogoče posneti</string>
+    <string name="local_voicemail_greeting_save">Shrani pozdrav</string>
+    <string name="local_voicemail_greeting_reset_done">Privzeti pozdrav je obnovljen</string>
+</resources>

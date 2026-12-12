@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Style de l\'écran d\'appel</string>
+    <string name="caller_screen_style_fullscreen">"Plein écran"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Style HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Interface des commandes de l\'écran d\'appel</string>
+    <string name="rounded_call_screen_controls_summary">Utiliser des commandes arrondies et le clavier avec n\'importe quel style d\'écran d\'appel.</string>
+    <string name="caller_name_announcement_title">Annonce du nom de l\'appelant</string>
+    <string name="caller_name_announcement_summary">Annoncer à voix haute le nom des appelants. Les modes silencieux, vibreur et Ne pas déranger sont respectés.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Utiliser le nom du contact enregistré</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Annoncer le nom enregistré dans Contacts au lieu du nom fourni par le réseau.</string>
+    <string name="caller_announcement_incoming">Appel entrant de %1$s</string>
+    <string name="caller_announcement_unknown">Appel entrant d\'un numéro inconnu</string>
+    <string name="caller_announcement_private">Appel entrant d\'un numéro masqué</string>
+    <string name="call_history_backup_title">Sauvegarde de l\'historique des appels</string>
+    <string name="call_history_backup_summary">Importer ou exporter l\'historique des appels sans modifier les contacts</string>
+    <string name="export_call_history_title">Exporter l\'historique des appels</string>
+    <string name="export_call_history_summary">Enregistrer vos appels récents dans un fichier de sauvegarde JSON</string>
+    <string name="import_call_history_title">Importer l\'historique des appels</string>
+    <string name="import_call_history_summary">Restaurer les appels depuis une sauvegarde JSON sans créer de contacts</string>
+    <string name="call_history_permission_required">L\'autorisation du journal des appels est requise</string>
+    <string name="call_history_export_complete">Historique des appels exporté</string>
+    <string name="call_history_export_failed">Impossible d\'exporter l\'historique des appels</string>
+    <string name="call_history_import_complete">%1$d appel(s) importé(s)</string>
+    <string name="call_history_import_failed">Impossible d\'importer l\'historique des appels</string>
+    <string name="compact_floating_bar_title">Barre de navigation flottante compacte</string>
+    <string name="compact_floating_bar_summary">Afficher uniquement les icônes dans la barre de navigation flottante</string>
+    <string name="hidden_nav_items_title">Masquer les icônes de la barre de navigation</string>
+    <string name="hidden_nav_items_summary">Choisissez jusqu\'à 2 icônes à masquer dans la barre de navigation</string>
+    <string name="hidden_nav_items_max_limit_toast">Vous ne pouvez masquer que 2 icônes au maximum</string>
+    <string name="hide_keyboard_on_scroll_title">Masquer le clavier lors du défilement</string>
+    <string name="hide_keyboard_on_scroll_summary">Masquer automatiquement le clavier de recherche lors de la consultation des résultats</string>
+    <string name="group_contacts_by_name_title">Regrouper les contacts par nom</string>
+    <string name="group_contacts_by_name_summary">Afficher ensemble les contacts portant le même nom, avec tous leurs numéros de téléphone</string>
+</resources>

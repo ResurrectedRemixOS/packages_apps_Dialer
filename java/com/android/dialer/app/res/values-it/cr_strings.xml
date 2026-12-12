@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Altre impostazioni"</string>
+    <string name="call_recording_autostart_title">Avvio automatico della \"registrazione chiamata\"</string>
+    <string name="call_recording_autostart_mode_title">Modalità di registrazione automatica</string>
+    <string name="call_recording_autostart_mode_summary">%s. Le impostazioni per singolo contatto hanno la priorità.</string>
+    <string name="call_recording_autostart_mode_all">Tutte le chiamate</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Contatti salvati</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Numeri sconosciuti (non salvati)</string>
+    <string name="disable_proximity_sensor_title">Disabilita sensore di prossimità</string>
+    <string name="disable_proximity_sensor_summary">Non disattivare touchscreen e display durante una chiamata in base al sensore di prossimità</string>
+    <string name="auto_answer_external_audio_title">Risposta automatica con audio esterno</string>
+    <string name="auto_answer_external_audio_summary">Rispondi automaticamente alle chiamate in arrivo quando è collegato un audio Bluetooth, cablato o USB</string>
+    <string name="smart_category_title">"Altre opzioni"</string>
+    <string name="smart_mute_title">Silenzia in modo intelligente</string>
+    <string name="smart_mute_summary">Silenzia la chiamata in arrivo capovolgendo il dispositivo</string>
+    <string name="fullscreen_caller_photo_title">Foto a schermo intero</string>
+    <string name="fullscreen_caller_photo_summary">Visualizza la foto a schermo intero per le chiamate in entrata e in uscita</string>
+    <string name="hide_call_status_bar_title">Nascondi barra di stato nella schermata di chiamata</string>
+    <string name="hide_call_status_bar_summary">Disattiva per mantenere visibile la barra di stato durante le chiamate</string>
+    <string name="enable_post_call_title">Barra pop-up dopo la chiamata</string>
+    <string name="enable_post_call_summary">Attiva notifiche post-chiamata nella parte inferiore dello schermo</string>
+</resources>

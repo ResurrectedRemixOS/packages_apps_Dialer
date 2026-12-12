@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Kiểu màn hình người gọi</string>
+    <string name="caller_screen_style_fullscreen">"Toàn màn hình"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Kiểu HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Điều khiển màn hình cuộc gọi</string>
+    <string name="rounded_call_screen_controls_summary">Dùng nút và bàn phím bo tròn với mọi kiểu màn hình cuộc gọi.</string>
+    <string name="caller_name_announcement_title">Thông báo tên người gọi</string>
+    <string name="caller_name_announcement_summary">Đọc to tên người gọi đến. Chế độ im lặng, rung và Không làm phiền vẫn được tôn trọng.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Dùng tên đã lưu</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Đọc tên đã lưu trong Danh bạ thay vì tên do mạng cung cấp.</string>
+    <string name="caller_announcement_incoming">Cuộc gọi đến từ %1$s</string>
+    <string name="caller_announcement_unknown">Cuộc gọi đến từ số không xác định</string>
+    <string name="caller_announcement_private">Cuộc gọi đến từ số ẩn</string>
+    <string name="call_history_backup_title">Sao lưu lịch sử cuộc gọi</string>
+    <string name="call_history_backup_summary">Nhập hoặc xuất lịch sử cuộc gọi mà không thay đổi danh bạ</string>
+    <string name="export_call_history_title">Xuất lịch sử cuộc gọi</string>
+    <string name="export_call_history_summary">Lưu các cuộc gọi gần đây vào tệp sao lưu JSON</string>
+    <string name="import_call_history_title">Nhập lịch sử cuộc gọi</string>
+    <string name="import_call_history_summary">Khôi phục cuộc gọi từ tệp sao lưu JSON mà không tạo liên hệ</string>
+    <string name="call_history_permission_required">Cần quyền truy cập nhật ký cuộc gọi</string>
+    <string name="call_history_export_complete">Đã xuất lịch sử cuộc gọi</string>
+    <string name="call_history_export_failed">Không thể xuất lịch sử cuộc gọi</string>
+    <string name="call_history_import_complete">Đã nhập %1$d cuộc gọi</string>
+    <string name="call_history_import_failed">Không thể nhập lịch sử cuộc gọi</string>
+    <string name="compact_floating_bar_title">Thanh điều hướng nổi gọn</string>
+    <string name="compact_floating_bar_summary">Chỉ hiển thị biểu tượng trong thanh điều hướng nổi</string>
+    <string name="hidden_nav_items_title">Ẩn biểu tượng thanh điều hướng</string>
+    <string name="hidden_nav_items_summary">Chọn tối đa 2 biểu tượng để ẩn khỏi thanh điều hướng</string>
+    <string name="hidden_nav_items_max_limit_toast">Bạn chỉ có thể ẩn tối đa 2 biểu tượng</string>
+    <string name="hide_keyboard_on_scroll_title">Ẩn bàn phím khi cuộn</string>
+    <string name="hide_keyboard_on_scroll_summary">Tự động ẩn bàn phím tìm kiếm khi duyệt kết quả</string>
+    <string name="group_contacts_by_name_title">Nhóm danh bạ theo tên</string>
+    <string name="group_contacts_by_name_summary">Hiển thị các liên hệ trùng tên cùng nhau, kèm tất cả số điện thoại</string>
+</resources>

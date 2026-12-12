@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>imizuzwana engu-10 (Okuzenzakalelayo)</item>
+        <item>"15 amasekhondi"</item>
+        <item>20 amasekhondi</item>
+        <item>"30 amasekhondi"</item>
+        <item>45 amasekhondi</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 amasekhondi"</item>
+        <item>imizuzwana engu-60 (Okuzenzakalelayo)</item>
+        <item>imizuzwana engu-90</item>
+        <item>imizuzwana engu-120</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Zonke izingcingo ezingenayo</item>
+        <item>Oxhumana nabo abalondoloziwe kuphela</item>
+        <item>Izinombolo ezingaziwa kuphela</item>
+    </string-array>
+    <string name="local_voicemail_title">I-Voicemail yasendaweni</string>
+    <string name="local_voicemail_summary">Phendula izingcingo ezingenayo ngendawo ngaphandle kwezinsizakalo zenkampani</string>
+    <string name="local_voicemail_enable_title">Vula umyalezo wekhompyutha wendawo</string>
+    <string name="local_voicemail_enable_summary">Iphendula ngokuzenzakalelayo izingcingo ezingenayo ngemva kwesikhathi bese igcina imiyalezo yomshayeli ngqo esitoreji</string>
+    <string name="local_voicemail_ring_delay_title">Ukubambezeleka kokuphendula ingcingo</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Khetha ukubambezeleka okufushane kunesikhathi sokuphuma komsebenzi wenkampani.</string>
+    <string name="local_voicemail_save_pending">Umyalezo wekhompyutha awukwazanga ukungezwa ebhokisini lakho lokungena. Ukurekhoda kugcinwe ukuze uzame futhi.</string>
+    <string name="local_voicemail_max_duration_title">Isikhathi esiphezulu sokurekhoda</string>
+    <string name="local_voicemail_filter_title">Phendula izingcingo ezivela ku</string>
+    <string name="local_voicemail_greeting_title">Ukubingelela kwevoyisimeyili</string>
+    <string name="local_voicemail_greeting_summary">Dlala isaluti lokubingelela kubashayeli</string>
+    <string name="local_voicemail_greeting_play">Hlola isaluti lokubingelela elizenzakalelayo</string>
+    <string name="local_voicemail_greeting_record">Rekhoda isaluti lokubingelela lakho</string>
+    <string name="local_voicemail_greeting_reset">Setha kabusha isaluti elizenzakalelayo</string>
+    <string name="local_voicemail_greeting_recorded_toast">Isaluti lokubingelela lisindisiwe</string>
+    <string name="local_voicemail_send_to_voicemail">"Thumela Kuvoyisimeyili"</string>
+    <string name="local_voicemail_recording_notification_title">Irekhoda umyalezo wendawo</string>
+    <string name="local_voicemail_recording_notification_text">Umshayeli usashiya umyalezo</string>
+    <string name="local_voicemail_notification_channel_name">I-Voicemail yasendaweni</string>
+    <string name="local_voicemail_pick_up">Phendula</string>
+    <string name="local_voicemail_ending_call">Iqeda ingcingo yomyalezo wekhompyutha</string>
+    <string name="local_voicemail_playing_greeting">Idlala isaluti lomyalezo wekhompyutha</string>
+    <string name="local_voicemail_failed">Umyalezo wendawo awukwazi ukufinyelela umsindo wengcingo</string>
+    <string name="local_voicemail_unsupported">Umyalezo wendawo udinga umsindo wengcingo yeselula okusekelwayo kanye nemvume yomakrofoni. Vula ifoni yakho ukuze uyilungise.</string>
+    <string name="local_voicemail_greeting_recording">Irekhoda isaluti…</string>
+    <string name="local_voicemail_greeting_recording_body">Khuluma isaluti lakho, bese uligcina. Ukurekhoda kumisa emasekhondeni angu-30. Kwengezwa ibhiyiksi kubashayeli.</string>
+    <string name="local_voicemail_greeting_record_failed">Isaluti lakho alikwazanga ukurekhodwa</string>
+    <string name="local_voicemail_greeting_save">Gcina isaluti</string>
+    <string name="local_voicemail_greeting_reset_done">Isaluti lokuzenzakalelayo libuyisiwe</string>
+</resources>

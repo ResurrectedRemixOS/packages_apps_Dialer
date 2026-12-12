@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Andra inställningar"</string>
+    <string name="call_recording_autostart_title">Starta samtalsinspelning automatiskt</string>
+    <string name="call_recording_autostart_mode_title">Läge för automatisk inspelning</string>
+    <string name="call_recording_autostart_mode_summary">%s. Inställningar per kontakt har företräde.</string>
+    <string name="call_recording_autostart_mode_all">Alla samtal</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Sparade kontakter</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Okända nummer (ej sparade)</string>
+    <string name="disable_proximity_sensor_title">Stäng av närhetssensor</string>
+    <string name="disable_proximity_sensor_summary">Stäng inte av pekskärmen och visa i samtal baserat på närhetssensorn</string>
+    <string name="auto_answer_external_audio_title">Svara automatiskt vid extern ljudenhet</string>
+    <string name="auto_answer_external_audio_summary">Svara automatiskt på inkommande samtal när Bluetooth-, kabel- eller USB-ljud är anslutet</string>
+    <string name="smart_category_title">"Övriga alternativ"</string>
+    <string name="smart_mute_title">Smart tystning</string>
+    <string name="smart_mute_summary">Stäng av det inkommande samtalet genom att vända enheten</string>
+    <string name="fullscreen_caller_photo_title">Fullskärmsläge</string>
+    <string name="fullscreen_caller_photo_summary">Visa helskärmsbild för inkommande och utgående samtal</string>
+    <string name="hide_call_status_bar_title">Dölj statusfältet på samtalsskärmen</string>
+    <string name="hide_call_status_bar_summary">Stäng av för att behålla statusfältet synligt under samtal</string>
+    <string name="enable_post_call_title">Avisering efter samtal</string>
+    <string name="enable_post_call_summary">Aktivera aviseringar efter samtal vid botten av skärmen</string>
+</resources>

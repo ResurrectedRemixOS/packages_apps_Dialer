@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">കോളർ സ്ക്രീൻ ശൈലി</string>
+    <string name="caller_screen_style_fullscreen">"പൂർണ്ണസ്ക്രീൻ"</string>
+    <string name="caller_screen_style_cookie">കുക്കി</string>
+    <string name="caller_screen_style_hyperos">HyperOS ശൈലി</string>
+    <string name="rounded_call_screen_controls_title">കോൾ സ്ക്രീൻ കൺട്രോൾ UI</string>
+    <string name="rounded_call_screen_controls_summary">ഏത് കോളർ സ്ക്രീൻ ശൈലിയിലും വൃത്താകൃതിയിലുള്ള കൺട്രോളുകളും കീപാഡും ഉപയോഗിക്കുക.</string>
+    <string name="caller_name_announcement_title">വിളിക്കുന്നയാളുടെ പേര് അറിയിക്കൽ</string>
+    <string name="caller_name_announcement_summary">ഇൻകമിംഗ് കോളർമാരുടെ പേരുകൾ ഉറക്കെ പ്രഖ്യാപിക്കുക. സൈലന്റ്, വൈബ്രേറ്റ്, ശല്യപ്പെടുത്തരുത് മോഡുകൾ പാലിക്കപ്പെടും.</string>
+    <string name="caller_name_announcement_use_contact_name_title">സേവ് ചെയ്ത കോൺടാക്റ്റ് പേര് ഉപയോഗിക്കുക</string>
+    <string name="caller_name_announcement_use_contact_name_summary">നെറ്റ്‌വർക്ക് നൽകുന്ന കോളർ പേരിന് പകരം കോൺടാക്റ്റുകളിൽ സേവ് ചെയ്ത പേര് പ്രഖ്യാപിക്കുക.</string>
+    <string name="caller_announcement_incoming">%1$s-ൽ നിന്നുള്ള ഇൻകമിംഗ് കോൾ</string>
+    <string name="caller_announcement_unknown">അജ്ഞാത വിളിക്കുന്നയാളിൽ നിന്നുള്ള ഇൻകമിംഗ് കോൾ</string>
+    <string name="caller_announcement_private">സ്വകാര്യ വിളിക്കുന്നയാളിൽ നിന്നുള്ള ഇൻകമിംഗ് കോൾ</string>
+    <string name="call_history_backup_title">കോൾ ഹിസ്റ്ററി ബാക്കപ്പ്</string>
+    <string name="call_history_backup_summary">കോൺടാക്റ്റുകൾ മാറ്റാതെ കോൾ ഹിസ്റ്ററി ഇംപോർട്ട് അല്ലെങ്കിൽ എക്സ്പോർട്ട് ചെയ്യുക</string>
+    <string name="export_call_history_title">കോൾ ഹിസ്റ്ററി എക്സ്പോർട്ട് ചെയ്യുക</string>
+    <string name="export_call_history_summary">നിങ്ങളുടെ സമീപകാല കോളുകൾ JSON ബാക്കപ്പ് ഫയലിലേക്ക് സേവ് ചെയ്യുക</string>
+    <string name="import_call_history_title">കോൾ ഹിസ്റ്ററി ഇംപോർട്ട് ചെയ്യുക</string>
+    <string name="import_call_history_summary">കോൺടാക്റ്റുകൾ ഉണ്ടാക്കാതെ JSON ബാക്കപ്പിൽ നിന്ന് കോളുകൾ പുനഃസ്ഥാപിക്കുക</string>
+    <string name="call_history_permission_required">കോൾ ലോഗ് അനുമതി ആവശ്യമാണ്</string>
+    <string name="call_history_export_complete">കോൾ ഹിസ്റ്ററി എക്സ്പോർട്ട് ചെയ്തു</string>
+    <string name="call_history_export_failed">കോൾ ഹിസ്റ്ററി എക്സ്പോർട്ട് ചെയ്യാനായില്ല</string>
+    <string name="call_history_import_complete">%1$d കോൾ(കൾ) ഇംപോർട്ട് ചെയ്തു</string>
+    <string name="call_history_import_failed">കോൾ ഹിസ്റ്ററി ഇംപോർട്ട് ചെയ്യാനായില്ല</string>
+    <string name="compact_floating_bar_title">കോംപാക്റ്റ് ഫ്ലോട്ടിംഗ് നാവിഗേഷൻ ബാർ</string>
+    <string name="compact_floating_bar_summary">ഫ്ലോട്ടിംഗ് നാവിഗേഷൻ ബാറിൽ ഐക്കണുകൾ മാത്രം കാണിക്കുക</string>
+    <string name="hidden_nav_items_title">നാവിഗേഷൻ ബാർ ഐക്കണുകൾ മറയ്ക്കുക</string>
+    <string name="hidden_nav_items_summary">നാവിഗേഷൻ ബാറിൽ നിന്ന് മറയ്ക്കാൻ പരമാവധി 2 ഐക്കണുകൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="hidden_nav_items_max_limit_toast">പരമാവധി 2 ഐക്കണുകൾ മാത്രമേ മറയ്ക്കാൻ കഴിയൂ</string>
+    <string name="hide_keyboard_on_scroll_title">സ്ക്രോൾ ചെയ്യുമ്പോൾ കീബോർഡ് മറയ്ക്കുക</string>
+    <string name="hide_keyboard_on_scroll_summary">ഫലങ്ങൾ ബ്രൗസ് ചെയ്യുമ്പോൾ സെർച്ച് കീബോർഡ് ഓട്ടോമാറ്റിക്കായി മറയ്ക്കുക</string>
+    <string name="group_contacts_by_name_title">പേര് അനുസരിച്ച് കോൺടാക്റ്റുകൾ ഗ്രൂപ്പ് ചെയ്യുക</string>
+    <string name="group_contacts_by_name_summary">ഒരേ പേരുള്ള കോൺടാക്റ്റുകളെ അവരുടെ എല്ലാ ഫോൺ നമ്പറുകളോടും കൂടി ഒരുമിച്ച് കാണിക്കുക</string>
+</resources>

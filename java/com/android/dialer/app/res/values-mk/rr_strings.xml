@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Стил на екранот за повикувач</string>
+    <string name="caller_screen_style_fullscreen">"Цел екран"</string>
+    <string name="caller_screen_style_cookie">Колаче</string>
+    <string name="caller_screen_style_hyperos">HyperOS стил</string>
+    <string name="rounded_call_screen_controls_title">UI за контроли на екранот за повик</string>
+    <string name="rounded_call_screen_controls_summary">Користи заоблени контроли и тастатура со кој било стил на екранот за повикувач.</string>
+    <string name="caller_name_announcement_title">Најава на име на повикувач</string>
+    <string name="caller_name_announcement_summary">Изговарај ги имињата на дојдовните повикувачи на глас. Почитуваат режими тивко, вибрација и Не вознемирувај.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Користи зачувано име на контакт</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Најави го името зачувано во Контакти наместо името што го обезбедува мрежата.</string>
+    <string name="caller_announcement_incoming">Дојдовен повик од %1$s</string>
+    <string name="caller_announcement_unknown">Дојдовен повик од непознат повикувач</string>
+    <string name="caller_announcement_private">Дојдовен повик од приватен повикувач</string>
+    <string name="call_history_backup_title">Бекап на историја на повици</string>
+    <string name="call_history_backup_summary">Увези или извези историја на повици без менување на контакти</string>
+    <string name="export_call_history_title">Извези историја на повици</string>
+    <string name="export_call_history_summary">Зачувај ги последните повици во JSON бекап датотека</string>
+    <string name="import_call_history_title">Увези историја на повици</string>
+    <string name="import_call_history_summary">Врати повици од JSON бекап без создавање контакти</string>
+    <string name="call_history_permission_required">Потребна е дозвола за дневник на повици</string>
+    <string name="call_history_export_complete">Историјата на повици е извезена</string>
+    <string name="call_history_export_failed">Историјата на повици не можеше да се извезе</string>
+    <string name="call_history_import_complete">Увезени %1$d повик(и)</string>
+    <string name="call_history_import_failed">Историјата на повици не можеше да се увезе</string>
+    <string name="compact_floating_bar_title">Компактна лебдечка лента за навигација</string>
+    <string name="compact_floating_bar_summary">Прикажи само икони во лебдечката лента за навигација</string>
+    <string name="hidden_nav_items_title">Сокриј икони од лентата за навигација</string>
+    <string name="hidden_nav_items_summary">Изберете до 2 икони за скривање од лентата за навигација</string>
+    <string name="hidden_nav_items_max_limit_toast">Можете да скриете најмногу 2 икони</string>
+    <string name="hide_keyboard_on_scroll_title">Сокриј тастатура при лизгање</string>
+    <string name="hide_keyboard_on_scroll_summary">Автоматски сокриј ја тастатурата за пребарување при прегледување резултати</string>
+    <string name="group_contacts_by_name_title">Групирај контакти по име</string>
+    <string name="group_contacts_by_name_summary">Прикажи контакти со исто име заедно со сите нивни телефонски броеви</string>
+</resources>

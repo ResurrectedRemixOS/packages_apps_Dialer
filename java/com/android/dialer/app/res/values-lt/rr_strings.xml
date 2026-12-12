@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Skambučio ekrano stilius</string>
+    <string name="caller_screen_style_fullscreen">"Visas ekranas"</string>
+    <string name="caller_screen_style_cookie">Slapukas</string>
+    <string name="caller_screen_style_hyperos">HyperOS stilius</string>
+    <string name="rounded_call_screen_controls_title">Skambučio ekrano valdymo sąsaja</string>
+    <string name="rounded_call_screen_controls_summary">Naudoti apvalius valdiklius ir klaviatūrą su bet kuriuo skambučio ekrano stiliumi.</string>
+    <string name="caller_name_announcement_title">Skambinančiojo vardo garsinimas</string>
+    <string name="caller_name_announcement_summary">Garsiai ištarti gaunamų skambinančiųjų vardus. Gerbiami tylaus, vibravimo ir netrukdymo režimai.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Naudoti išsaugoto kontakto vardą</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Garsinti kontaktuose išsaugotą vardą, o ne tinklo pateiktą skambinančiojo vardą.</string>
+    <string name="caller_announcement_incoming">Gaunamas skambutis iš %1$s</string>
+    <string name="caller_announcement_unknown">Gaunamas skambutis iš nežinomo skambinančiojo</string>
+    <string name="caller_announcement_private">Gaunamas skambutis iš neviešo skambinančiojo</string>
+    <string name="call_history_backup_title">Skambučių istorijos atsarginė kopija</string>
+    <string name="call_history_backup_summary">Importuoti ar eksportuoti skambučių istoriją, nekeičiant kontaktų</string>
+    <string name="export_call_history_title">Eksportuoti skambučių istoriją</string>
+    <string name="export_call_history_summary">Išsaugoti naujausius skambučius į JSON atsarginės kopijos failą</string>
+    <string name="import_call_history_title">Importuoti skambučių istoriją</string>
+    <string name="import_call_history_summary">Atkurti skambučius iš JSON atsarginės kopijos, nekuriant kontaktų</string>
+    <string name="call_history_permission_required">Reikalingas skambučių žurnalo leidimas</string>
+    <string name="call_history_export_complete">Skambučių istorija eksportuota</string>
+    <string name="call_history_export_failed">Nepavyko eksportuoti skambučių istorijos</string>
+    <string name="call_history_import_complete">Importuota skambučių: %1$d</string>
+    <string name="call_history_import_failed">Nepavyko importuoti skambučių istorijos</string>
+    <string name="compact_floating_bar_title">Kompaktiška plaukiojanti naršymo juosta</string>
+    <string name="compact_floating_bar_summary">Plaukiojančioje naršymo juostoje rodyti tik piktogramas</string>
+    <string name="hidden_nav_items_title">Slėpti naršymo juostos piktogramas</string>
+    <string name="hidden_nav_items_summary">Pasirinkite iki 2 piktogramų, kurias paslėpti iš naršymo juostos</string>
+    <string name="hidden_nav_items_max_limit_toast">Galima paslėpti daugiausiai 2 piktogramas</string>
+    <string name="hide_keyboard_on_scroll_title">Slėpti klaviatūrą slenkant</string>
+    <string name="hide_keyboard_on_scroll_summary">Automatiškai slėpti paieškos klaviatūrą naršant rezultatus</string>
+    <string name="group_contacts_by_name_title">Grupuoti kontaktus pagal vardą</string>
+    <string name="group_contacts_by_name_summary">Rodyti vienodais vardais pavadintus kontaktus kartu su visais jų telefono numeriais</string>
+</resources>

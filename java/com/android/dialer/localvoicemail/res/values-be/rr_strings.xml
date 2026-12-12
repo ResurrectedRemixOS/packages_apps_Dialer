@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 секунд (стандартна)</item>
+        <item>"15 секунд"</item>
+        <item>20 секунд</item>
+        <item>"30 секунд"</item>
+        <item>45 секунд</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 секунд"</item>
+        <item>60 секунд (стандартна)</item>
+        <item>90 секунд</item>
+        <item>120 секунд</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Усе ўваходныя выклікі</item>
+        <item>Толькі захаваныя кантакты</item>
+        <item>Толькі невядомыя нумары</item>
+    </string-array>
+    <string name="local_voicemail_title">Лакальны аўтаадказчык</string>
+    <string name="local_voicemail_summary">Адказваць на ўваходныя выклікі лакальна на прыладзе без паслуг аператара</string>
+    <string name="local_voicemail_enable_title">Уключыць лакальны аўтаадказчык</string>
+    <string name="local_voicemail_enable_summary">Аўтаматычна адказвае на ўваходныя выклікі пасля затрымкі і запісвае паведамленні абанентаў непасрэдна ў сховішча</string>
+    <string name="local_voicemail_ring_delay_title">Затрымка гудкоў перад адказам</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Абярыце затрымку, меншую за тайм-аўт неадказанага выкліку вашага аператара.</string>
+    <string name="local_voicemail_save_pending">Не ўдалося дадаць галасавое паведамленне ў вашу скрыню. Запіс захаваны для паўторнай спробы.</string>
+    <string name="local_voicemail_max_duration_title">Максімальная працягласць запісу</string>
+    <string name="local_voicemail_filter_title">Адказваць на выклікі ад</string>
+    <string name="local_voicemail_greeting_title">Вітанне галасавой пошты</string>
+    <string name="local_voicemail_greeting_summary">Прайграваць абанентам прывітальную падказку</string>
+    <string name="local_voicemail_greeting_play">Праслухаць стандартнае прывітанне</string>
+    <string name="local_voicemail_greeting_record">Запісаць уласнае прывітанне</string>
+    <string name="local_voicemail_greeting_reset">Скінуць да стандартнага прывітання</string>
+    <string name="local_voicemail_greeting_recorded_toast">Уласнае прывітанне захавана</string>
+    <string name="local_voicemail_send_to_voicemail">"Адправіць у галасавую пошту"</string>
+    <string name="local_voicemail_recording_notification_title">Запіс лакальнага аўтаадказчыка</string>
+    <string name="local_voicemail_recording_notification_text">Абанент пакідае паведамленне</string>
+    <string name="local_voicemail_notification_channel_name">Лакальны аўтаадказчык</string>
+    <string name="local_voicemail_pick_up">Адказаць</string>
+    <string name="local_voicemail_ending_call">Завяршэнне выкліку аўтаадказчыка</string>
+    <string name="local_voicemail_playing_greeting">Прайграванне прывітання аўтаадказчыка</string>
+    <string name="local_voicemail_failed">Лакальны аўтаадказчык не мае доступу да гуказапісу выкліку</string>
+    <string name="local_voicemail_unsupported">Для лакальнага аўтаадказчыка патрэбны падтрымліваемы гук мабільнага выкліку і дазвол на мікрафон. Разблакіруйце тэлефон, каб наладзіць яго.</string>
+    <string name="local_voicemail_greeting_recording">Запіс прывітання…</string>
+    <string name="local_voicemail_greeting_recording_body">Прагаварыце прывітанне і захавайце яго. Запіс спыняецца праз 30 секунд. Абанентам дадаецца сігнал.</string>
+    <string name="local_voicemail_greeting_record_failed">Не ўдалося запісаць прывітанне</string>
+    <string name="local_voicemail_greeting_save">Захаваць прывітанне</string>
+    <string name="local_voicemail_greeting_reset_done">Стандартнае прывітанне адноўлена</string>
+</resources>

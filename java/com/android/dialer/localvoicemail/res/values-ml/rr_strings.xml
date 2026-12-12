@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 സെക്കൻഡ് (ഡിഫോൾട്ട്)</item>
+        <item>"15 സെക്കൻഡ്"</item>
+        <item>20 സെക്കൻഡ്</item>
+        <item>"30 സെക്കൻഡ്"</item>
+        <item>45 സെക്കൻഡ്</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 സെക്കൻഡ്"</item>
+        <item>60 സെക്കൻഡ് (ഡിഫോൾട്ട്)</item>
+        <item>90 സെക്കൻഡ്</item>
+        <item>120 സെക്കൻഡ്</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>എല്ലാ ഇൻകമിംഗ് കോളുകളും</item>
+        <item>സേവ് ചെയ്ത കോൺടാക്റ്റുകൾ മാത്രം</item>
+        <item>അജ്ഞാത നമ്പറുകൾ മാത്രം</item>
+    </string-array>
+    <string name="local_voicemail_title">ലോക്കൽ വോയ്‌സ്മെയിൽ</string>
+    <string name="local_voicemail_summary">കാരിയർ സേവനങ്ങളില്ലാതെ നിങ്ങളുടെ ഉപകരണത്തിൽ ഇൻകമിംഗ് കോളുകൾക്ക് പ്രാദേശികമായി മറുപടി നൽകുക</string>
+    <string name="local_voicemail_enable_title">ഓൺ-ഡിവൈസ് വോയ്‌സ്മെയിൽ പ്രവർത്തനക്ഷമമാക്കുക</string>
+    <string name="local_voicemail_enable_summary">ഇൻകമിംഗ് കോളുകൾക്ക് കുറച്ച് നേരത്തിനുശേഷം ഓട്ടോമാറ്റിക്കായി മറുപടി നൽകുകയും വിളിക്കുന്നയാളുടെ സന്ദേശങ്ങൾ നേരിട്ട് സ്റ്റോറേജിൽ റെക്കോർഡ് ചെയ്യുകയും ചെയ്യുന്നു</string>
+    <string name="local_voicemail_ring_delay_title">മറുപടി നൽകുന്നതിന് മുമ്പുള്ള റിംഗ് കാലതാമസം</string>
+    <string name="local_voicemail_ring_delay_summary">%s. നിങ്ങളുടെ കാരിയറിന്റെ മറുപടിയില്ലാത്ത കോൾ ടൈംഔട്ടിനേക്കാൾ കുറഞ്ഞ കാലതാമസം തിരഞ്ഞെടുക്കുക.</string>
+    <string name="local_voicemail_save_pending">വോയ്‌സ്മെയിൽ നിങ്ങളുടെ ഇൻബോക്സിൽ ചേർക്കാനായില്ല. വീണ്ടും ശ്രമിക്കാൻ റെക്കോർഡിംഗ് സൂക്ഷിച്ചിരിക്കുന്നു.</string>
+    <string name="local_voicemail_max_duration_title">പരമാവധി റെക്കോർഡിംഗ് ദൈർഘ്യം</string>
+    <string name="local_voicemail_filter_title">ഇവരിൽ നിന്നുള്ള കോളുകൾക്ക് മറുപടി നൽകുക</string>
+    <string name="local_voicemail_greeting_title">വോയ്‌സ്‌മെയിൽ ആശംസ</string>
+    <string name="local_voicemail_greeting_summary">വിളിക്കുന്നവർക്ക് ഗ്രീറ്റിംഗ് പ്രോംപ്റ്റ് പ്ലേ ചെയ്യുക</string>
+    <string name="local_voicemail_greeting_play">ഡിഫോൾട്ട് ഗ്രീറ്റിംഗ് പ്രിവ്യൂ ചെയ്യുക</string>
+    <string name="local_voicemail_greeting_record">കസ്റ്റം ഗ്രീറ്റിംഗ് റെക്കോർഡ് ചെയ്യുക</string>
+    <string name="local_voicemail_greeting_reset">ഡിഫോൾട്ട് ഗ്രീറ്റിംഗിലേക്ക് തിരികെ മാറ്റുക</string>
+    <string name="local_voicemail_greeting_recorded_toast">കസ്റ്റം ഗ്രീറ്റിംഗ് സേവ് ചെയ്തു</string>
+    <string name="local_voicemail_send_to_voicemail">"വോയ്‌സ്മെയിലിലേക്ക് അയയ്ക്കുക"</string>
+    <string name="local_voicemail_recording_notification_title">ലോക്കൽ വോയ്‌സ്മെയിൽ റെക്കോർഡ് ചെയ്യുന്നു</string>
+    <string name="local_voicemail_recording_notification_text">വിളിക്കുന്നയാൾ ഒരു സന്ദേശം അവശേഷിപ്പിക്കുന്നു</string>
+    <string name="local_voicemail_notification_channel_name">ലോക്കൽ വോയ്‌സ്മെയിൽ</string>
+    <string name="local_voicemail_pick_up">എടുക്കുക</string>
+    <string name="local_voicemail_ending_call">വോയ്‌സ്മെയിൽ കോൾ അവസാനിപ്പിക്കുന്നു</string>
+    <string name="local_voicemail_playing_greeting">വോയ്‌സ്മെയിൽ ഗ്രീറ്റിംഗ് പ്ലേ ചെയ്യുന്നു</string>
+    <string name="local_voicemail_failed">ലോക്കൽ വോയ്‌സ്മെയിലിന് കോൾ ഓഡിയോ ആക്സസ് ചെയ്യാനായില്ല</string>
+    <string name="local_voicemail_unsupported">ലോക്കൽ വോയ്‌സ്മെയിലിന് പിന്തുണയ്ക്കുന്ന സെല്ലുലാർ കോൾ ഓഡിയോയും മൈക്രോഫോൺ അനുമതിയും ആവശ്യമാണ്. ഇത് കോൺഫിഗർ ചെയ്യാൻ ഫോൺ അൺലോക്ക് ചെയ്യുക.</string>
+    <string name="local_voicemail_greeting_recording">ഗ്രീറ്റിംഗ് റെക്കോർഡ് ചെയ്യുന്നു…</string>
+    <string name="local_voicemail_greeting_recording_body">നിങ്ങളുടെ ഗ്രീറ്റിംഗ് പറയുക, തുടർന്ന് സേവ് ചെയ്യുക. 30 സെക്കൻഡിന് ശേഷം റെക്കോർഡിംഗ് നിൽക്കും. വിളിക്കുന്നവർക്കായി ഒരു ബീപ്പ് ചേർക്കും.</string>
+    <string name="local_voicemail_greeting_record_failed">നിങ്ങളുടെ ഗ്രീറ്റിംഗ് റെക്കോർഡ് ചെയ്യാനായില്ല</string>
+    <string name="local_voicemail_greeting_save">ഗ്രീറ്റിംഗ് സേവ് ചെയ്യുക</string>
+    <string name="local_voicemail_greeting_reset_done">ഡിഫോൾട്ട് ഗ്രീറ്റിംഗ് പുനഃസ്ഥാപിച്ചു</string>
+</resources>

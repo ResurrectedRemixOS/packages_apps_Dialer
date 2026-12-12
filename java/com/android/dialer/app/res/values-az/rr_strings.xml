@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Zəng edən ekranın üslubu</string>
+    <string name="caller_screen_style_fullscreen">"Tam Ekran"</string>
+    <string name="caller_screen_style_cookie">Kuki</string>
+    <string name="caller_screen_style_hyperos">HyperOS üslubu</string>
+    <string name="rounded_call_screen_controls_title">Zəng ekranı idarəetmə interfeysi</string>
+    <string name="rounded_call_screen_controls_summary">İstənilən zəng ekranı üslubu ilə yumru idarəetmə və klaviaturadan istifadə edin.</string>
+    <string name="caller_name_announcement_title">Zəng edənin adının elan edilməsi</string>
+    <string name="caller_name_announcement_summary">Gələn zəng edənlərin adlarını səslə elan edin. Səssiz, vibrasiya və Narahat etməyin rejimləri nəzərə alınır.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Yadda saxlanmış kontakt adını istifadə edin</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Şəbəkənin göndərdiyi zəng edən adı əvəzinə Kontaktlarda saxlanmış adı elan edin.</string>
+    <string name="caller_announcement_incoming">%1$s-dan gələn zəng</string>
+    <string name="caller_announcement_unknown">Naməlum zəng edəndən gələn zəng</string>
+    <string name="caller_announcement_private">Gizli nömrədən gələn zəng</string>
+    <string name="call_history_backup_title">Zəng tarixçəsinin ehtiyat nüsxəsi</string>
+    <string name="call_history_backup_summary">Kontaktları dəyişmədən zəng tarixçəsini idxal edin və ya ixrac edin</string>
+    <string name="export_call_history_title">Zəng tarixçəsini ixrac edin</string>
+    <string name="export_call_history_summary">Son zənglərinizi JSON ehtiyat faylına saxlayın</string>
+    <string name="import_call_history_title">Zəng tarixçəsini idxal edin</string>
+    <string name="import_call_history_summary">Kontakt yaratmadan zəngləri JSON ehtiyat nüsxəsindən bərpa edin</string>
+    <string name="call_history_permission_required">Zəng jurnalı icazəsi tələb olunur</string>
+    <string name="call_history_export_complete">Zəng tarixçəsi ixrac edildi</string>
+    <string name="call_history_export_failed">Zəng tarixçəsini ixrac etmək mümkün olmadı</string>
+    <string name="call_history_import_complete">%1$d zəng idxal edildi</string>
+    <string name="call_history_import_failed">Zəng tarixçəsini idxal etmək mümkün olmadı</string>
+    <string name="compact_floating_bar_title">Yığcam üzən naviqasiya paneli</string>
+    <string name="compact_floating_bar_summary">Üzən naviqasiya panelində yalnız ikonaları göstərin</string>
+    <string name="hidden_nav_items_title">Naviqasiya paneli ikonalarını gizlədin</string>
+    <string name="hidden_nav_items_summary">Naviqasiya panelindən gizlətmək üçün 2-yə qədər ikona seçin</string>
+    <string name="hidden_nav_items_max_limit_toast">Ən çox 2 ikonanı gizlətmək olar</string>
+    <string name="hide_keyboard_on_scroll_title">Sürüşdürərkən klaviaturanı gizlədin</string>
+    <string name="hide_keyboard_on_scroll_summary">Nəticələrə baxarkən axtarış klaviaturasını avtomatik gizlədin</string>
+    <string name="group_contacts_by_name_title">Kontaktları ada görə qruplaşdırın</string>
+    <string name="group_contacts_by_name_summary">Eyni adlı kontaktları bütün telefon nömrələri ilə birlikdə göstərin</string>
+</resources>

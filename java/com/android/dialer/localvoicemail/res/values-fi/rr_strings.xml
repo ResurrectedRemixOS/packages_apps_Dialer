@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekuntia (oletus)</item>
+        <item>"15 sekuntia"</item>
+        <item>20 sekuntia</item>
+        <item>"30 sekuntia"</item>
+        <item>45 sekuntia</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekuntia"</item>
+        <item>60 sekuntia (oletus)</item>
+        <item>90 sekuntia</item>
+        <item>120 sekuntia</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Kaikki saapuvat puhelut</item>
+        <item>Vain tallennetut yhteystiedot</item>
+        <item>Vain tuntemattomat numerot</item>
+    </string-array>
+    <string name="local_voicemail_title">Paikallinen vastaajaviesti</string>
+    <string name="local_voicemail_summary">Vastaa saapuviin puheluihin laitteella ilman operaattoripalveluja</string>
+    <string name="local_voicemail_enable_title">Ota laitteen vastaaja käyttöön</string>
+    <string name="local_voicemail_enable_summary">Vastaa saapuviin puheluihin automaattisesti viiveen jälkeen ja tallentaa soittajan viestit suoraan tallennustilaan</string>
+    <string name="local_voicemail_ring_delay_title">Soittoviive ennen vastausta</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Valitse viive, joka on lyhyempi kuin operaattorisi vastaamattoman puhelun aikaraja.</string>
+    <string name="local_voicemail_save_pending">Vastaajaviestiä ei voitu lisätä saapuneisiin. Tallenne säilytetään uutta yritystä varten.</string>
+    <string name="local_voicemail_max_duration_title">Tallennuksen enimmäiskesto</string>
+    <string name="local_voicemail_filter_title">Vastaa puheluihin, jotka tulevat</string>
+    <string name="local_voicemail_greeting_title">Vastaajatervehdys</string>
+    <string name="local_voicemail_greeting_summary">Soita tervehdyskehotus soittajille</string>
+    <string name="local_voicemail_greeting_play">Esikatselu: oletustervehdys</string>
+    <string name="local_voicemail_greeting_record">Tallenna oma tervehdys</string>
+    <string name="local_voicemail_greeting_reset">Palauta oletustervehdys</string>
+    <string name="local_voicemail_greeting_recorded_toast">Oma tervehdys tallennettu</string>
+    <string name="local_voicemail_send_to_voicemail">"Ohjaa puhelinvastaajaan"</string>
+    <string name="local_voicemail_recording_notification_title">Tallennetaan paikallista vastaajaviestiä</string>
+    <string name="local_voicemail_recording_notification_text">Soittaja jättää viestin</string>
+    <string name="local_voicemail_notification_channel_name">Paikallinen vastaajaviesti</string>
+    <string name="local_voicemail_pick_up">Vastaa</string>
+    <string name="local_voicemail_ending_call">Lopetetaan vastaajapuhelua</string>
+    <string name="local_voicemail_playing_greeting">Soitetaan vastaajan tervehdystä</string>
+    <string name="local_voicemail_failed">Paikallinen vastaaja ei päässyt käsiksi puhelun ääneen</string>
+    <string name="local_voicemail_unsupported">Paikallinen vastaajapalvelu vaatii tuetun puhelunauhan ja mikrofonin käyttöoikeuden. Avaa lukitus määrittääksesi sen.</string>
+    <string name="local_voicemail_greeting_recording">Tallennetaan tervehdystä…</string>
+    <string name="local_voicemail_greeting_recording_body">Puhu tervehdyksesi ja tallenna se. Tallennus pysähtyy 30 sekunnin jälkeen. Soittajille lisätään äänimerkki.</string>
+    <string name="local_voicemail_greeting_record_failed">Tervehdystä ei voitu tallentaa</string>
+    <string name="local_voicemail_greeting_save">Tallenna tervehdys</string>
+    <string name="local_voicemail_greeting_reset_done">Oletustervehdys palautettu</string>
+</resources>

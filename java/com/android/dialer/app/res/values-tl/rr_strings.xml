@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Estilo ng screen ng tumatawag</string>
+    <string name="caller_screen_style_fullscreen">Fullscreen</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Estilong HyperOS</string>
+    <string name="rounded_call_screen_controls_title">UI ng kontrol sa call screen</string>
+    <string name="rounded_call_screen_controls_summary">Gamitin ang bilugang kontrol at keypad sa anumang estilo ng screen ng tumatawag.</string>
+    <string name="caller_name_announcement_title">Pag-anunsyo ng pangalan ng tumatawag</string>
+    <string name="caller_name_announcement_summary">Bigkasin nang malakas ang pangalan ng papasok na tumatawag. Sinusunod ang silent, vibrate, at Huwag Istorbohin mode.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Gamitin ang pangalan sa naka-save na contact</string>
+    <string name="caller_name_announcement_use_contact_name_summary">I-anunsyo ang pangalang naka-save sa Contacts sa halip na ang pangalang galing sa network.</string>
+    <string name="caller_announcement_incoming">Papasok na tawag mula kay %1$s</string>
+    <string name="caller_announcement_unknown">Papasok na tawag mula sa hindi kilalang tumatawag</string>
+    <string name="caller_announcement_private">Papasok na tawag mula sa private na tumatawag</string>
+    <string name="call_history_backup_title">Backup ng kasaysayan ng tawag</string>
+    <string name="call_history_backup_summary">I-import o i-export ang kasaysayan ng tawag nang hindi binabago ang mga contact</string>
+    <string name="export_call_history_title">I-export ang kasaysayan ng tawag</string>
+    <string name="export_call_history_summary">I-save ang mga kamakailang tawag sa JSON backup file</string>
+    <string name="import_call_history_title">I-import ang kasaysayan ng tawag</string>
+    <string name="import_call_history_summary">Ibalik ang mga tawag mula sa JSON backup nang hindi gumagawa ng contact</string>
+    <string name="call_history_permission_required">Kailangan ang pahintulot sa call log</string>
+    <string name="call_history_export_complete">Na-export ang kasaysayan ng tawag</string>
+    <string name="call_history_export_failed">Hindi ma-export ang kasaysayan ng tawag</string>
+    <string name="call_history_import_complete">Na-import ang %1$d tawag</string>
+    <string name="call_history_import_failed">Hindi ma-import ang kasaysayan ng tawag</string>
+    <string name="compact_floating_bar_title">Compact na floating navigation bar</string>
+    <string name="compact_floating_bar_summary">Ipakita lang ang mga icon sa floating navigation bar</string>
+    <string name="hidden_nav_items_title">Itago ang mga icon ng navigation bar</string>
+    <string name="hidden_nav_items_summary">Pumili ng hanggang 2 icon na itatago sa navigation bar</string>
+    <string name="hidden_nav_items_max_limit_toast">Maximum na 2 icon lang ang maaaring itago</string>
+    <string name="hide_keyboard_on_scroll_title">Itago ang keyboard kapag nag-scroll</string>
+    <string name="hide_keyboard_on_scroll_summary">Awtomatikong itago ang search keyboard habang nagba-browse ng mga resulta</string>
+    <string name="group_contacts_by_name_title">I-grupo ang mga contact ayon sa pangalan</string>
+    <string name="group_contacts_by_name_summary">Ipakitang magkakasama ang mga contact na may parehong pangalan kasama ang lahat ng numero nila</string>
+</resources>

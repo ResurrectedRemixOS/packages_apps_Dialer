@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 detik (Bawaan)</item>
+        <item>"15 detik"</item>
+        <item>20 detik</item>
+        <item>"30 detik"</item>
+        <item>45 detik</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 detik"</item>
+        <item>60 detik (Bawaan)</item>
+        <item>90 detik</item>
+        <item>120 detik</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Semua panggilan masuk</item>
+        <item>Hanya kontak tersimpan</item>
+        <item>Hanya nomor tidak dikenal</item>
+    </string-array>
+    <string name="local_voicemail_title">Pesan suara lokal</string>
+    <string name="local_voicemail_summary">Jawab panggilan masuk secara lokal di perangkat tanpa layanan operator</string>
+    <string name="local_voicemail_enable_title">Aktifkan pesan suara di perangkat</string>
+    <string name="local_voicemail_enable_summary">Otomatis menjawab panggilan masuk setelah jeda dan merekam pesan penelepon langsung ke penyimpanan</string>
+    <string name="local_voicemail_ring_delay_title">Jeda dering sebelum dijawab</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Pilih jeda yang lebih singkat dari batas waktu panggilan tak terjawab operator Anda.</string>
+    <string name="local_voicemail_save_pending">Pesan suara tidak dapat ditambahkan ke kotak masuk. Rekaman disimpan untuk dicoba lagi.</string>
+    <string name="local_voicemail_max_duration_title">Durasi rekaman maksimum</string>
+    <string name="local_voicemail_filter_title">Jawab panggilan dari</string>
+    <string name="local_voicemail_greeting_title">Salam untuk pesan suara</string>
+    <string name="local_voicemail_greeting_summary">Putar sapaan kepada penelepon</string>
+    <string name="local_voicemail_greeting_play">Pratinjau sapaan bawaan</string>
+    <string name="local_voicemail_greeting_record">Rekam sapaan kustom</string>
+    <string name="local_voicemail_greeting_reset">Kembalikan ke sapaan bawaan</string>
+    <string name="local_voicemail_greeting_recorded_toast">Sapaan kustom disimpan</string>
+    <string name="local_voicemail_send_to_voicemail">"Kirim ke Pesan suara"</string>
+    <string name="local_voicemail_recording_notification_title">Merekam pesan suara lokal</string>
+    <string name="local_voicemail_recording_notification_text">Penelepon meninggalkan pesan</string>
+    <string name="local_voicemail_notification_channel_name">Pesan suara lokal</string>
+    <string name="local_voicemail_pick_up">Angkat</string>
+    <string name="local_voicemail_ending_call">Mengakhiri panggilan pesan suara</string>
+    <string name="local_voicemail_playing_greeting">Memutar sapaan pesan suara</string>
+    <string name="local_voicemail_failed">Pesan suara lokal tidak dapat mengakses audio panggilan</string>
+    <string name="local_voicemail_unsupported">Pesan suara lokal memerlukan audio panggilan seluler yang didukung dan izin mikrofon. Buka kunci ponsel untuk mengatur.</string>
+    <string name="local_voicemail_greeting_recording">Merekam sapaan…</string>
+    <string name="local_voicemail_greeting_recording_body">Ucapkan sapaan Anda, lalu simpan. Rekaman berhenti setelah 30 detik. Bunyi bip ditambahkan untuk penelepon.</string>
+    <string name="local_voicemail_greeting_record_failed">Tidak dapat merekam sapaan Anda</string>
+    <string name="local_voicemail_greeting_save">Simpan sapaan</string>
+    <string name="local_voicemail_greeting_reset_done">Sapaan bawaan dipulihkan</string>
+</resources>

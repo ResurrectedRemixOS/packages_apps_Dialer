@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Inne ustawienia"</string>
+    <string name="call_recording_autostart_title">Automatyczne nagrywanie połączeń</string>
+    <string name="call_recording_autostart_mode_title">Tryb automatycznego nagrywania</string>
+    <string name="call_recording_autostart_mode_summary">%s. Ustawienia poszczególnych kontaktów mają pierwszeństwo.</string>
+    <string name="call_recording_autostart_mode_all">Wszystkie połączenia</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Zapisane kontakty</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Nieznane numery (niezapisane)</string>
+    <string name="disable_proximity_sensor_title">Wyłącz czujnik zbliżeniowy</string>
+    <string name="disable_proximity_sensor_summary">Nie wyłączaj ekranu dotykowego i wyświetlacza w trakcie połączenia</string>
+    <string name="auto_answer_external_audio_title">Automatyczne odbieranie przez zewnętrzne audio</string>
+    <string name="auto_answer_external_audio_summary">Automatycznie odbieraj połączenia przychodzące, gdy podłączone jest audio Bluetooth, przewodowe lub USB</string>
+    <string name="smart_category_title">"Inne opcje"</string>
+    <string name="smart_mute_title">Inteligentne wyciszanie</string>
+    <string name="smart_mute_summary">Wycisz połączenia przychodzące poprzez odwrócenie urządzenia</string>
+    <string name="fullscreen_caller_photo_title">Zdjęcie na całym ekranie</string>
+    <string name="fullscreen_caller_photo_summary">Wyświetlaj zdjęcie kontaktu na całym ekranie dla połączeń przychodzących oraz wychodzących</string>
+    <string name="hide_call_status_bar_title">Ukryj pasek stanu na ekranie połączenia</string>
+    <string name="hide_call_status_bar_summary">Wyłącz, aby pasek stanu był widoczny podczas połączeń</string>
+    <string name="enable_post_call_title">Pokaż połączenie na snackbarze</string>
+    <string name="enable_post_call_summary">Włącz powiadomienia o połączeniach w dolnej części ekranu</string>
+</resources>

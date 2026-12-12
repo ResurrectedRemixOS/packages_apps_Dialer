@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 másodperc (alapértelmezett)</item>
+        <item>"15 másodperc"</item>
+        <item>20 másodperc</item>
+        <item>"30 másodperc"</item>
+        <item>45 másodperc</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 másodperc"</item>
+        <item>60 másodperc (alapértelmezett)</item>
+        <item>90 másodperc</item>
+        <item>120 másodperc</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Minden bejövő hívás</item>
+        <item>Csak a mentett névjegyek</item>
+        <item>Csak ismeretlen számok</item>
+    </string-array>
+    <string name="local_voicemail_title">Helyi hangposta</string>
+    <string name="local_voicemail_summary">Bejövő hívások fogadása a készüléken, szolgáltatói szolgáltatások nélkül</string>
+    <string name="local_voicemail_enable_title">Készüléken futó hangposta engedélyezése</string>
+    <string name="local_voicemail_enable_summary">Bejövő hívásokat késleltetés után automatikusan fogad, és a hívók üzeneteit közvetlenül a tárhelyre menti</string>
+    <string name="local_voicemail_ring_delay_title">Csengetési késleltetés a válasz előtt</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Válassz a szolgáltatód fogadatlan hívás időkorlátjánál rövidebb késleltetést.</string>
+    <string name="local_voicemail_save_pending">A hangpostát nem sikerült a postaládához adni. A felvétel megmarad az újrapróbálkozáshoz.</string>
+    <string name="local_voicemail_max_duration_title">Maximális felvételi hossz</string>
+    <string name="local_voicemail_filter_title">Hívásokra válaszolás tőle</string>
+    <string name="local_voicemail_greeting_title">Üdvözlőüzenet</string>
+    <string name="local_voicemail_greeting_summary">Üdvözlő üzenet lejátszása a hívóknak</string>
+    <string name="local_voicemail_greeting_play">Alapértelmezett üdvözlő üzenet előnézete</string>
+    <string name="local_voicemail_greeting_record">Egyéni üdvözlő üzenet rögzítése</string>
+    <string name="local_voicemail_greeting_reset">Visszaállítás az alapértelmezett üdvözlő üzenetre</string>
+    <string name="local_voicemail_greeting_recorded_toast">Egyéni üdvözlő üzenet mentve</string>
+    <string name="local_voicemail_send_to_voicemail">"Küldés hangpostára"</string>
+    <string name="local_voicemail_recording_notification_title">Helyi hangposta rögzítése</string>
+    <string name="local_voicemail_recording_notification_text">A hívó üzenetet hagy</string>
+    <string name="local_voicemail_notification_channel_name">Helyi hangposta</string>
+    <string name="local_voicemail_pick_up">Felvétel</string>
+    <string name="local_voicemail_ending_call">Hangpostahívás befejezése</string>
+    <string name="local_voicemail_playing_greeting">Hangposta üdvözlő üzenetének lejátszása</string>
+    <string name="local_voicemail_failed">A helyi hangposta nem fér hozzá a hívás hangjához</string>
+    <string name="local_voicemail_unsupported">A helyi hangpostához támogatott mobilhívás-hang és mikrofon-engedély szükséges. Oldd fel a telefont a beállításhoz.</string>
+    <string name="local_voicemail_greeting_recording">Üdvözlő üzenet rögzítése…</string>
+    <string name="local_voicemail_greeting_recording_body">Mondd el az üdvözlő üzenetet, majd mentsd el. A felvétel 30 másodperc után leáll. A hívóknak sípszót teszünk elé.</string>
+    <string name="local_voicemail_greeting_record_failed">Az üdvözlő üzenetet nem sikerült rögzíteni</string>
+    <string name="local_voicemail_greeting_save">Üdvözlő üzenet mentése</string>
+    <string name="local_voicemail_greeting_reset_done">Alapértelmezett üdvözlő üzenet visszaállítva</string>
+</resources>

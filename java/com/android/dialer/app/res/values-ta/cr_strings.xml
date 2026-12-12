@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"பிற அமைப்புகள்"</string>
+    <string name="call_recording_autostart_title">அழைப்புப் பதிவை தானாகத் தொடங்கு</string>
+    <string name="call_recording_autostart_mode_title">தானியங்கி பதிவு முறை</string>
+    <string name="call_recording_autostart_mode_summary">%s. தொடர்பு வாரியான அமைப்புகளுக்கு முன்னுரிமை உண்டு.</string>
+    <string name="call_recording_autostart_mode_all">அழைப்புகள் யாவும்</string>
+    <string name="call_recording_autostart_mode_saved_contacts">சேமிக்கப்பட்ட தொடர்புகள்</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">அறியப்படாத எண்கள் (சேமிக்கப்படாதவை)</string>
+    <string name="disable_proximity_sensor_title">அருகாமை உணர்வியை முடக்கு</string>
+    <string name="disable_proximity_sensor_summary">அருகாமை உணர்வியின் அடிப்படையில் அழைப்பின்போது தொடுதிரையையும் காட்சியையும் அணைக்காதே</string>
+    <string name="auto_answer_external_audio_title">வெளிப்புற ஆடியோவில் தானாகப் பதிலளி</string>
+    <string name="auto_answer_external_audio_summary">புளூடூத், கம்பி அல்லது USB ஆடியோ இணைக்கப்பட்டிருக்கும்போது உள்வரும் அழைப்புகளுக்குத் தானாகப் பதிலளி</string>
+    <string name="smart_category_title">"பிற வசதிகள்"</string>
+    <string name="smart_mute_title">ஸ்மார்ட் ஒலியடக்கம்</string>
+    <string name="smart_mute_summary">கைபேசியை புரட்டுவதன் மூலம் உள்வரும் அழைப்பை அமைதிபடுத்தவும்</string>
+    <string name="fullscreen_caller_photo_title">Fullscreen புகைப்படம்</string>
+    <string name="fullscreen_caller_photo_summary">Display full-screen photo for incoming and outgoing calls</string>
+    <string name="hide_call_status_bar_title">அழைப்புத் திரையில் நிலைப் பட்டியை மறை</string>
+    <string name="hide_call_status_bar_summary">அழைப்புகளின்போது நிலைப் பட்டி தெரிய இதை அணைக்கவும்</string>
+    <string name="enable_post_call_title">அழைப்புக்குப் பிந்தைய ஸ்னாக்பார்</string>
+    <string name="enable_post_call_summary">திரையின் அடிப்பகுதியில் அழைப்புக்குப் பிந்தைய அறிவிப்புகளை இயக்கு</string>
+</resources>

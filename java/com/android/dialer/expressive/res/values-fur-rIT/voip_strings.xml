@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_notification_access">Acès aes notifichis</string>
+    <string name="voip_answer">Rispuint</string>
+    <string name="voip_decline">Refude</string>
+    <string name="voip_hang_up">Bute jù la clamade</string>
+    <string name="voip_call_ended">Clamade terminade</string>
+    <string name="voip_start_recording">Regjistre la clamade</string>
+    <string name="voip_stop_recording">Ferme di regjistrâ</string>
+</resources>

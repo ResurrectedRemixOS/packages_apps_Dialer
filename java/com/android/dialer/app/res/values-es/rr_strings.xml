@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Estilo de la pantalla de llamada</string>
+    <string name="caller_screen_style_fullscreen">"Pantalla completa"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Estilo HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Interfaz de controles de la pantalla de llamada</string>
+    <string name="rounded_call_screen_controls_summary">Usa controles redondeados y teclado con cualquier estilo de pantalla de llamada.</string>
+    <string name="caller_name_announcement_title">Anuncio del nombre de quien llama</string>
+    <string name="caller_name_announcement_summary">Anuncia en voz alta los nombres de quien llama. Se respetan los modos silencio, vibración y No molestar.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Usar nombre guardado del contacto</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Anuncia el nombre guardado en Contactos en lugar del nombre que envía la red.</string>
+    <string name="caller_announcement_incoming">Llamada entrante de %1$s</string>
+    <string name="caller_announcement_unknown">Llamada entrante de un número desconocido</string>
+    <string name="caller_announcement_private">Llamada entrante de un número privado</string>
+    <string name="call_history_backup_title">Copia de seguridad del historial de llamadas</string>
+    <string name="call_history_backup_summary">Importa o exporta el historial de llamadas sin cambiar los contactos</string>
+    <string name="export_call_history_title">Exportar historial de llamadas</string>
+    <string name="export_call_history_summary">Guarda tus llamadas recientes en un archivo de copia de seguridad JSON</string>
+    <string name="import_call_history_title">Importar historial de llamadas</string>
+    <string name="import_call_history_summary">Restaura llamadas desde una copia de seguridad JSON sin crear contactos</string>
+    <string name="call_history_permission_required">Se requiere permiso del registro de llamadas</string>
+    <string name="call_history_export_complete">Historial de llamadas exportado</string>
+    <string name="call_history_export_failed">No se pudo exportar el historial de llamadas</string>
+    <string name="call_history_import_complete">Se importaron %1$d llamada(s)</string>
+    <string name="call_history_import_failed">No se pudo importar el historial de llamadas</string>
+    <string name="compact_floating_bar_title">Barra de navegación flotante compacta</string>
+    <string name="compact_floating_bar_summary">Mostrar solo iconos en la barra de navegación flotante</string>
+    <string name="hidden_nav_items_title">Ocultar iconos de la barra de navegación</string>
+    <string name="hidden_nav_items_summary">Elige hasta 2 iconos para ocultar de la barra de navegación</string>
+    <string name="hidden_nav_items_max_limit_toast">Puedes ocultar como máximo 2 iconos</string>
+    <string name="hide_keyboard_on_scroll_title">Ocultar teclado al desplazarse</string>
+    <string name="hide_keyboard_on_scroll_summary">Ocultar automáticamente el teclado de búsqueda al explorar resultados</string>
+    <string name="group_contacts_by_name_title">Agrupar contactos por nombre</string>
+    <string name="group_contacts_by_name_summary">Mostrar juntos los contactos con el mismo nombre y todos sus números de teléfono</string>
+</resources>

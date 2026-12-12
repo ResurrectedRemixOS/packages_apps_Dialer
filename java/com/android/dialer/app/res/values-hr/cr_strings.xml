@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Ostale postavke"</string>
+    <string name="call_recording_autostart_title">Automatsko snimanje poziva</string>
+    <string name="call_recording_autostart_mode_title">Način automatskog snimanja</string>
+    <string name="call_recording_autostart_mode_summary">%s. Postavke po kontaktu imaju prednost.</string>
+    <string name="call_recording_autostart_mode_all">Svi pozivi</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Spremljeni kontakti</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Nepoznati brojevi (nisu spremljeni)</string>
+    <string name="disable_proximity_sensor_title">Onemogući senzor blizine</string>
+    <string name="disable_proximity_sensor_summary">Ne isključuj zaslon i prikaz u pozivu na temelju senzora blizine</string>
+    <string name="auto_answer_external_audio_title">Automatski odgovori na vanjski zvuk</string>
+    <string name="auto_answer_external_audio_summary">Automatski odgovara na dolazne pozive kad je povezan Bluetooth, žičani ili USB zvuk</string>
+    <string name="smart_category_title">"Ostale opcije"</string>
+    <string name="smart_mute_title">Pametno utišavanje</string>
+    <string name="smart_mute_summary">Utišajte dolazni poziv okretanjem uređaja</string>
+    <string name="fullscreen_caller_photo_title">Prikaz fotografije na cijelom zaslonu</string>
+    <string name="fullscreen_caller_photo_summary">Prikaži fotografiju preko cijelog zaslona za dolazne i odlazne pozive</string>
+    <string name="hide_call_status_bar_title">Sakrij statusnu traku na zaslonu poziva</string>
+    <string name="hide_call_status_bar_summary">Isključite da statusna traka ostane vidljiva tijekom poziva</string>
+    <string name="enable_post_call_title">Snackbar poslije poziva</string>
+    <string name="enable_post_call_summary">Omogući obavijesti nakon poziva na dnu zaslona</string>
+</resources>

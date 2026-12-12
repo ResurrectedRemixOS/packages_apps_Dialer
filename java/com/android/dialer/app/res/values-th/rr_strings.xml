@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">รูปแบบหน้าจอผู้โทร</string>
+    <string name="caller_screen_style_fullscreen">"เต็มหน้าจอ"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">รูปแบบ HyperOS</string>
+    <string name="rounded_call_screen_controls_title">UI ควบคุมหน้าจอสาย</string>
+    <string name="rounded_call_screen_controls_summary">ใช้ปุ่มควบคุมและปุ่มกดหมายเลขแบบโค้งมนกับรูปแบบหน้าจอผู้โทรใดก็ได้</string>
+    <string name="caller_name_announcement_title">การประกาศชื่อผู้โทร</string>
+    <string name="caller_name_announcement_summary">อ่านชื่อผู้โทรเข้าออกเสียง เคารพโหมดเงียบ สั่น และห้ามรบกวน</string>
+    <string name="caller_name_announcement_use_contact_name_title">ใช้ชื่อที่บันทึกในผู้ติดต่อ</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ประกาศชื่อที่บันทึกไว้ในผู้ติดต่อแทนชื่อที่เครือข่ายส่งมา</string>
+    <string name="caller_announcement_incoming">สายเรียกเข้าจาก %1$s</string>
+    <string name="caller_announcement_unknown">สายเรียกเข้าจากผู้โทรที่ไม่รู้จัก</string>
+    <string name="caller_announcement_private">สายเรียกเข้าจากผู้โทรที่ซ่อนหมายเลข</string>
+    <string name="call_history_backup_title">การสำรองประวัติการโทร</string>
+    <string name="call_history_backup_summary">นำเข้าหรือส่งออกประวัติการโทรโดยไม่เปลี่ยนผู้ติดต่อ</string>
+    <string name="export_call_history_title">ส่งออกประวัติการโทร</string>
+    <string name="export_call_history_summary">บันทึกสายล่าสุดของคุณเป็นไฟล์สำรอง JSON</string>
+    <string name="import_call_history_title">นำเข้าประวัติการโทร</string>
+    <string name="import_call_history_summary">กู้คืนสายจากไฟล์สำรอง JSON โดยไม่สร้างผู้ติดต่อ</string>
+    <string name="call_history_permission_required">ต้องอนุญาตสิทธิ์บันทึกการโทร</string>
+    <string name="call_history_export_complete">ส่งออกประวัติการโทรแล้ว</string>
+    <string name="call_history_export_failed">ไม่สามารถส่งออกประวัติการโทรได้</string>
+    <string name="call_history_import_complete">นำเข้าสายแล้ว %1$d สาย</string>
+    <string name="call_history_import_failed">ไม่สามารถนำเข้าประวัติการโทรได้</string>
+    <string name="compact_floating_bar_title">แถบนำทางลอยแบบกะทัดรัด</string>
+    <string name="compact_floating_bar_summary">แสดงเฉพาะไอคอนในแถบนำทางลอย</string>
+    <string name="hidden_nav_items_title">ซ่อนไอคอนแถบนำทาง</string>
+    <string name="hidden_nav_items_summary">เลือกไอคอนที่จะซ่อนจากแถบนำทางได้ไม่เกิน 2 ไอคอน</string>
+    <string name="hidden_nav_items_max_limit_toast">ซ่อนได้มากที่สุด 2 ไอคอน</string>
+    <string name="hide_keyboard_on_scroll_title">ซ่อนคีย์บอร์dเมื่อเลื่อน</string>
+    <string name="hide_keyboard_on_scroll_summary">ซ่อนคีย์บอร์ดค้นหาโดยอัตโนมัติขณะดูผลลัพธ์</string>
+    <string name="group_contacts_by_name_title">จัดกลุ่มผู้ติดต่อตามชื่อ</string>
+    <string name="group_contacts_by_name_summary">แสดงผู้ติดต่อที่มีชื่อเดียวกันรวมกันพร้อมหมายเลขโทรศัพท์ทั้งหมด</string>
+</resources>

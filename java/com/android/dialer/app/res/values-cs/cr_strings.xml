@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Ostatní nastavení"</string>
+    <string name="call_recording_autostart_title">Automatické spuštění nahrávání hovorů</string>
+    <string name="call_recording_autostart_mode_title">Režim automatického nahrávání</string>
+    <string name="call_recording_autostart_mode_summary">%s. Nastavení jednotlivých kontaktů má přednost.</string>
+    <string name="call_recording_autostart_mode_all">Všechny hovory</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Uložené kontakty</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Neznámá čísla (neuložená)</string>
+    <string name="disable_proximity_sensor_title">Zakázat senzor přiblížení</string>
+    <string name="disable_proximity_sensor_summary">Na základě senzoru přiblížení nevypínat obrazovku ani dotykovou vrstvu během hovoru</string>
+    <string name="auto_answer_external_audio_title">Automaticky přijímat při externím zvuku</string>
+    <string name="auto_answer_external_audio_summary">Automaticky přijímat příchozí hovory, když je připojen zvuk přes Bluetooth, kabel nebo USB</string>
+    <string name="smart_category_title">"Další možnosti"</string>
+    <string name="smart_mute_title">Inteligentní ztlumení</string>
+    <string name="smart_mute_summary">Ztlumit vyzvánění příchozího hovoru otočením zařízení</string>
+    <string name="fullscreen_caller_photo_title">Fotka volajícího na celou obrazovku</string>
+    <string name="fullscreen_caller_photo_summary">Zobrazit fotografii na celou obrazovku v příchozích a odchozích hovorech</string>
+    <string name="hide_call_status_bar_title">Skrýt stavový řádek na obrazovce hovoru</string>
+    <string name="hide_call_status_bar_summary">Vypnutím zůstane stavový řádek během hovorů viditelný</string>
+    <string name="enable_post_call_title">Oznámení po volání</string>
+    <string name="enable_post_call_summary">Povolit oznámení po volání v dolní části obrazovky</string>
+</resources>

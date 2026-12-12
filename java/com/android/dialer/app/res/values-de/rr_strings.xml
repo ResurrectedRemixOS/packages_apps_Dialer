@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stil des Anrufbildschirms</string>
+    <string name="caller_screen_style_fullscreen">"Vollbild"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS-Stil</string>
+    <string name="rounded_call_screen_controls_title">Bedienoberfläche des Anrufbildschirms</string>
+    <string name="rounded_call_screen_controls_summary">Verwende abgerundete Bedienelemente und Tastatur mit jedem Stil des Anrufbildschirms.</string>
+    <string name="caller_name_announcement_title">Ansage des Anrufernamens</string>
+    <string name="caller_name_announcement_summary">Namen eingehender Anrufer laut ansagen. Lautlos-, Vibrations- und Bitte-nicht-stören-Modus werden beachtet.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Gespeicherten Kontaktnamen verwenden</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Den Namen aus den Kontakten statt des vom Netz übermittelten Anrufernamens ansagen.</string>
+    <string name="caller_announcement_incoming">Eingehender Anruf von %1$s</string>
+    <string name="caller_announcement_unknown">Eingehender Anruf von einem unbekannten Anrufer</string>
+    <string name="caller_announcement_private">Eingehender Anruf von einem unterdrückten Anrufer</string>
+    <string name="call_history_backup_title">Anrufverlauf-Sicherung</string>
+    <string name="call_history_backup_summary">Anrufverlauf importieren oder exportieren, ohne Kontakte zu ändern</string>
+    <string name="export_call_history_title">Anrufverlauf exportieren</string>
+    <string name="export_call_history_summary">Speichert deine letzten Anrufe in einer JSON-Sicherungsdatei</string>
+    <string name="import_call_history_title">Anrufverlauf importieren</string>
+    <string name="import_call_history_summary">Stellt Anrufe aus einer JSON-Sicherung wieder her, ohne Kontakte zu erstellen</string>
+    <string name="call_history_permission_required">Berechtigung für den Anrufverlauf erforderlich</string>
+    <string name="call_history_export_complete">Anrufverlauf exportiert</string>
+    <string name="call_history_export_failed">Anrufverlauf konnte nicht exportiert werden</string>
+    <string name="call_history_import_complete">%1$d Anruf(e) importiert</string>
+    <string name="call_history_import_failed">Anrufverlauf konnte nicht importiert werden</string>
+    <string name="compact_floating_bar_title">Kompakte schwebende Navigationsleiste</string>
+    <string name="compact_floating_bar_summary">Nur Symbole in der schwebenden Navigationsleiste anzeigen</string>
+    <string name="hidden_nav_items_title">Symbole der Navigationsleiste ausblenden</string>
+    <string name="hidden_nav_items_summary">Wähle bis zu 2 Symbole aus, die in der Navigationsleiste ausgeblendet werden sollen</string>
+    <string name="hidden_nav_items_max_limit_toast">Du kannst höchstens 2 Symbole ausblenden</string>
+    <string name="hide_keyboard_on_scroll_title">Tastatur beim Scrollen ausblenden</string>
+    <string name="hide_keyboard_on_scroll_summary">Suchtastatur beim Durchsuchen der Ergebnisse automatisch ausblenden</string>
+    <string name="group_contacts_by_name_title">Kontakte nach Namen gruppieren</string>
+    <string name="group_contacts_by_name_summary">Kontakte mit demselben Namen zusammen mit allen Telefonnummern anzeigen</string>
+</resources>

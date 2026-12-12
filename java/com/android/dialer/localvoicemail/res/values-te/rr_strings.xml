@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 సెకన్లు (డిఫాల్ట్)</item>
+        <item>"15 సెకన్లు"</item>
+        <item>20 సెకన్లు</item>
+        <item>"30 సెకన్లు"</item>
+        <item>45 సెకన్లు</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 సెకన్లు"</item>
+        <item>60 సెకన్లు (డిఫాల్ట్)</item>
+        <item>90 సెకన్లు</item>
+        <item>120 సెకన్లు</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>అన్ని ఇన్‌కమింగ్ కాల్స్</item>
+        <item>సేవ్ చేసిన కాంటాక్ట్‌లు మాత్రమే</item>
+        <item>తెలియని నంబర్‌లు మాత్రమే</item>
+    </string-array>
+    <string name="local_voicemail_title">లోకల్ వాయిస్‌మెయిల్</string>
+    <string name="local_voicemail_summary">క్యారియర్ సేవలు లేకుండా మీ డివైస్‌లోనే ఇన్‌కమింగ్ కాల్స్‌కు స్థానికంగా సమాధానం ఇవ్వండి</string>
+    <string name="local_voicemail_enable_title">ఆన్-డివైస్ వాయిస్‌మెయిల్‌ను ఎనేబుల్ చేయండి</string>
+    <string name="local_voicemail_enable_summary">కొంత ఆలస్యం తర్వాత ఇన్‌కమింగ్ కాల్స్‌కు ఆటోమేటిక్‌గా సమాధానం ఇచ్చి, కాలర్ సందేశాలను నేరుగా స్టోరేజ్‌లో రికార్డ్ చేస్తుంది</string>
+    <string name="local_voicemail_ring_delay_title">సమాధానం ఇవ్వడానికి ముందు రింగ్ ఆలస్యం</string>
+    <string name="local_voicemail_ring_delay_summary">%s. మీ క్యారియర్ సమాధానం ఇవ్వని కాల్ టైమ్‌అవుట్ కంటే తక్కువ ఆలస్యాన్ని ఎంచుకోండి.</string>
+    <string name="local_voicemail_save_pending">వాయిస్‌మెయిల్‌ను మీ ఇన్‌బాక్స్‌కు జోడించలేకపోయింది. మళ్లీ ప్రయత్నించడానికి రికార్డింగ్ ఉంచబడింది.</string>
+    <string name="local_voicemail_max_duration_title">గరిష్ఠ రికార్డింగ్ వ్యవధి</string>
+    <string name="local_voicemail_filter_title">వీరి కాల్స్‌కు ప్రతిస్పందించండి</string>
+    <string name="local_voicemail_greeting_title">వాయిస్‌మెయిల్ శుభాకాంక్షలు</string>
+    <string name="local_voicemail_greeting_summary">కాలర్లకు గ్రీటింగ్ ప్రాంప్ట్ ప్లే చేయండి</string>
+    <string name="local_voicemail_greeting_play">డిఫాల్ట్ గ్రీటింగ్‌ను ప్రివ్యూ చేయండి</string>
+    <string name="local_voicemail_greeting_record">కస్టమ్ గ్రీటింగ్‌ను రికార్డ్ చేయండి</string>
+    <string name="local_voicemail_greeting_reset">డిఫాల్ట్ గ్రీటింగ్‌కు రీసెట్ చేయండి</string>
+    <string name="local_voicemail_greeting_recorded_toast">కస్టమ్ గ్రీటింగ్ సేవ్ చేయబడింది</string>
+    <string name="local_voicemail_send_to_voicemail">"వాయిస్ మెయిల్‌కు పంపండి"</string>
+    <string name="local_voicemail_recording_notification_title">లోకల్ వాయిస్‌మెయిల్ రికార్డ్ అవుతోంది</string>
+    <string name="local_voicemail_recording_notification_text">కాలర్ సందేశం వదిలిపెడుతున్నారు</string>
+    <string name="local_voicemail_notification_channel_name">లోకల్ వాయిస్‌మెయిల్</string>
+    <string name="local_voicemail_pick_up">తీయండి</string>
+    <string name="local_voicemail_ending_call">వాయిస్‌మెయిల్ కాల్ ముగుస్తోంది</string>
+    <string name="local_voicemail_playing_greeting">వాయిస్‌మెయిల్ గ్రీటింగ్ ప్లే అవుతోంది</string>
+    <string name="local_voicemail_failed">లోకల్ వాయిస్‌మెయిల్ కాల్ ఆడియోను యాక్సెస్ చేయలేకపోయింది</string>
+    <string name="local_voicemail_unsupported">లోకల్ వాయిస్‌మెయిల్‌కు సపోర్ట్ చేసే సెల్యులార్ కాల్ ఆడియో మరియు మైక్రోఫోన్ అనుమతి అవసరం. దీన్ని కాన్ఫిగర్ చేయడానికి మీ ఫోన్‌ను అన్‌లాక్ చేయండి.</string>
+    <string name="local_voicemail_greeting_recording">గ్రీటింగ్ రికార్డ్ అవుతోంది…</string>
+    <string name="local_voicemail_greeting_recording_body">మీ గ్రీటింగ్‌ను చెప్పి, దాన్ని సేవ్ చేయండి. 30 సెకన్ల తర్వాత రికార్డింగ్ ఆగిపోతుంది. కాలర్ల కోసం బీప్ జోడించబడుతుంది.</string>
+    <string name="local_voicemail_greeting_record_failed">మీ గ్రీటింగ్‌ను రికార్డ్ చేయలేకపోయాం</string>
+    <string name="local_voicemail_greeting_save">గ్రీటింగ్‌ను సేవ్ చేయండి</string>
+    <string name="local_voicemail_greeting_reset_done">డిఫాల్ట్ గ్రీటింగ్ పునరుద్ధరించబడింది</string>
+</resources>

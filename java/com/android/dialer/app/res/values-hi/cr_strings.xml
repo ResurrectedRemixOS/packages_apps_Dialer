@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"अन्य सेटिंग"</string>
+    <string name="call_recording_autostart_title">कॉल रिकॉर्डिंग अपने-आप शुरू करें</string>
+    <string name="call_recording_autostart_mode_title">ऑटो रिकॉर्डिंग मोड</string>
+    <string name="call_recording_autostart_mode_summary">%s। हर संपर्क की सेटिंग को प्राथमिकता मिलेगी।</string>
+    <string name="call_recording_autostart_mode_all">सभी कॉल</string>
+    <string name="call_recording_autostart_mode_saved_contacts">सेव किए गए संपर्क</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">अज्ञात नंबर (सेव नहीं)</string>
+    <string name="disable_proximity_sensor_title">प्रॉक्सिमिटी सेंसर बंद करें</string>
+    <string name="disable_proximity_sensor_summary">कॉल के दौरान प्रॉक्सिमिटी सेंसर के आधार पर टचस्क्रीन और डिस्प्ले बंद न करें</string>
+    <string name="auto_answer_external_audio_title">बाहरी ऑडियो पर अपने-आप उठाएं</string>
+    <string name="auto_answer_external_audio_summary">ब्लूटूथ, वायर्ड या USB ऑडियो जुड़ा होने पर इनकमिंग कॉल का अपने-आप जवाब दें</string>
+    <string name="smart_category_title">"दूसरे विकल्प"</string>
+    <string name="smart_mute_title">स्मार्ट म्यूट</string>
+    <string name="smart_mute_summary">डिवाइस पलटकर इनकमिंग कॉल म्यूट करें</string>
+    <string name="fullscreen_caller_photo_title">फ़ुल स्क्रीन कॉलर</string>
+    <string name="fullscreen_caller_photo_summary">फ़ुल स्क्रीन कॉलर फ़ोटो या अवतार उपयोग करें। बंद करने पर कॉलर के नाम और नंबर के ऊपर गोल अवतार दिखेगा।</string>
+    <string name="hide_call_status_bar_title">कॉल स्क्रीन पर स्टेटस बार छिपाएं</string>
+    <string name="hide_call_status_bar_summary">कॉल के दौरान स्टेटस बार दिखाई देता रहे, तो बंद करें</string>
+    <string name="enable_post_call_title">कॉल के बाद स्नैकबार</string>
+    <string name="enable_post_call_summary">स्क्रीन के नीचे कॉल के बाद की सूचनाएं चालू करें</string>
+</resources>

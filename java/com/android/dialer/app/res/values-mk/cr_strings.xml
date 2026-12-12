@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Други поставки"</string>
+    <string name="call_recording_autostart_title">Автоматско снимање повици при почеток</string>
+    <string name="call_recording_autostart_mode_title">Режим на автоматско снимање</string>
+    <string name="call_recording_autostart_mode_summary">%s. Поставките по контакт имаат предност.</string>
+    <string name="call_recording_autostart_mode_all">Сите повици</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Зачувани контакти</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Непознати броеви (не се зачувани)</string>
+    <string name="disable_proximity_sensor_title">Оневозможи сензор за близина</string>
+    <string name="disable_proximity_sensor_summary">Не исклучувај го допирниот екран и екранот за време на повик според сензорот за близина</string>
+    <string name="auto_answer_external_audio_title">Автоматски одговор на надворешно аудио</string>
+    <string name="auto_answer_external_audio_summary">Автоматски одговори на дојдовни повици кога е поврзано Bluetooth, жичено или USB аудио</string>
+    <string name="smart_category_title">"Други опции"</string>
+    <string name="smart_mute_title">Паметно исклучување на звук</string>
+    <string name="smart_mute_summary">Исклучи го дојдовниот повик со превртување на уредот</string>
+    <string name="fullscreen_caller_photo_title">Повикувач на цел екран</string>
+    <string name="fullscreen_caller_photo_summary">Користи фотографија или аватар на повикувач на цел екран. Исклучете за да прикажете заоблен аватар над името и бројот на повикувачот.</string>
+    <string name="hide_call_status_bar_title">Сокриј статусна лента на екранот за повик</string>
+    <string name="hide_call_status_bar_summary">Исклучете за да ја задржите статусната лента видлива за време на повиците</string>
+    <string name="enable_post_call_title">Снакбар по повик</string>
+    <string name="enable_post_call_summary">Овозможи известувања по повик на дното на екранот</string>
+</resources>

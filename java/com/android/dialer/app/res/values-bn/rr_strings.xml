@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">কলার স্ক্রিনের স্টাইল</string>
+    <string name="caller_screen_style_fullscreen">"ফুলস্ক্রিন"</string>
+    <string name="caller_screen_style_cookie">কুকি</string>
+    <string name="caller_screen_style_hyperos">HyperOS স্টাইল</string>
+    <string name="rounded_call_screen_controls_title">কল স্ক্রিন কন্ট্রোল UI</string>
+    <string name="rounded_call_screen_controls_summary">যেকোনো কলার স্ক্রিন স্টাইলের সাথে গোলাকার নিয়ন্ত্রণ ও কিপ্যাড ব্যবহার করুন।</string>
+    <string name="caller_name_announcement_title">কলারের নাম ঘোষণা</string>
+    <string name="caller_name_announcement_summary">আসা কলারের নাম জোরে বলুন। নীরব, ভাইব্রেট ও বিরক্ত করবে না মোড মেনে চলা হবে।</string>
+    <string name="caller_name_announcement_use_contact_name_title">সংরক্ষিত কন্টাক্টের নাম ব্যবহার করুন</string>
+    <string name="caller_name_announcement_use_contact_name_summary">নেটওয়ার্ক-প্রদত্ত কলারের নামের বদলে কন্টাক্টে সংরক্ষিত নাম ঘোষণা করুন।</string>
+    <string name="caller_announcement_incoming">%1$s থেকে আসা কল</string>
+    <string name="caller_announcement_unknown">অজানা কলার থেকে আসা কল</string>
+    <string name="caller_announcement_private">ব্যক্তিগত কলার থেকে আসা কল</string>
+    <string name="call_history_backup_title">কল ইতিহাস ব্যাক-আপ</string>
+    <string name="call_history_backup_summary">কন্টাক্ট পরিবর্তন না করে কল ইতিহাস আমদানি বা রপ্তানি করুন</string>
+    <string name="export_call_history_title">কল ইতিহাস রপ্তানি করুন</string>
+    <string name="export_call_history_summary">আপনার সাম্প্রতিক কল একটি JSON ব্যাক-আপ ফাইলে সংরক্ষণ করুন</string>
+    <string name="import_call_history_title">কল ইতিহাস আমদানি করুন</string>
+    <string name="import_call_history_summary">কন্টাক্ট তৈরি না করে JSON ব্যাক-আপ থেকে কল পুনরুদ্ধার করুন</string>
+    <string name="call_history_permission_required">কল লগের অনুমতি প্রয়োজন</string>
+    <string name="call_history_export_complete">কল ইতিহাস রপ্তানি হয়েছে</string>
+    <string name="call_history_export_failed">কল ইতিহাস রপ্তানি করা যায়নি</string>
+    <string name="call_history_import_complete">%1$d টি কল আমদানি হয়েছে</string>
+    <string name="call_history_import_failed">কল ইতিহাস আমদানি করা যায়নি</string>
+    <string name="compact_floating_bar_title">কমপ্যাক্ট ভাসমান নেভিগেশন বার</string>
+    <string name="compact_floating_bar_summary">ভাসমান নেভিগেশন বারে শুধু আইকন দেখান</string>
+    <string name="hidden_nav_items_title">নেভিগেশন বারের আইকন লুকান</string>
+    <string name="hidden_nav_items_summary">নেভিগেশন বার থেকে সর্বোচ্চ ২টি আইকন লুকাতে বেছে নিন</string>
+    <string name="hidden_nav_items_max_limit_toast">আপনি সর্বোচ্চ ২টি আইকন লুকাতে পারবেন</string>
+    <string name="hide_keyboard_on_scroll_title">স্ক্রল করার সময় কিবোর্ড লুকান</string>
+    <string name="hide_keyboard_on_scroll_summary">ফলাফল ব্রাউজ করার সময় সার্চ কিবোর্ড স্বয়ংক্রিয়ভাবে লুকান</string>
+    <string name="group_contacts_by_name_title">নাম অনুসারে কন্টাক্ট গোষ্ঠীবদ্ধ করুন</string>
+    <string name="group_contacts_by_name_summary">একই নামের কন্টাক্টগুলোর সব ফোন নম্বর একসাথে দেখান</string>
+</resources>

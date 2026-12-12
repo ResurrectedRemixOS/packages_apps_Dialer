@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Soittajan näytön tyyli</string>
+    <string name="caller_screen_style_fullscreen">"Koko näyttö"</string>
+    <string name="caller_screen_style_cookie">Eväskeksi</string>
+    <string name="caller_screen_style_hyperos">HyperOS-tyyli</string>
+    <string name="rounded_call_screen_controls_title">Puhelunäytön ohjaimet</string>
+    <string name="rounded_call_screen_controls_summary">Käytä pyöristettyjä ohjaimia ja näppäimistöä minkä tahansa soittajanäytön tyylin kanssa.</string>
+    <string name="caller_name_announcement_title">Soittajan nimen ilmoitus</string>
+    <string name="caller_name_announcement_summary">Lue saapuvien soittajien nimet ääneen. Hiljainen, värinä- ja Älä häiritse -tilat huomioidaan.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Käytä tallennettua yhteystietonimeä</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Ilmoita Yhteystiedoissa tallennettu nimi verkon antaman soittajan nimen sijaan.</string>
+    <string name="caller_announcement_incoming">Saapuva puhelu: %1$s</string>
+    <string name="caller_announcement_unknown">Saapuva puhelu tuntemattomalta soittajalta</string>
+    <string name="caller_announcement_private">Saapuva puhelu yksityiseltä soittajalta</string>
+    <string name="call_history_backup_title">Puhelulokin varmuuskopiointi</string>
+    <string name="call_history_backup_summary">Tuo tai vie puhelulokia muuttamatta yhteystietoja</string>
+    <string name="export_call_history_title">Vie puhelulokki</string>
+    <string name="export_call_history_summary">Tallenna viimeisimmät puhelut JSON-varmuuskopiotiedostoon</string>
+    <string name="import_call_history_title">Tuo puhelulokki</string>
+    <string name="import_call_history_summary">Palauta puhelut JSON-varmuuskopiosta luomatta yhteystietoja</string>
+    <string name="call_history_permission_required">Puhelulokin käyttöoikeus vaaditaan</string>
+    <string name="call_history_export_complete">Puhelulokki viety</string>
+    <string name="call_history_export_failed">Puhelulokkia ei voitu viedä</string>
+    <string name="call_history_import_complete">Tuotu %1$d puhelu(a)</string>
+    <string name="call_history_import_failed">Puhelulokkia ei voitu tuoda</string>
+    <string name="compact_floating_bar_title">Kompakti kelluva navigointipalkki</string>
+    <string name="compact_floating_bar_summary">Näytä kelluvassa navigointipalkissa vain kuvakkeet</string>
+    <string name="hidden_nav_items_title">Piilota navigointipalkin kuvakkeet</string>
+    <string name="hidden_nav_items_summary">Valitse enintään 2 kuvaketta piilotettavaksi navigointipalkista</string>
+    <string name="hidden_nav_items_max_limit_toast">Voit piilottaa enintään 2 kuvaketta</string>
+    <string name="hide_keyboard_on_scroll_title">Piilota näppäimistö vierittäessä</string>
+    <string name="hide_keyboard_on_scroll_summary">Piilota hakunäppäimistö automaattisesti tuloksia selatessa</string>
+    <string name="group_contacts_by_name_title">Ryhmittele yhteystiedot nimen mukaan</string>
+    <string name="group_contacts_by_name_summary">Näytä samannimiset yhteystiedot yhdessä kaikkine puhelinnumeroineen</string>
+</resources>

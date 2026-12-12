@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"અન્ય સેટિંગ"</string>
+    <string name="call_recording_autostart_title">ઑટોસ્ટાર્ટ કૉલ રેકૉર્ડિંગ</string>
+    <string name="call_recording_autostart_mode_title">ઑટો રેકૉર્ડિંગ મોડ</string>
+    <string name="call_recording_autostart_mode_summary">%s. સંપર્ક દીઠ સેટિંગ્સ પ્રાથમિકતા ધરાવે છે.</string>
+    <string name="call_recording_autostart_mode_all">બધા કૉલ</string>
+    <string name="call_recording_autostart_mode_saved_contacts">સેવ કરેલા સંપર્કો</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">અજાણ્યા નંબર (સેવ નથી)</string>
+    <string name="disable_proximity_sensor_title">પ્રૉક્સિમિટી સેન્સર બંધ કરો</string>
+    <string name="disable_proximity_sensor_summary">કૉલ દરમિયાન પ્રૉક્સિમિટી સેન્સરના આધારે ટચસ્ક્રીન અને ડિસ્પ્લે બંધ કરશો નહીં</string>
+    <string name="auto_answer_external_audio_title">બાહ્ય ઑડિયો પર ઑટો-જવાબ</string>
+    <string name="auto_answer_external_audio_summary">બ્લૂટૂથ, વાયર્ડ અથવા USB ઑડિયો જોડાયેલ હોય ત્યારે ઇનકમિંગ કૉલનો આપમેળે જવાબ આપો</string>
+    <string name="smart_category_title">"અન્ય વિકલ્પો"</string>
+    <string name="smart_mute_title">સ્માર્ટ મ્યૂટ</string>
+    <string name="smart_mute_summary">ડિવાઇસ ફેરવીને ઇનકમિંગ કૉલ મ્યૂટ કરો</string>
+    <string name="fullscreen_caller_photo_title">ફુલ સ્ક્રીન કૉલર</string>
+    <string name="fullscreen_caller_photo_summary">પૂર્ણ-સ્ક્રીન કૉલર ફોટો અથવા અવતાર વાપરો. બંધ કરવાથી કૉલરના નામ અને નંબર ઉપર ગોળ અવતાર દેખાશે.</string>
+    <string name="hide_call_status_bar_title">કૉલ સ્ક્રીન પર સ્ટેટસ બાર છુપાવો</string>
+    <string name="hide_call_status_bar_summary">કૉલ દરમિયાન સ્ટેટસ બાર દેખાડવા માટે બંધ કરો</string>
+    <string name="enable_post_call_title">કૉલ પછીનો સ્નૅકબાર</string>
+    <string name="enable_post_call_summary">સ્ક્રીનના તળિયે કૉલ પછીની નોટિફિકેશન ચાલુ કરો</string>
+</resources>

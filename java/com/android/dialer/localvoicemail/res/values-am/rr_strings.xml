@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 ሰከንድ (ነባሪ)</item>
+        <item>"15 ሰከንዶች"</item>
+        <item>20 ሰከንዶች</item>
+        <item>"30 ሰከንዶች"</item>
+        <item>45 ሰከንዶች</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 ሰከንዶች"</item>
+        <item>60 ሰከንድ (ነባሪ)</item>
+        <item>90 ሰከንድ</item>
+        <item>120 ሰከንድ</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>ሁሉም ገቢ ጥሪዎች</item>
+        <item>የተቀመጡ እውቂያዎች ብቻ</item>
+        <item>ያልታወቁ ቁጥሮች ብቻ</item>
+    </string-array>
+    <string name="local_voicemail_title">የአካባቢ የድምፅ መልዕክት</string>
+    <string name="local_voicemail_summary">ገቢ ጥሪዎችን ያለ ተሸካሚ አገልግሎቶች በመሣሪያዎ ላይ በአካባቢው ይመልሱ</string>
+    <string name="local_voicemail_enable_title">በመሣሪያ ላይ ያለ የድምፅ መልዕክትን አንቃ</string>
+    <string name="local_voicemail_enable_summary">ገቢ ጥሪዎችን ከመዘግየት በኋላ በራስ-ሰር ይመልሳል እና የደዋዩን መልዕክቶች በቀጥታ ወደ ማከማቻ ይመዘግባል</string>
+    <string name="local_voicemail_ring_delay_title">ከመመለስ በፊት የጥሪ መዘግየት</string>
+    <string name="local_voicemail_ring_delay_summary">%s። ከአገልግሎት አቅራቢዎ ያልተመለሰ የጥሪ ጊዜ ማብቂያ ያነሰ መዘግየት ይምረጡ።</string>
+    <string name="local_voicemail_save_pending">የድምፅ መልዕክቱ ወደ ገቢ ሳጥንዎ ሊጨመር አልቻለም። ለድጋሚ ሙከራ ቅጂው ተቀምጧል።</string>
+    <string name="local_voicemail_max_duration_title">ከፍተኛው የመቅጃ ቆይታ</string>
+    <string name="local_voicemail_filter_title">ለጥሪዎች ምላሽ ስጥ ከ</string>
+    <string name="local_voicemail_greeting_title">የድምጽ መልዕክት ሰላምታ</string>
+    <string name="local_voicemail_greeting_summary">ለደዋዮች የሰላምታ ማስታወቂያ ጫወታ</string>
+    <string name="local_voicemail_greeting_play">ነባሪ ሰላምታን ቅድመ-እይታ</string>
+    <string name="local_voicemail_greeting_record">ብጁ ሰላምታ ይቅረጹ</string>
+    <string name="local_voicemail_greeting_reset">ወደ ነባሪ ሰላምታ ዳግም አስጀምር</string>
+    <string name="local_voicemail_greeting_recorded_toast">ብጁ ሰላምታ ተቀምጧል</string>
+    <string name="local_voicemail_send_to_voicemail">"ወደ የድምፅ መልዕክት ይላኩ"</string>
+    <string name="local_voicemail_recording_notification_title">የአካባቢ የድምፅ መልዕክት በመቅረጽ ላይ</string>
+    <string name="local_voicemail_recording_notification_text">ደዋዩ መልዕክት እየተወ ነው</string>
+    <string name="local_voicemail_notification_channel_name">የአካባቢ የድምፅ መልዕክት</string>
+    <string name="local_voicemail_pick_up">አንሳ</string>
+    <string name="local_voicemail_ending_call">የድምፅ መልዕክት ጥሪን በማቋረጥ ላይ</string>
+    <string name="local_voicemail_playing_greeting">የድምፅ መልዕክት ሰላምታ በማጫወት ላይ</string>
+    <string name="local_voicemail_failed">የአካባቢ የድምፅ መልዕክት የጥሪ ድምፅን ማግኘት አልቻለም</string>
+    <string name="local_voicemail_unsupported">የአካባቢ የድምፅ መልዕክት የሚደገፍ የሞባይል ጥሪ ድምፅ እና የማይክሮፎን ፈቃድ ይፈልጋል። ለማዋቀር ስልክዎን ይክፈቱ።</string>
+    <string name="local_voicemail_greeting_recording">ሰላምታ በመቅረጽ ላይ…</string>
+    <string name="local_voicemail_greeting_recording_body">ሰላምታዎን ይናገሩ፣ ከዚያም ያስቀምጡት። ቀረጻው ከ30 ሰከንድ በኋላ ይቆማል። ለደዋዮች ድምፅ ይጨመራል።</string>
+    <string name="local_voicemail_greeting_record_failed">ሰላምታዎን መቅረጽ አልተቻለም</string>
+    <string name="local_voicemail_greeting_save">ሰላምታ አስቀምጥ</string>
+    <string name="local_voicemail_greeting_reset_done">ነባሪ ሰላምታ ተመልሷል</string>
+</resources>

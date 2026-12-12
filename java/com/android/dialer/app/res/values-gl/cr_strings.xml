@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Outras opcións de configuración"</string>
+    <string name="call_recording_autostart_title">Gravación automática de chamadas ao iniciar</string>
+    <string name="call_recording_autostart_mode_title">Modo de gravación automática</string>
+    <string name="call_recording_autostart_mode_summary">%s. As configuracións por contacto teñen prioridade.</string>
+    <string name="call_recording_autostart_mode_all">Todaslas chamadas</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Contactos gardados</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Números descoñecidos (non gardados)</string>
+    <string name="disable_proximity_sensor_title">Desactivar sensor de proximidade</string>
+    <string name="disable_proximity_sensor_summary">Non apagar a pantalla táctil nin a pantalla durante a chamada segundo o sensor de proximidade</string>
+    <string name="auto_answer_external_audio_title">Resposta automática con audio externo</string>
+    <string name="auto_answer_external_audio_summary">Responder automaticamente as chamadas entrantes cando se conecta audio Bluetooth, con cable ou USB</string>
+    <string name="smart_category_title">"Outras opcións"</string>
+    <string name="smart_mute_title">Silenciado intelixente</string>
+    <string name="smart_mute_summary">Silenciar a chamada entrante volteando o dispositivo</string>
+    <string name="fullscreen_caller_photo_title">Chamante a pantalla completa</string>
+    <string name="fullscreen_caller_photo_summary">Usa unha foto ou avatar do chamante a pantalla completa. Desactiva para mostrar un avatar redondeado enriba do nome e número do chamante.</string>
+    <string name="hide_call_status_bar_title">Ocultar a barra de estado na pantalla de chamada</string>
+    <string name="hide_call_status_bar_summary">Desactiva para manter a barra de estado visible durante as chamadas</string>
+    <string name="enable_post_call_title">Barra de notificación posterior á chamada</string>
+    <string name="enable_post_call_summary">Activar as notificacións posteriores á chamada na parte inferior da pantalla</string>
+</resources>

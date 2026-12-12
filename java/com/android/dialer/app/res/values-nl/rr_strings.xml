@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stijl van belschermscherm</string>
+    <string name="caller_screen_style_fullscreen">"Volledig scherm"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS-stijl</string>
+    <string name="rounded_call_screen_controls_title">Bedieningselementen van belscherm</string>
+    <string name="rounded_call_screen_controls_summary">Gebruik afgeronde knoppen en toetsenblok bij elke stijl van belschermscherm.</string>
+    <string name="caller_name_announcement_title">Aankondiging van beller-naam</string>
+    <string name="caller_name_announcement_summary">Namen van inkomende bellers hardop voorlezen. Stille, trilmodus en Niet storen worden gerespecteerd.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Opgeslagen contactnaam gebruiken</string>
+    <string name="caller_name_announcement_use_contact_name_summary">De naam uit Contacten aankondigen in plaats van de naam die het netwerk meestuurt.</string>
+    <string name="caller_announcement_incoming">Inkomend gesprek van %1$s</string>
+    <string name="caller_announcement_unknown">Inkomend gesprek van een onbekende beller</string>
+    <string name="caller_announcement_private">Inkomend gesprek van een privébeller</string>
+    <string name="call_history_backup_title">Back-up gespreksgeschiedenis</string>
+    <string name="call_history_backup_summary">Gespreksgeschiedenis importeren of exporteren zonder contacten te wijzigen</string>
+    <string name="export_call_history_title">Gespreksgeschiedenis exporteren</string>
+    <string name="export_call_history_summary">Je recente gesprekken opslaan in een JSON-back-upbestand</string>
+    <string name="import_call_history_title">Gespreksgeschiedenis importeren</string>
+    <string name="import_call_history_summary">Gesprekken terugzetten uit een JSON-back-up zonder contacten aan te maken</string>
+    <string name="call_history_permission_required">Toestemming voor gesprekslogboek is vereist</string>
+    <string name="call_history_export_complete">Gespreksgeschiedenis geëxporteerd</string>
+    <string name="call_history_export_failed">Gespreksgeschiedenis kon niet worden geëxporteerd</string>
+    <string name="call_history_import_failed">Gespreksgeschiedenis kon niet worden geïmporteerd</string>
+    <string name="compact_floating_bar_title">Compacte zwevende navigatiebalk</string>
+    <string name="compact_floating_bar_summary">Alleen pictogrammen tonen in de zwevende navigatiebalk</string>
+    <string name="hidden_nav_items_title">Navigatiebalkpictogrammen verbergen</string>
+    <string name="hidden_nav_items_summary">Kies maximaal 2 pictogrammen om te verbergen in de navigatiebalk</string>
+    <string name="hidden_nav_items_max_limit_toast">Je kunt maximaal 2 pictogrammen verbergen</string>
+    <string name="hide_keyboard_on_scroll_title">Toetsenbord verbergen bij scrollen</string>
+    <string name="hide_keyboard_on_scroll_summary">Het zoektoetsenbord automatisch verbergen bij het bekijken van resultaten</string>
+    <string name="group_contacts_by_name_title">Contacten groeperen op naam</string>
+    <string name="group_contacts_by_name_summary">Contacten met dezelfde naam samen tonen met alle telefoonnummers</string>
+</resources>

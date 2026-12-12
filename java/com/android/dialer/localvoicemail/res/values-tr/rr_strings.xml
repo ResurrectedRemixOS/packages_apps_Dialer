@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 saniye (Varsayılan)</item>
+        <item>"15 saniye"</item>
+        <item>20 saniye</item>
+        <item>"30 saniye"</item>
+        <item>45 saniye</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 saniye"</item>
+        <item>60 saniye (Varsayılan)</item>
+        <item>90 saniye</item>
+        <item>120 saniye</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Tüm gelen aramalar</item>
+        <item>Yalnızca kayıtlı kişiler</item>
+        <item>Yalnızca bilinmeyen numaralar</item>
+    </string-array>
+    <string name="local_voicemail_title">Yerel Sesli Mesaj</string>
+    <string name="local_voicemail_summary">Gelen aramaları operatör hizmetleri olmadan cihazınızda yerel olarak yanıtlayın</string>
+    <string name="local_voicemail_enable_title">Cihaz üzerinde sesli mesajı etkinleştir</string>
+    <string name="local_voicemail_enable_summary">Gelen aramaları belirli bir gecikmeden sonra otomatik yanıtlar ve arayan mesajlarını doğrudan depolamaya kaydeder</string>
+    <string name="local_voicemail_ring_delay_title">Yanıtlamadan önce çalma gecikmesi</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Operatörünüzün yanıtsız çağrı zaman aşımından kısa bir gecikme seçin.</string>
+    <string name="local_voicemail_save_pending">Sesli mesaj gelen kutunuza eklenemedi. Kayıt, yeniden deneme için saklanır.</string>
+    <string name="local_voicemail_max_duration_title">Maksimum kayıt süresi</string>
+    <string name="local_voicemail_filter_title">Şu numaralardan gelen aramalara yanıt ver</string>
+    <string name="local_voicemail_greeting_title">Sesli karşılama mesajı</string>
+    <string name="local_voicemail_greeting_summary">Arayanlara karşılama anonsu çal</string>
+    <string name="local_voicemail_greeting_play">Varsayılan karşılamayı önizle</string>
+    <string name="local_voicemail_greeting_record">Özel karşılama kaydet</string>
+    <string name="local_voicemail_greeting_reset">Varsayılan karşılamaya sıfırla</string>
+    <string name="local_voicemail_greeting_recorded_toast">Özel karşılama kaydedildi</string>
+    <string name="local_voicemail_send_to_voicemail">"Sesli mesaja gönder"</string>
+    <string name="local_voicemail_recording_notification_title">Yerel sesli mesaj kaydediliyor</string>
+    <string name="local_voicemail_recording_notification_text">Arayan bir mesaj bırakıyor</string>
+    <string name="local_voicemail_notification_channel_name">Yerel Sesli Mesaj</string>
+    <string name="local_voicemail_pick_up">Aç</string>
+    <string name="local_voicemail_ending_call">Sesli mesaj araması sonlandırılıyor</string>
+    <string name="local_voicemail_playing_greeting">Sesli mesaj karşılaması çalınıyor</string>
+    <string name="local_voicemail_failed">Yerel sesli mesaj arama sesine erişemedi</string>
+    <string name="local_voicemail_unsupported">Yerel sesli mesaj, desteklenen hücresel arama sesi ve mikrofon izni gerektirir. Ayarlamak için telefonunuzun kilidini açın.</string>
+    <string name="local_voicemail_greeting_recording">Karşılama kaydediliyor…</string>
+    <string name="local_voicemail_greeting_recording_body">Karşılamanızı söyleyin, ardından kaydedin. Kayıt 30 saniye sonra durur. Arayanlar için bir bip sesi eklenir.</string>
+    <string name="local_voicemail_greeting_record_failed">Karşılamanız kaydedilemedi</string>
+    <string name="local_voicemail_greeting_save">Karşılamayı kaydet</string>
+    <string name="local_voicemail_greeting_reset_done">Varsayılan karşılama geri yüklendi</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 секунд (по умолчанию)</item>
+        <item>"15 сек."</item>
+        <item>20 секунд</item>
+        <item>"30 секунд"</item>
+        <item>45 секунд</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 секунд"</item>
+        <item>60 секунд (по умолчанию)</item>
+        <item>90 секунд</item>
+        <item>120 секунд</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Все входящие вызовы</item>
+        <item>Только сохранённые контакты</item>
+        <item>Только неизвестные номера</item>
+    </string-array>
+    <string name="local_voicemail_title">Локальная голосовая почта</string>
+    <string name="local_voicemail_summary">Отвечать на входящие вызовы локально на устройстве без услуг оператора</string>
+    <string name="local_voicemail_enable_title">Включить голосовую почту на устройстве</string>
+    <string name="local_voicemail_enable_summary">Автоматически отвечать на входящие вызовы с задержкой и записывать сообщения абонентов прямо в память</string>
+    <string name="local_voicemail_ring_delay_title">Задержка звонка перед ответом</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Выберите задержку короче времени ожидания ответа, установленного оператором.</string>
+    <string name="local_voicemail_save_pending">Не удалось добавить голосовое сообщение во входящие. Запись сохранена для повторной попытки.</string>
+    <string name="local_voicemail_max_duration_title">Максимальная длительность записи</string>
+    <string name="local_voicemail_filter_title">Отвечать на звонки от</string>
+    <string name="local_voicemail_greeting_title">Приветствие в голосовой почте</string>
+    <string name="local_voicemail_greeting_summary">Воспроизводить абонентам приветствие</string>
+    <string name="local_voicemail_greeting_play">Предпросмотр стандартного приветствия</string>
+    <string name="local_voicemail_greeting_record">Записать своё приветствие</string>
+    <string name="local_voicemail_greeting_reset">Вернуть стандартное приветствие</string>
+    <string name="local_voicemail_greeting_recorded_toast">Своё приветствие сохранено</string>
+    <string name="local_voicemail_send_to_voicemail">"Перенаправить в голосовую почту"</string>
+    <string name="local_voicemail_recording_notification_title">Запись голосовой почты</string>
+    <string name="local_voicemail_recording_notification_text">Абонент оставляет сообщение</string>
+    <string name="local_voicemail_notification_channel_name">Локальная голосовая почта</string>
+    <string name="local_voicemail_pick_up">Ответить</string>
+    <string name="local_voicemail_ending_call">Завершение вызова голосовой почты</string>
+    <string name="local_voicemail_playing_greeting">Воспроизводится приветствие голосовой почты</string>
+    <string name="local_voicemail_failed">Локальной голосовой почте не удалось получить доступ к звуку вызова</string>
+    <string name="local_voicemail_unsupported">Для локальной голосовой почты нужна поддерживаемая передача звука вызова и разрешение на микрофон. Разблокируйте телефон, чтобы настроить её.</string>
+    <string name="local_voicemail_greeting_recording">Запись приветствия…</string>
+    <string name="local_voicemail_greeting_recording_body">Произнесите приветствие и сохраните его. Запись останавливается через 30 секунд. Абонентам добавляется сигнал.</string>
+    <string name="local_voicemail_greeting_record_failed">Не удалось записать приветствие</string>
+    <string name="local_voicemail_greeting_save">Сохранить приветствие</string>
+    <string name="local_voicemail_greeting_reset_done">Стандартное приветствие восстановлено</string>
+</resources>

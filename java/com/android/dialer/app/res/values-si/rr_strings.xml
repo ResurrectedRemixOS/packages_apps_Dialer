@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">ඇමතුම්කරු තිර මෝස්තරය</string>
+    <string name="caller_screen_style_fullscreen">"පූර්ණ තිරය"</string>
+    <string name="caller_screen_style_cookie">කුකී</string>
+    <string name="caller_screen_style_hyperos">HyperOS මෝස්තරය</string>
+    <string name="rounded_call_screen_controls_title">ඇමතුම් තිර පාලන UI</string>
+    <string name="rounded_call_screen_controls_summary">ඕනෑම ඇමතුම්කරු තිර මෝස්තරයක් සමඟ වටකුරු පාලන සහ යතුරුපුවරුව භාවිතා කරන්න.</string>
+    <string name="caller_name_announcement_title">ඇමතුම්කරුගේ නම නිවේදනය</string>
+    <string name="caller_name_announcement_summary">ඇතුළත් ඇමතුම්කරුවන්ගේ නම් හයියෙන් කියවන්න. නිශ්ශබ්ද, කම්පන සහ බාධා නොකරන්න මාදිලි ගෞරව කරනු ලැබේ.</string>
+    <string name="caller_name_announcement_use_contact_name_title">සුරැකි සම්බන්ධතා නම භාවිතා කරන්න</string>
+    <string name="caller_name_announcement_use_contact_name_summary">ජාල මගින් ලබාදුන් ඇමතුම්කරුගේ නම වෙනුවට සම්බන්ධතාවල සුරැකි නම නිවේදනය කරන්න.</string>
+    <string name="caller_announcement_incoming">%1$s වෙතින් ඇතුළත් ඇමතුම</string>
+    <string name="caller_announcement_unknown">නොදන්නා ඇමතුම්කරුගෙන් ඇතුළත් ඇමතුම</string>
+    <string name="caller_announcement_private">පෞද්ගලික ඇමතුම්කරුගෙන් ඇතුළත් ඇමතුම</string>
+    <string name="call_history_backup_title">ඇමතුම් ඉතිහාස උපස්ථය</string>
+    <string name="call_history_backup_summary">සම්බන්ධතා වෙනස් නොකර ඇමතුම් ඉතිහාසය ආනයනය හෝ අපනයනය කරන්න</string>
+    <string name="export_call_history_title">ඇමතුම් ඉතිහාසය අපනයනය කරන්න</string>
+    <string name="export_call_history_summary">ඔබේ මෑත ඇමතුම් JSON උපස්ථ ගොනුවකට සුරකින්න</string>
+    <string name="import_call_history_title">ඇමතුම් ඉතිහාසය ආනයනය කරන්න</string>
+    <string name="import_call_history_summary">සම්බන්ධතා නිර්මාණය නොකර JSON උපස්ථයකින් ඇමතුම් යළි ස්ථාපනය කරන්න</string>
+    <string name="call_history_permission_required">ඇමතුම් ලොග් අවසරය අවශ්‍යයි</string>
+    <string name="call_history_export_complete">ඇමතුම් ඉතිහාසය අපනයනය කරන ලදී</string>
+    <string name="call_history_export_failed">ඇමතුම් ඉතිහාසය අපනයනය කළ නොහැකි විය</string>
+    <string name="call_history_import_complete">ඇමතුම් %1$d ආනයනය කරන ලදී</string>
+    <string name="call_history_import_failed">ඇමතුම් ඉතිහාසය ආනයනය කළ නොහැකි විය</string>
+    <string name="compact_floating_bar_title">සංක්ෂිප්ත පාවෙන සංචලන තීරුව</string>
+    <string name="compact_floating_bar_summary">පාවෙන සංචලන තීරුවේ නිරූපක පමණක් පෙන්වන්න</string>
+    <string name="hidden_nav_items_title">සංචලන තීරු නිරූපක සඟවන්න</string>
+    <string name="hidden_nav_items_summary">සංචලන තීරුවෙන් සැඟවීමට නිරූපක 2ක් දක්වා තෝරන්න</string>
+    <string name="hidden_nav_items_max_limit_toast">නිරූපක 2ක් දක්වා පමණක් සැඟවිය හැක</string>
+    <string name="hide_keyboard_on_scroll_title">අනුචලනය කරන විට යතුරුපුවරුව සඟවන්න</string>
+    <string name="hide_keyboard_on_scroll_summary">ප්‍රතිඵල බ්‍රවුස් කරන විට සෙවුම් යතුරුපුවරුව ස්වයංක්‍රීයව සඟවන්න</string>
+    <string name="group_contacts_by_name_title">නම අනුව සම්බන්ධතා කාණ්ඩගත කරන්න</string>
+    <string name="group_contacts_by_name_summary">එකම නම ඇති සම්බන්ධතා ඔවුන්ගේ සියලු දුරකථන අංක සමඟ එකට පෙන්වන්න</string>
+</resources>

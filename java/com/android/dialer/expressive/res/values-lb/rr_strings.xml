@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="expressive_custom_response_hint">Message schécken</string>
+    <string name="call_statistics_today">Haut</string>
+    <string name="expressive_phone">Telefon</string>
+    <string name="expressive_recents">Rezent</string>
+    <string name="expressive_favorites">Favoritten</string>
+    <string name="expressive_contacts">Kontakter</string>
+    <string name="expressive_voicemail">Sproochopnam</string>
+    <string name="expressive_settings">Astellungen</string>
+    <string name="expressive_retry">Nees probéieren</string>
+    <string name="expressive_continue">Weider</string>
+    <string name="expressive_message">Message schécken</string>
+    <string name="expressive_save">Späicheren</string>
+    <string name="expressive_delete">Läschen</string>
+    <string name="expressive_cancel">Ofbriechen</string>
+    <string name="expressive_private_number">Privat Nummer</string>
+    <string name="expressive_blocked">Blockéiert</string>
+    <string name="expressive_stop">Stopp</string>
+    <string name="expressive_back">Zréck</string>
+    <string name="expressive_on_hold">Gehalenen Uruff</string>
+    <string name="expressive_incoming_call">Erakommenden Uruff</string>
+    <string name="expressive_call_ended">Uruff ofgeschloss</string>
+    <string name="expressive_audio">Toun</string>
+    <string name="expressive_hold">Halen</string>
+    <string name="expressive_add_call">Uruff dobäisetzen</string>
+    <string name="expressive_stop_recording">Opnam stoppen</string>
+    <string name="expressive_decline">Refuséieren</string>
+    <string name="expressive_video_call">Videouruff</string>
+    <string name="expressive_edit_contact">Kontakt änneren</string>
+    <string name="expressive_work">Aarbecht</string>
+    <string name="expressive_speaker">Lautsprecher</string>
+    <string name="expressive_earpiece">Telefon</string>
+    <string name="expressive_headset">Handy-Kopfhörer</string>
+    <string name="expressive_speed_dial_assign">Ariichten</string>
+</resources>

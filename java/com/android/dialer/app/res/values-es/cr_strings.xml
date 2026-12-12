@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Otros ajustes"</string>
+    <string name="call_recording_autostart_title">Empezar automáticamente grabación de llamada</string>
+    <string name="call_recording_autostart_mode_title">Modo de grabación automática</string>
+    <string name="call_recording_autostart_mode_summary">%s. Los ajustes por contacto tienen prioridad.</string>
+    <string name="call_recording_autostart_mode_all">Todas las llamadas</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Contactos guardados</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Números desconocidos (no guardados)</string>
+    <string name="disable_proximity_sensor_title">Deshabilitar sensor de proximidad</string>
+    <string name="disable_proximity_sensor_summary">No apagar touch y pantalla durante llamadas mediante sensor de proximidad</string>
+    <string name="auto_answer_external_audio_title">Respuesta automática con audio externo</string>
+    <string name="auto_answer_external_audio_summary">Responder automáticamente las llamadas entrantes cuando haya audio Bluetooth, con cable o USB conectado</string>
+    <string name="smart_category_title">"Otras opciones"</string>
+    <string name="smart_mute_title">Silencio inteligente</string>
+    <string name="smart_mute_summary">Silenciar las llamadas entrantes volteando el dispositivo</string>
+    <string name="fullscreen_caller_photo_title">Foto a pantalla completa</string>
+    <string name="fullscreen_caller_photo_summary">Mostrar foto en pantalla completa para llamadas entrantes y salientes</string>
+    <string name="hide_call_status_bar_title">Ocultar barra de estado en la pantalla de llamada</string>
+    <string name="hide_call_status_bar_summary">Desactívalo para mantener visible la barra de estado durante las llamadas</string>
+    <string name="enable_post_call_title">Mensaje emergente Post-llamada</string>
+    <string name="enable_post_call_summary">Habilitar notificaciones post-llamadas en la parte inferior de la pantalla</string>
+</resources>

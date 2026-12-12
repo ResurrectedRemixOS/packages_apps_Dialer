@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Styl ekranu dzwoniącego</string>
+    <string name="caller_screen_style_fullscreen">"Pełny ekran"</string>
+    <string name="caller_screen_style_cookie">Ciasteczko</string>
+    <string name="caller_screen_style_hyperos">Styl HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Interfejs sterowania ekranem połączenia</string>
+    <string name="rounded_call_screen_controls_summary">Używaj zaokrąglonych przycisków i klawiatury z każdym stylem ekranu dzwoniącego.</string>
+    <string name="caller_name_announcement_title">Zapowiedź nazwy dzwoniącego</string>
+    <string name="caller_name_announcement_summary">Odczytuj na głos nazwy dzwoniących. Tryby cichy, wibracji i Nie przeszkadzać są respektowane.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Użyj nazwy z kontaktów</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Zapowiadaj nazwę zapisaną w Kontaktach zamiast nazwy przesłanej przez sieć.</string>
+    <string name="caller_announcement_incoming">Połączenie przychodzące od %1$s</string>
+    <string name="caller_announcement_unknown">Połączenie przychodzące od nieznanego dzwoniącego</string>
+    <string name="caller_announcement_private">Połączenie przychodzące od prywatnego dzwoniącego</string>
+    <string name="call_history_backup_title">Kopia zapasowa historii połączeń</string>
+    <string name="call_history_backup_summary">Importuj lub eksportuj historię połączeń bez zmiany kontaktów</string>
+    <string name="export_call_history_title">Eksportuj historię połączeń</string>
+    <string name="export_call_history_summary">Zapisz ostatnie połączenia do pliku kopii zapasowej JSON</string>
+    <string name="import_call_history_title">Importuj historię połączeń</string>
+    <string name="import_call_history_summary">Przywróć połączenia z kopii zapasowej JSON bez tworzenia kontaktów</string>
+    <string name="call_history_permission_required">Wymagane jest uprawnienie do dziennika połączeń</string>
+    <string name="call_history_export_complete">Wyeksportowano historię połączeń</string>
+    <string name="call_history_export_failed">Nie udało się wyeksportować historii połączeń</string>
+    <string name="call_history_import_complete">Zaimportowano połączenia: %1$d</string>
+    <string name="call_history_import_failed">Nie udało się zaimportować historii połączeń</string>
+    <string name="compact_floating_bar_title">Kompaktowy pływający pasek nawigacji</string>
+    <string name="compact_floating_bar_summary">Pokazuj tylko ikony w pływającym pasku nawigacji</string>
+    <string name="hidden_nav_items_title">Ukryj ikony paska nawigacji</string>
+    <string name="hidden_nav_items_summary">Wybierz do 2 ikon do ukrycia na pasku nawigacji</string>
+    <string name="hidden_nav_items_max_limit_toast">Można ukryć najwyżej 2 ikony</string>
+    <string name="hide_keyboard_on_scroll_title">Ukrywaj klawiaturę podczas przewijania</string>
+    <string name="hide_keyboard_on_scroll_summary">Automatycznie ukrywaj klawiaturę wyszukiwania podczas przeglądania wyników</string>
+    <string name="group_contacts_by_name_title">Grupuj kontakty według nazwy</string>
+    <string name="group_contacts_by_name_summary">Pokazuj kontakty o tej samej nazwie razem wraz ze wszystkimi ich numerami telefonów</string>
+</resources>

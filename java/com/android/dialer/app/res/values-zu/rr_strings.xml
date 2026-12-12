@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Isitayela sesikrini sokushayela</string>
+    <string name="caller_screen_style_fullscreen">"Isikrini esigcwele"</string>
+    <string name="caller_screen_style_cookie">Ikuki</string>
+    <string name="caller_screen_style_hyperos">Isitayela se-HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Isakhiwo sokulawula sesikrini sengcingo</string>
+    <string name="rounded_call_screen_controls_summary">Sebenzisa izilawuli ezigoqiwe nekhibhodi nanoma yisiphi isitayela sesikrini sengcingo.</string>
+    <string name="caller_name_announcement_title">Isimemezelo segama lomshayeli</string>
+    <string name="caller_name_announcement_summary">Shela amagama abashayeli bengcingo ngokuzwakalayo. Izimo ezithulile, ezidlidlizelayo, nezingaphazamisi zihlonishwa.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Sebenzisa igama elilondolozwe</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Memezela igama elilondolozwe kuOxhumana nabo esikhundleni segama elinikezwe unethiwekhi.</string>
+    <string name="caller_announcement_incoming">Ingcingo engenayo evela ku-%1$s</string>
+    <string name="caller_announcement_unknown">Ingcingo engenayo evela kumshayeli ongaziwa</string>
+    <string name="caller_announcement_private">Ingcingo engenayo evela kumshayeli oyimfihlo</string>
+    <string name="call_history_backup_title">Ukusekela komlando wengcingo</string>
+    <string name="call_history_backup_summary">Ngenisa noma ukhiphe umlando wengcingo ngaphandle kokushintsha oxhumana nabo</string>
+    <string name="export_call_history_title">Khipha umlando wengcingo</string>
+    <string name="export_call_history_summary">Londoloza izingcingo zakamuva zibe ifayela lokusekela le-JSON</string>
+    <string name="import_call_history_title">Ngenisa umlando wengcingo</string>
+    <string name="import_call_history_summary">Buyisela izingcingo kusekelo le-JSON ngaphandle kokudala oxhumana nabo</string>
+    <string name="call_history_permission_required">Imvume yelogi yengcingo iyadingeka</string>
+    <string name="call_history_export_complete">Umlando wengcingo ukhishiwe</string>
+    <string name="call_history_export_failed">Umlando wengcingo awukwazanga ukukhishwa</string>
+    <string name="call_history_import_complete">Kungenisiwe izingcingo ezingu-%1$d</string>
+    <string name="call_history_import_failed">Umlando wengcingo awukwazanga ukungenisa</string>
+    <string name="compact_floating_bar_title">Ibha yokuzula eyintantayo eyiqinile</string>
+    <string name="compact_floating_bar_summary">Bonisa izithonjana kuphela kwibha yokuzula eyintantayo</string>
+    <string name="hidden_nav_items_title">Fihla izithonjana zebha yokuzula</string>
+    <string name="hidden_nav_items_summary">Khetha izithonjana ezingu-2 ezingafihlwa kwibha yokuzula</string>
+    <string name="hidden_nav_items_max_limit_toast">Ungafihla izithonjana ezi-2 kuphela</string>
+    <string name="hide_keyboard_on_scroll_title">Fihla ikhibhodi lapho uskrolla</string>
+    <string name="hide_keyboard_on_scroll_summary">Fihla ngokuzenzakalelayo ikhibhodi yokusesha lapho uphanga imiphumela</string>
+    <string name="group_contacts_by_name_title">Hlanganisa oxhumana nabo ngegama</string>
+    <string name="group_contacts_by_name_summary">Bonisa oxhumana nabo abanegama elifanayo ndawonye nazo zonke izinombolo zabo zefoni</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Muud seaded"</string>
+    <string name="call_recording_autostart_title">Automaatne kõnesalvestus</string>
+    <string name="call_recording_autostart_mode_title">Automaatse salvestamise režiim</string>
+    <string name="call_recording_autostart_mode_summary">%s. Kontaktipõhised seaded on prioriteetsed.</string>
+    <string name="call_recording_autostart_mode_all">Kõik kõned</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Salvestatud kontaktid</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Tundmatud numbrid (salvestamata)</string>
+    <string name="disable_proximity_sensor_title">Keela lähedussensor</string>
+    <string name="disable_proximity_sensor_summary">Ära lülita lähedussensorit kontrollides puuteekraani kõne ajal välja</string>
+    <string name="auto_answer_external_audio_title">Automaatne vastamine väliselt helilt</string>
+    <string name="auto_answer_external_audio_summary">Võta saabuvad kõned automaatselt vastu, kui on ühendatud Bluetooth-, juhtmega või USB-heli</string>
+    <string name="smart_category_title">"Muud valikud"</string>
+    <string name="smart_mute_title">Tark vaigistus</string>
+    <string name="smart_mute_summary">Seadme ümberpööramine vaigistab sissetuleva kõne</string>
+    <string name="fullscreen_caller_photo_title">Täisekraanis foto</string>
+    <string name="fullscreen_caller_photo_summary">Kuva täisekraanis foto sissetulevate ja väljuvate kõnede jaoks</string>
+    <string name="hide_call_status_bar_title">Peida olekuriba kõneekraanil</string>
+    <string name="hide_call_status_bar_summary">Lülita välja, et olekuriba jääks kõnede ajal nähtavaks</string>
+    <string name="enable_post_call_title">Kõnejärgne hüpik</string>
+    <string name="enable_post_call_summary">Luba kõnejärgsed teatised ekraani allosas</string>
+</resources>

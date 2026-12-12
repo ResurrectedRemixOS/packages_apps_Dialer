@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Gaya layar penelepon</string>
+    <string name="caller_screen_style_fullscreen">"Layar Penuh"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">Gaya HyperOS</string>
+    <string name="rounded_call_screen_controls_title">UI kontrol layar panggilan</string>
+    <string name="rounded_call_screen_controls_summary">Gunakan kontrol dan papan tombol membulat dengan gaya layar penelepon apa pun.</string>
+    <string name="caller_name_announcement_title">Pengumuman nama penelepon</string>
+    <string name="caller_name_announcement_summary">Ucapkan nama penelepon masuk. Mode senyap, getar, dan Jangan Ganggu tetap dihormati.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Gunakan nama kontak tersimpan</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Umumkan nama yang tersimpan di Kontak, bukan nama penelepon dari jaringan.</string>
+    <string name="caller_announcement_incoming">Panggilan masuk dari %1$s</string>
+    <string name="caller_announcement_unknown">Panggilan masuk dari penelepon tidak dikenal</string>
+    <string name="caller_announcement_private">Panggilan masuk dari penelepon pribadi</string>
+    <string name="call_history_backup_title">Pencadangan riwayat panggilan</string>
+    <string name="call_history_backup_summary">Impor atau ekspor riwayat panggilan tanpa mengubah kontak</string>
+    <string name="export_call_history_title">Ekspor riwayat panggilan</string>
+    <string name="export_call_history_summary">Simpan panggilan terbaru ke file cadangan JSON</string>
+    <string name="import_call_history_title">Impor riwayat panggilan</string>
+    <string name="import_call_history_summary">Pulihkan panggilan dari cadangan JSON tanpa membuat kontak</string>
+    <string name="call_history_permission_required">Izin log panggilan diperlukan</string>
+    <string name="call_history_export_complete">Riwayat panggilan diekspor</string>
+    <string name="call_history_export_failed">Tidak dapat mengekspor riwayat panggilan</string>
+    <string name="call_history_import_complete">%1$d panggilan diimpor</string>
+    <string name="call_history_import_failed">Tidak dapat mengimpor riwayat panggilan</string>
+    <string name="compact_floating_bar_title">Menu navigasi mengambang ringkas</string>
+    <string name="compact_floating_bar_summary">Tampilkan hanya ikon di menu navigasi mengambang</string>
+    <string name="hidden_nav_items_title">Sembunyikan ikon menu navigasi</string>
+    <string name="hidden_nav_items_summary">Pilih hingga 2 ikon untuk disembunyikan dari menu navigasi</string>
+    <string name="hidden_nav_items_max_limit_toast">Anda hanya dapat menyembunyikan maksimal 2 ikon</string>
+    <string name="hide_keyboard_on_scroll_title">Sembunyikan keyboard saat menggulir</string>
+    <string name="hide_keyboard_on_scroll_summary">Otomatis sembunyikan keyboard pencarian saat menelusuri hasil</string>
+    <string name="group_contacts_by_name_title">Kelompokkan kontak berdasarkan nama</string>
+    <string name="group_contacts_by_name_summary">Tampilkan kontak dengan nama yang sama bersama semua nomor teleponnya</string>
+</resources>

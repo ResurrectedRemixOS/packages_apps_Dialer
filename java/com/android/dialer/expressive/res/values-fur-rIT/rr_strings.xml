@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="expressive_not_spam">Nol è spam</string>
+    <string name="expressive_custom_response_hint">Messaç</string>
+    <string name="call_statistics_today">Vuê</string>
+    <string name="call_statistics_seven_days">7 dîs</string>
+    <string name="call_statistics_all">Dut</string>
+    <string name="call_statistics_missed">Pierdudis</string>
+    <string name="call_statistics_permission_action">
+      Permet acès
+    </string>
+    <string name="expressive_phone">Telefon</string>
+    <string name="expressive_recents">Resints</string>
+    <string name="expressive_favorites">Preferîts</string>
+    <string name="expressive_contacts">Contats</string>
+    <string name="expressive_voicemail">Segretarie telefoniche</string>
+    <string name="expressive_settings">Impostazions</string>
+    <string name="expressive_keypad">Tastiere</string>
+    <string name="expressive_clear">Nete la ricercje</string>
+    <string name="expressive_retry">Torne prove</string>
+    <string name="expressive_all">Dutis lis clamadis</string>
+    <string name="expressive_missed">Pierdudis</string>
+    <string name="expressive_message">Messaç</string>
+    <string name="expressive_save">Salve</string>
+    <string name="expressive_block_number">Bloche numar</string>
+    <string name="expressive_unblock_number">Sbloche numar</string>
+    <string name="expressive_delete">Elimine</string>
+    <string name="expressive_cancel">Anule</string>
+    <string name="expressive_private_number">Numar privât</string>
+    <string name="expressive_payphone">Cabine telefoniche</string>
+    <string name="expressive_blocked">Blocât</string>
+    <string name="expressive_stop">Ferme</string>
+    <string name="expressive_back">Indaûr</string>
+    <string name="expressive_on_hold">In spiete</string>
+    <string name="expressive_manage_conference">Gjestìs</string>
+    <string name="expressive_end_call">Bute jù la clamade</string>
+    <string name="expressive_incoming_call">Clamade in jentrade</string>
+    <string name="expressive_call_ended">Clamade terminade</string>
+    <string name="expressive_calling">Daûr a clamâ…</string>
+    <string name="expressive_hold">In spiete</string>
+    <string name="expressive_add_call">Zonte clamade</string>
+    <string name="expressive_stop_recording">Ferme di regjistrâ</string>
+    <string name="expressive_merge">Met adun</string>
+    <string name="expressive_note_sent">Note inviade</string>
+    <string name="expressive_decline">Refude</string>
+    <string name="expressive_answer">Rispuint</string>
+    <string name="expressive_video_call">Videoclamade</string>
+    <string name="expressive_copy_number">Copie numar</string>
+    <string name="expressive_edit_contact">Modifiche contat</string>
+    <string name="expressive_work">Lavôr</string>
+    <string name="expressive_speaker">Casse</string>
+    <string name="expressive_earpiece">Telefon</string>
+    <string name="expressive_headset">Scufis cun fîl</string>
+    <string name="expressive_choose_audio">Audio de clamade</string>
+    <string name="expressive_speed_dial_assign">Configure</string>
+</resources>

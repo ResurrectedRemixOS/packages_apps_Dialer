@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Iba pang setting"</string>
+    <string name="call_recording_autostart_title">Awtomatikong simulan ang pag-record ng tawag</string>
+    <string name="call_recording_autostart_mode_title">Mode ng awtomatikong pag-record</string>
+    <string name="call_recording_autostart_mode_summary">%s. Mas inuuna ang mga setting kada contact.</string>
+    <string name="call_recording_autostart_mode_all">Lahat ng tawag</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Mga naka-save na contact</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Mga hindi kilalang numero (hindi naka-save)</string>
+    <string name="disable_proximity_sensor_title">I-disable ang proximity sensor</string>
+    <string name="disable_proximity_sensor_summary">Huwag patayin ang touchscreen at display habang may tawag batay sa proximity sensor</string>
+    <string name="auto_answer_external_audio_title">Awtomatikong sagutin gamit ang external na audio</string>
+    <string name="auto_answer_external_audio_summary">Awtomatikong sagutin ang mga papasok na tawag kapag may nakakonektang Bluetooth, wired, o USB audio</string>
+    <string name="smart_category_title">"Iba pang pagpipilian"</string>
+    <string name="smart_mute_title">Matalinong mute</string>
+    <string name="smart_mute_summary">I-mute ang papasok na tawag sa pamamagitan ng pag-flip ng device</string>
+    <string name="fullscreen_caller_photo_title">Tumatawag sa Buong Screen</string>
+    <string name="fullscreen_caller_photo_summary">Gumamit ng larawan o avatar ng tumatawag na buong screen. I-off para magpakita ng bilog na avatar sa itaas ng pangalan at numero ng tumatawag.</string>
+    <string name="hide_call_status_bar_title">Itago ang status bar sa call screen</string>
+    <string name="hide_call_status_bar_summary">I-off para manatiling nakikita ang status bar habang may tawag</string>
+    <string name="enable_post_call_title">Snackbar pagkatapos ng tawag</string>
+    <string name="enable_post_call_summary">I-enable ang mga notification pagkatapos ng tawag sa ibaba ng screen</string>
+</resources>

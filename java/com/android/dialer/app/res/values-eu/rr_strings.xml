@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Deitzailearen pantailaren estiloa</string>
+    <string name="caller_screen_style_fullscreen">"Pantaila osoa"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS estiloa</string>
+    <string name="rounded_call_screen_controls_title">Dei pantailako kontrol interfazea</string>
+    <string name="rounded_call_screen_controls_summary">Erabili botoi biribilduak eta teklatua edozein deitzailearen pantaila-estilorekin.</string>
+    <string name="caller_name_announcement_title">Deitzailearen izenaren iragarpena</string>
+    <string name="caller_name_announcement_summary">Irakurri ozen sarrerako deitzaileen izenak. Isilik, bibrazioa eta Ez molestatzeko moduak errespetatuko dira.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Erabili gordetako kontaktuaren izena</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Iragarri kontaktuetan gordetako izena sarearen bidez emandako deitzailearen izenaren ordez.</string>
+    <string name="caller_announcement_incoming">%1$s-etik sarrerako deia</string>
+    <string name="caller_announcement_unknown">Deitzaile ezezagunetik sarrerako deia</string>
+    <string name="caller_announcement_private">Deitzaile pribatu baten deia</string>
+    <string name="call_history_backup_title">Deien historiaren babeskopia</string>
+    <string name="call_history_backup_summary">Inportatu edo esportatu deien historiala kontaktuak aldatu gabe</string>
+    <string name="export_call_history_title">Esportatu deien historiala</string>
+    <string name="export_call_history_summary">Gorde azkenengo deiak JSON babeskopia fitxategi batean</string>
+    <string name="import_call_history_title">Inportatu deien historiala</string>
+    <string name="import_call_history_summary">Berreskuratu deiak JSON babeskopia batetik kontakturik sortu gabe</string>
+    <string name="call_history_permission_required">Deien erregistrorako baimena behar da</string>
+    <string name="call_history_export_complete">Deien historiala esportatu da</string>
+    <string name="call_history_export_failed">Ezin izan da deien historiala esportatu</string>
+    <string name="call_history_import_complete">%1$d dei inportatu dira</string>
+    <string name="call_history_import_failed">Ezin izan da deien historiala inportatu</string>
+    <string name="compact_floating_bar_title">Nabigazio-barra flotagarri trinkoa</string>
+    <string name="compact_floating_bar_summary">Erakutsi ikonoak soilik nabigazio-barra flotagarrian</string>
+    <string name="hidden_nav_items_title">Ezkutatu nabigazio-barraren ikonoak</string>
+    <string name="hidden_nav_items_summary">Aukeratu nabigazio-barratik ezkutatzeko 2 ikono gehienez</string>
+    <string name="hidden_nav_items_max_limit_toast">2 ikono gehienez ezkutatu ditzakezu</string>
+    <string name="hide_keyboard_on_scroll_title">Ezkutatu teklatua korritzean</string>
+    <string name="hide_keyboard_on_scroll_summary">Ezkutatu bilaketa-teklatua automatikoki emaitzak arakatzean</string>
+    <string name="group_contacts_by_name_title">Taldekatu kontaktuak izenaren arabera</string>
+    <string name="group_contacts_by_name_summary">Erakutsi izen bera duten kontaktuak, telefono zenbaki guztiekin batera</string>
+</resources>

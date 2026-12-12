@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ಇತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
+    <string name="call_recording_autostart_title">ಕರೆ ರೆಕಾರ್ಡಿಂಗ್ ಸ್ವಯಂ ಪ್ರಾರಂಭ</string>
+    <string name="call_recording_autostart_mode_title">ಸ್ವಯಂ ರೆಕಾರ್ಡಿಂಗ್ ಮೋಡ್</string>
+    <string name="call_recording_autostart_mode_summary">%s. ಪ್ರತಿ-ಸಂಪರ್ಕ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಆದ್ಯತೆ ಇದೆ.</string>
+    <string name="call_recording_autostart_mode_all">ಎಲ್ಲಾ ಕರೆಗಳು</string>
+    <string name="call_recording_autostart_mode_saved_contacts">ಉಳಿಸಿದ ಸಂಪರ್ಕಗಳು</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">ಅಪರಿಚಿತ ಸಂಖ್ಯೆಗಳು (ಉಳಿಸಿಲ್ಲ)</string>
+    <string name="disable_proximity_sensor_title">ಸಾಮೀಪ್ಯ ಸಂವೇದಕ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="disable_proximity_sensor_summary">ಸಾಮೀಪ್ಯ ಸಂವೇದಕದ ಆಧಾರದ ಮೇಲೆ ಕರೆಯಲ್ಲಿ ಟಚ್‌ಸ್ಕ್ರೀನ್ ಮತ್ತು ಡಿಸ್‌ಪ್ಲೇ ಆಫ್ ಮಾಡಬೇಡಿ</string>
+    <string name="auto_answer_external_audio_title">ಬಾಹ್ಯ ಆಡಿಯೊದಲ್ಲಿ ಸ್ವಯಂ ಉತ್ತರ</string>
+    <string name="auto_answer_external_audio_summary">ಬ್ಲೂಟೂತ್, ವೈರ್ಡ್ ಅಥವಾ USB ಆಡಿಯೊ ಸಂಪರ್ಕಗೊಂಡಾಗ ಒಳಬರುವ ಕರೆಗಳಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉತ್ತರಿಸಿ</string>
+    <string name="smart_category_title">"ಇತರ ಆಯ್ಕೆಗಳು"</string>
+    <string name="smart_mute_title">ಸ್ಮಾರ್ಟ್ ಮ್ಯೂಟ್</string>
+    <string name="smart_mute_summary">ಸಾಧನವನ್ನು ತಿರುಗಿಸುವ ಮೂಲಕ ಒಳಬರುವ ಕರೆಯನ್ನು ಮ್ಯೂಟ್ ಮಾಡಿ</string>
+    <string name="fullscreen_caller_photo_title">ಪೂರ್ಣ ಪರದೆ ಕರೆ ಮಾಡುವವರು</string>
+    <string name="fullscreen_caller_photo_summary">ಪೂರ್ಣ ಪರದೆಯ ಕರೆ ಮಾಡುವವರ ಫೋಟೋ ಅಥವಾ ಅವತಾರ್ ಬಳಸಿ. ಆಫ್ ಮಾಡಿದರೆ ಕರೆ ಮಾಡುವವರ ಹೆಸರು ಮತ್ತು ಸಂಖ್ಯೆಯ ಮೇಲೆ ದುಂಡಗಿನ ಅವತಾರ್ ತೋರಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="hide_call_status_bar_title">ಕರೆ ಪರದೆಯಲ್ಲಿ ಸ್ಥಿತಿ ಪಟ್ಟಿ ಮರೆಮಾಡಿ</string>
+    <string name="hide_call_status_bar_summary">ಕರೆಗಳ ಸಮಯದಲ್ಲಿ ಸ್ಥಿತಿ ಪಟ್ಟಿ ಗೋಚರಿಸಲು ಆಫ್ ಮಾಡಿ</string>
+    <string name="enable_post_call_title">ಕರೆ ನಂತರದ ಸ್ನ್ಯಾಕ್‌ಬಾರ್</string>
+    <string name="enable_post_call_summary">ಪರದೆಯ ಕೆಳಭಾಗದಲ್ಲಿ ಕರೆ ನಂತರದ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+</resources>

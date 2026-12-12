@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Stil zaslona pozivatelja</string>
+    <string name="caller_screen_style_fullscreen">"Puni zaslon"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS stil</string>
+    <string name="rounded_call_screen_controls_title">Upravljanje zaslonom poziva</string>
+    <string name="rounded_call_screen_controls_summary">Koristite zaobljene kontrole i tipkovnicu uz bilo koji stil zaslona pozivatelja.</string>
+    <string name="caller_name_announcement_title">Najava imena pozivatelja</string>
+    <string name="caller_name_announcement_summary">Naglas izgovara imena dolaznih pozivatelja. Poštuju se načini Nečujno, Vibracija i Ne uznemiravaj.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Koristi spremljeno ime kontakta</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Najavi ime spremljeno u Kontaktima umjesto imena koje šalje mreža.</string>
+    <string name="caller_announcement_incoming">Dolazni poziv od %1$s</string>
+    <string name="caller_announcement_unknown">Dolazni poziv od nepoznatog pozivatelja</string>
+    <string name="caller_announcement_private">Dolazni poziv od privatnog pozivatelja</string>
+    <string name="call_history_backup_title">Sigurnosna kopija povijesti poziva</string>
+    <string name="call_history_backup_summary">Uvezi ili izvezi povijest poziva bez mijenjanja kontakata</string>
+    <string name="export_call_history_title">Izvezi povijest poziva</string>
+    <string name="export_call_history_summary">Spremi nedavne pozive u JSON datoteku sigurnosne kopije</string>
+    <string name="import_call_history_title">Uvezi povijest poziva</string>
+    <string name="import_call_history_summary">Vrati pozive iz JSON sigurnosne kopije bez stvaranja kontakata</string>
+    <string name="call_history_permission_required">Potrebno je dopuštenje za dnevnik poziva</string>
+    <string name="call_history_export_complete">Povijest poziva je izvezena</string>
+    <string name="call_history_export_failed">Povijest poziva nije mogla biti izvezena</string>
+    <string name="call_history_import_complete">Uvezeno poziva: %1$d</string>
+    <string name="call_history_import_failed">Povijest poziva nije mogla biti uvezena</string>
+    <string name="compact_floating_bar_title">Kompaktna plutajuća navigacijska traka</string>
+    <string name="compact_floating_bar_summary">Prikaži samo ikone u plutajućoj navigacijskoj traci</string>
+    <string name="hidden_nav_items_title">Sakrij ikone navigacijske trake</string>
+    <string name="hidden_nav_items_summary">Odaberite do 2 ikone za skrivanje iz navigacijske trake</string>
+    <string name="hidden_nav_items_max_limit_toast">Možete sakriti najviše 2 ikone</string>
+    <string name="hide_keyboard_on_scroll_title">Sakrij tipkovnicu pri pomicanju</string>
+    <string name="hide_keyboard_on_scroll_summary">Automatski sakrij tipkovnicu za pretraživanje dok pregledavate rezultate</string>
+    <string name="group_contacts_by_name_title">Grupiraj kontakte prema imenu</string>
+    <string name="group_contacts_by_name_summary">Prikaži kontakte s istim imenom zajedno sa svim njihovim telefonskim brojevima</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_answer">Tiririt</string>
+    <string name="voip_decline">Agwi</string>
+    <string name="voip_hang_up">Fak asiwel</string>
+    <string name="voip_call_ended">Asiwel yekfa</string>
+    <string name="voip_start_recording">Sekles asiwel</string>
+    <string name="voip_stop_recording">Seḥbes asekles</string>
+</resources>

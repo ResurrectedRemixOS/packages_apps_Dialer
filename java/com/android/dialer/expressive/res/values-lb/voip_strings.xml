@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voip_decline">Refuséieren</string>
+    <string name="voip_call_ended">Uruff ofgeschloss</string>
+    <string name="voip_stop_recording">Opnam stoppen</string>
+</resources>

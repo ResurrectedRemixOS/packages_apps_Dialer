@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="expressive_not_spam">Спам түгел</string>
+    <string name="expressive_custom_response_hint">Язу</string>
+    <string name="call_statistics_today">Бүген</string>
+    <string name="call_statistics_missed">Алынмаганнар</string>
+    <string name="expressive_phone">Телефон</string>
+    <string name="expressive_recents">Соңгылары</string>
+    <string name="expressive_contacts">Контактлар</string>
+    <string name="expressive_voicemail">Тавыш почтасы</string>
+    <string name="expressive_settings">Көйләүләр</string>
+    <string name="expressive_clear">Эзләүне чистарту</string>
+    <string name="expressive_retry">Кабатлау</string>
+    <string name="expressive_continue">Дәвам итү</string>
+    <string name="expressive_missed">Алынмаганнар</string>
+    <string name="expressive_message">Язу</string>
+    <string name="expressive_save">Саклау</string>
+    <string name="expressive_block_number">Номерны блоклау</string>
+    <string name="expressive_unblock_number">Номерны блоктан алу</string>
+    <string name="expressive_cancel">Баш тарту</string>
+    <string name="expressive_incoming_call">Керүче шалтырату</string>
+    <string name="expressive_decline">Кире кагу</string>
+    <string name="expressive_copy_number">Номерны күчереп алу</string>
+    <string name="expressive_edit_contact">Контактны үзгәртү</string>
+    <string name="expressive_speaker">Динамик</string>
+    <string name="expressive_earpiece">Телефон</string>
+</resources>

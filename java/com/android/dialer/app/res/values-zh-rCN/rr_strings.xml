@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">来电界面样式</string>
+    <string name="caller_screen_style_fullscreen">"全屏"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS 风格</string>
+    <string name="rounded_call_screen_controls_title">来电界面控件样式</string>
+    <string name="rounded_call_screen_controls_summary">无论选择哪种来电界面样式，均使用圆角控件和拨号键盘。</string>
+    <string name="caller_name_announcement_title">来电者姓名播报</string>
+    <string name="caller_name_announcement_summary">朗读来电者姓名。静音、振动和勿扰模式下会遵从相应设置。</string>
+    <string name="caller_name_announcement_use_contact_name_title">使用已保存的联系人姓名</string>
+    <string name="caller_name_announcement_use_contact_name_summary">播报通讯录中保存的姓名，而不是网络提供的来电者名称。</string>
+    <string name="caller_announcement_incoming">来自 %1$s 的来电</string>
+    <string name="caller_announcement_unknown">来自未知来电者的来电</string>
+    <string name="caller_announcement_private">来自隐藏号码的来电</string>
+    <string name="call_history_backup_title">通话记录备份</string>
+    <string name="call_history_backup_summary">导入或导出通话记录，不会更改联系人</string>
+    <string name="export_call_history_title">导出通话记录</string>
+    <string name="export_call_history_summary">将最近的通话保存为 JSON 备份文件</string>
+    <string name="import_call_history_title">导入通话记录</string>
+    <string name="import_call_history_summary">从 JSON 备份恢复通话记录，不会创建联系人</string>
+    <string name="call_history_permission_required">需要通话记录权限</string>
+    <string name="call_history_export_complete">通话记录已导出</string>
+    <string name="call_history_export_failed">无法导出通话记录</string>
+    <string name="call_history_import_complete">已导入 %1$d 条通话记录</string>
+    <string name="call_history_import_failed">无法导入通话记录</string>
+    <string name="compact_floating_bar_title">紧凑型悬浮导航栏</string>
+    <string name="compact_floating_bar_summary">悬浮导航栏中仅显示图标</string>
+    <string name="hidden_nav_items_title">隐藏导航栏图标</string>
+    <string name="hidden_nav_items_summary">最多选择 2 个图标从导航栏中隐藏</string>
+    <string name="hidden_nav_items_max_limit_toast">最多只能隐藏 2 个图标</string>
+    <string name="hide_keyboard_on_scroll_title">滚动时隐藏键盘</string>
+    <string name="hide_keyboard_on_scroll_summary">浏览结果时自动隐藏搜索键盘</string>
+    <string name="group_contacts_by_name_title">按名称分组联系人</string>
+    <string name="group_contacts_by_name_summary">将同名联系人及其全部电话号码显示在一起</string>
+</resources>

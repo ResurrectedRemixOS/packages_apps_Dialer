@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 secunde (implicit)</item>
+        <item>"15 secunde"</item>
+        <item>20 de secunde</item>
+        <item>"30 de secunde"</item>
+        <item>45 de secunde</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 de secunde"</item>
+        <item>60 de secunde (implicit)</item>
+        <item>90 de secunde</item>
+        <item>120 de secunde</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Toate apelurile sosite</item>
+        <item>Doar persoanele salvate în agendă</item>
+        <item>Doar numerele necunoscute</item>
+    </string-array>
+    <string name="local_voicemail_title">Mesagerie vocală locală</string>
+    <string name="local_voicemail_summary">Răspunde la apelurile sosite local, pe dispozitiv, fără serviciile operatorului</string>
+    <string name="local_voicemail_enable_title">Activează mesageria vocală pe dispozitiv</string>
+    <string name="local_voicemail_enable_summary">Răspunde automat la apelurile sosite după o întârziere și înregistrează mesajele apelanților direct în stocare</string>
+    <string name="local_voicemail_ring_delay_title">Întârziere de sonerie înainte de răspuns</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Alege o întârziere mai scurtă decât limita de timp a operatorului pentru apelurile fără răspuns.</string>
+    <string name="local_voicemail_save_pending">Mesajul vocal nu a putut fi adăugat în căsuța de intrare. Înregistrarea este păstrată pentru o nouă încercare.</string>
+    <string name="local_voicemail_max_duration_title">Durata maximă a înregistrării</string>
+    <string name="local_voicemail_filter_title">Răspunde apelurilor de la</string>
+    <string name="local_voicemail_greeting_title">Mesaj mesagerie vocală</string>
+    <string name="local_voicemail_greeting_summary">Redă apelanților mesajul de întâmpinare</string>
+    <string name="local_voicemail_greeting_play">Previzualizează mesajul implicit</string>
+    <string name="local_voicemail_greeting_record">Înregistrează un mesaj personalizat</string>
+    <string name="local_voicemail_greeting_reset">Revino la mesajul implicit</string>
+    <string name="local_voicemail_greeting_recorded_toast">Mesajul personalizat a fost salvat</string>
+    <string name="local_voicemail_send_to_voicemail">"Trimite către mesageria vocală"</string>
+    <string name="local_voicemail_recording_notification_title">Se înregistrează mesajul vocal local</string>
+    <string name="local_voicemail_recording_notification_text">Apelantul lasă un mesaj</string>
+    <string name="local_voicemail_notification_channel_name">Mesagerie vocală locală</string>
+    <string name="local_voicemail_pick_up">Răspunde</string>
+    <string name="local_voicemail_ending_call">Se încheie apelul de mesagerie vocală</string>
+    <string name="local_voicemail_playing_greeting">Se redă mesajul de întâmpinare al mesageriei vocale</string>
+    <string name="local_voicemail_failed">Mesageria vocală locală nu a putut accesa sunetul apelului</string>
+    <string name="local_voicemail_unsupported">Mesageria vocală locală necesită sunet de apel mobil compatibil și permisiunea de microfon. Deblochează telefonul pentru a o configura.</string>
+    <string name="local_voicemail_greeting_recording">Se înregistrează mesajul de întâmpinare…</string>
+    <string name="local_voicemail_greeting_recording_body">Rostește mesajul de întâmpinare, apoi salvează-l. Înregistrarea se oprește după 30 de secunde. Un semnal sonor este adăugat pentru apelanți.</string>
+    <string name="local_voicemail_greeting_record_failed">Mesajul de întâmpinare nu a putut fi înregistrat</string>
+    <string name="local_voicemail_greeting_save">Salvează mesajul de întâmpinare</string>
+    <string name="local_voicemail_greeting_reset_done">Mesajul implicit a fost restabilit</string>
+</resources>

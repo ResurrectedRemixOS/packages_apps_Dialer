@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">Andre innstillingar</string>
+    <string name="call_recording_autostart_mode_all">Alle samtalar</string>
+    <string name="smart_category_title">Andre val</string>
+</resources>

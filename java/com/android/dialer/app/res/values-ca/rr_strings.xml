@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Estil de la pantalla de trucada</string>
+    <string name="caller_screen_style_fullscreen">"Pantalla completa"</string>
+    <string name="caller_screen_style_cookie">Galeta</string>
+    <string name="caller_screen_style_hyperos">Estil HyperOS</string>
+    <string name="rounded_call_screen_controls_title">Interfície de controls de la pantalla de trucada</string>
+    <string name="rounded_call_screen_controls_summary">Utilitza controls i teclat arrodonits amb qualsevol estil de pantalla de trucada.</string>
+    <string name="caller_name_announcement_title">Anunci del nom de qui truca</string>
+    <string name="caller_name_announcement_summary">Anuncia en veu alta el nom dels trucants entrants. Es respecten els modes silenci, vibració i No molestis.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Usa el nom del contacte desat</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Anuncia el nom desat a Contactes en lloc del nom que proporciona la xarxa.</string>
+    <string name="caller_announcement_incoming">Trucada entrant de %1$s</string>
+    <string name="caller_announcement_unknown">Trucada entrant d\'un trucant desconegut</string>
+    <string name="caller_announcement_private">Trucada entrant d\'un número privat</string>
+    <string name="call_history_backup_title">Còpia de seguretat de l\'historial de trucades</string>
+    <string name="call_history_backup_summary">Importa o exporta l\'historial de trucades sense modificar els contactes</string>
+    <string name="export_call_history_title">Exporta l\'historial de trucades</string>
+    <string name="export_call_history_summary">Desa les teves trucades recents en un fitxer de còpia de seguretat JSON</string>
+    <string name="import_call_history_title">Importa l\'historial de trucades</string>
+    <string name="import_call_history_summary">Restaura les trucades des d\'una còpia de seguretat JSON sense crear contactes</string>
+    <string name="call_history_permission_required">Cal el permís del registre de trucades</string>
+    <string name="call_history_export_complete">Historial de trucades exportat</string>
+    <string name="call_history_export_failed">No s\'ha pogut exportar l\'historial de trucades</string>
+    <string name="call_history_import_complete">S\'han importat %1$d trucada(es)</string>
+    <string name="call_history_import_failed">No s\'ha pogut importar l\'historial de trucades</string>
+    <string name="compact_floating_bar_title">Barra de navegació flotant compacta</string>
+    <string name="compact_floating_bar_summary">Mostra només les icones a la barra de navegació flotant</string>
+    <string name="hidden_nav_items_title">Amaga les icones de la barra de navegació</string>
+    <string name="hidden_nav_items_summary">Tria fins a 2 icones per amagar de la barra de navegació</string>
+    <string name="hidden_nav_items_max_limit_toast">Pots amagar com a màxim 2 icones</string>
+    <string name="hide_keyboard_on_scroll_title">Amaga el teclat en desplaçar-te</string>
+    <string name="hide_keyboard_on_scroll_summary">Amaga automàticament el teclat de cerca en navegar pels resultats</string>
+    <string name="group_contacts_by_name_title">Agrupa els contactes pel nom</string>
+    <string name="group_contacts_by_name_summary">Mostra els contactes amb el mateix nom junts amb tots els seus números de telèfon</string>
+</resources>

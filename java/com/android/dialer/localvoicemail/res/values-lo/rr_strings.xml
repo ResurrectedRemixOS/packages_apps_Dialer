@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 ວິນາທີ (ຄ່າເລີ່ມຕົ້ນ)</item>
+        <item>"15 ວິນາທີ"</item>
+        <item>20 ວິນາທີ</item>
+        <item>"30 ວິນາທີ"</item>
+        <item>45 ວິນາທີ</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 ວິນາທີ"</item>
+        <item>60 ວິນາທີ (ຄ່າເລີ່ມຕົ້ນ)</item>
+        <item>90 ວິນາທີ</item>
+        <item>120 ວິນາທີ</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>ທຸກສາຍໂທເຂົ້າ</item>
+        <item>ສະເພາະລາຍຊື່ທີ່ບັນທຶກໄວ້ເທົ່ານັ້ນ</item>
+        <item>ສະເພາະເບີທີ່ບໍ່ຮູ້ຈັກເທົ່ານັ້ນ</item>
+    </string-array>
+    <string name="local_voicemail_title">ຂໍ້ຄວາມສຽງໃນເຄື່ອງ</string>
+    <string name="local_voicemail_summary">ຮັບສາຍເຂົ້າໃນອຸປະກອນໂດຍບໍ່ຕ້ອງໃຊ້ບໍລິການຜູ້ໃຫ້ບໍລິການ</string>
+    <string name="local_voicemail_enable_title">ເປີດໃຊ້ຂໍ້ຄວາມສຽງໃນອຸປະກອນ</string>
+    <string name="local_voicemail_enable_summary">ຮັບສາຍເຂົ້າອັດຕະໂນມັດຫຼັງຈາກໜ່ວງເວລາ ແລະ ບັນທຶກຂໍ້ຄວາມຂອງຜູ້ໂທລົງບ່ອນເກັບຂໍ້ມູນໂດຍກົງ</string>
+    <string name="local_voicemail_ring_delay_title">ໜ່ວງເວລາກ່ອນຮັບສາຍ</string>
+    <string name="local_voicemail_ring_delay_summary">%s. ເລືອກໜ່ວງເວລາທີ່ສັ້ນກວ່າເວລາໝົດອາຍຸສາຍທີ່ບໍ່ໄດ້ຮັບຂອງຜູ້ໃຫ້ບໍລິການ.</string>
+    <string name="local_voicemail_save_pending">ບໍ່ສາມາດເພີ່ມຂໍ້ຄວາມສຽງເຂົ້າກ່ອງຂໍ້ຄວາມໄດ້. ເກັບການບັນທຶກໄວ້ເພື່ອລອງໃໝ່.</string>
+    <string name="local_voicemail_max_duration_title">ໄລຍະເວລາບັນທຶກສູງສຸດ</string>
+    <string name="local_voicemail_filter_title">ຕອບສະໜອງສາຍໂທຈາກ</string>
+    <string name="local_voicemail_greeting_title">ຄຳທັກທາຍຂໍ້ຄວາມສຽງ</string>
+    <string name="local_voicemail_greeting_summary">ຫຼິ້ນຂໍ້ຄວາມທັກທາຍໃຫ້ຜູ້ໂທ</string>
+    <string name="local_voicemail_greeting_play">ທົດລອງຟັງຂໍ້ຄວາມທັກທາຍເລີ່ມຕົ້ນ</string>
+    <string name="local_voicemail_greeting_record">ບັນທຶກຂໍ້ຄວາມທັກທາຍກຳນົດເອງ</string>
+    <string name="local_voicemail_greeting_reset">ຣີເຊັດເປັນຂໍ້ຄວາມທັກທາຍເລີ່ມຕົ້ນ</string>
+    <string name="local_voicemail_greeting_recorded_toast">ບັນທຶກຂໍ້ຄວາມທັກທາຍກຳນົດເອງແລ້ວ</string>
+    <string name="local_voicemail_send_to_voicemail">"ສົ່ງໄປຫາຂໍ້ຄວາມສຽງ"</string>
+    <string name="local_voicemail_recording_notification_title">ກຳລັງບັນທຶກຂໍ້ຄວາມສຽງໃນເຄື່ອງ</string>
+    <string name="local_voicemail_recording_notification_text">ຜູ້ໂທກຳລັງຝາກຂໍ້ຄວາມ</string>
+    <string name="local_voicemail_notification_channel_name">ຂໍ້ຄວາມສຽງໃນເຄື່ອງ</string>
+    <string name="local_voicemail_pick_up">ຮັບສາຍ</string>
+    <string name="local_voicemail_ending_call">ກຳລັງວາງສາຍຂໍ້ຄວາມສຽງ</string>
+    <string name="local_voicemail_playing_greeting">ກຳລັງຫຼິ້ນຂໍ້ຄວາມທັກທາຍ</string>
+    <string name="local_voicemail_failed">ຂໍ້ຄວາມສຽງໃນເຄື່ອງບໍ່ສາມາດເຂົ້າເຖິງສຽງສາຍໂທໄດ້</string>
+    <string name="local_voicemail_unsupported">ການໂທດ້ວຍສຽງຂໍ້ຄວາມໃນເຄື່ອງຕ້ອງໃຊ້ສຽງການໂທມືຖືທີ່ຮອງຮັບ ແລະ ສິດເຂົ້າເຖິງໄມໂຄຣໂຟນ. ປົດລັອກໂທລະສັບເພື່ອຕັ້ງຄ່າ.</string>
+    <string name="local_voicemail_greeting_recording">ກຳລັງບັນທຶກຂໍ້ຄວາມທັກທາຍ…</string>
+    <string name="local_voicemail_greeting_recording_body">ເວົ້າຂໍ້ຄວາມທັກທາຍຂອງທ່ານ ແລ້ວບັນທຶກ. ການບັນທຶກຈະຢຸດຫຼັງ 30 ວິນາທີ. ຈະມີສຽງບີບເພີ່ມໃຫ້ຜູ້ໂທ.</string>
+    <string name="local_voicemail_greeting_record_failed">ບໍ່ສາມາດບັນທຶກຂໍ້ຄວາມທັກທາຍໄດ້</string>
+    <string name="local_voicemail_greeting_save">ບັນທຶກຂໍ້ຄວາມທັກທາຍ</string>
+    <string name="local_voicemail_greeting_reset_done">ຟື້ນຟູຂໍ້ຄວາມທັກທາຍເລີ່ມຕົ້ນແລ້ວ</string>
+</resources>

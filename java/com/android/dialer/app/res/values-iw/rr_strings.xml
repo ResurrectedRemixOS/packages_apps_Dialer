@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">סגנון מסך מתקשר</string>
+    <string name="caller_screen_style_fullscreen">"מסך מלא"</string>
+    <string name="caller_screen_style_cookie">עוגייה</string>
+    <string name="caller_screen_style_hyperos">סגנון HyperOS</string>
+    <string name="rounded_call_screen_controls_title">ממשק בקרת מסך שיחה</string>
+    <string name="rounded_call_screen_controls_summary">השתמש בבקרים מעוגלים ובמקלדת עם כל סגנון מסך מתקשר.</string>
+    <string name="caller_name_announcement_title">הכרזה על שם המתקשר</string>
+    <string name="caller_name_announcement_summary">הכרז בקול על שמות של מתקשרים נכנסים. מצבי שקט, רטט ונא לא להפריע נשמרים.</string>
+    <string name="caller_name_announcement_use_contact_name_title">השתמש בשם איש הקשר השמור</string>
+    <string name="caller_name_announcement_use_contact_name_summary">הכרז את השם השמור באנשי הקשר במקום השם שנשלח מהרשת.</string>
+    <string name="caller_announcement_incoming">שיחה נכנסת מ-%1$s</string>
+    <string name="caller_announcement_unknown">שיחה נכנסת ממתקשר לא מזוהה</string>
+    <string name="caller_announcement_private">שיחה נכנסת ממתקשר פרטי</string>
+    <string name="call_history_backup_title">גיבוי היסטוריית שיחות</string>
+    <string name="call_history_backup_summary">ייבוא או ייצוא של היסטוריית שיחות בלי לשנות אנשי קשר</string>
+    <string name="export_call_history_title">ייצוא היסטוריית שיחות</string>
+    <string name="export_call_history_summary">שמור את השיחות האחרונות שלך לקובץ גיבוי JSON</string>
+    <string name="import_call_history_title">ייבוא היסטוריית שיחות</string>
+    <string name="import_call_history_summary">שחזר שיחות מקובץ גיבוי JSON בלי ליצור אנשי קשר</string>
+    <string name="call_history_permission_required">נדרשת הרשאה ליומן השיחות</string>
+    <string name="call_history_export_complete">היסטוריית השיחות יוצאה</string>
+    <string name="call_history_export_failed">לא ניתן לייצא את היסטוריית השיחות</string>
+    <string name="call_history_import_complete">יובאו %1$d שיחות</string>
+    <string name="call_history_import_failed">לא ניתן לייבא את היסטוריית השיחות</string>
+    <string name="compact_floating_bar_title">שורת ניווט צפה וקומפקטית</string>
+    <string name="compact_floating_bar_summary">הצג רק סמלים בשורת הניווט הצפה</string>
+    <string name="hidden_nav_items_title">הסתר סמלים בסרגל הניווט</string>
+    <string name="hidden_nav_items_summary">בחר עד 2 סמלים להסתרה מסרגל הניווט</string>
+    <string name="hidden_nav_items_max_limit_toast">ניתן להסתיר לכל היותר 2 סמלים</string>
+    <string name="hide_keyboard_on_scroll_title">הסתר מקלדת בגלילה</string>
+    <string name="hide_keyboard_on_scroll_summary">הסתר אוטומטית את מקלדת החיפוש בעת עיון בתוצאות</string>
+    <string name="group_contacts_by_name_title">קבץ אנשי קשר לפי שם</string>
+    <string name="group_contacts_by_name_summary">הצג אנשי קשר בעלי אותו שם יחד עם כל מספרי הטלפון שלהם</string>
+</resources>

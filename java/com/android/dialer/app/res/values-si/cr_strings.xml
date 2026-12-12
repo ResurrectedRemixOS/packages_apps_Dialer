@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"වෙනත් සැකසීම්"</string>
+    <string name="call_recording_autostart_title">ස්වයංක්‍රීයව ඇමතුම් පටිගත කිරීම ආරම්භ කරන්න</string>
+    <string name="call_recording_autostart_mode_title">ස්වයං පටිගත කිරීමේ මාදිලිය</string>
+    <string name="call_recording_autostart_mode_summary">%s. සම්බන්ධතාව අනුව සැකසීම් ප්‍රමුඛතාව ගනී.</string>
+    <string name="call_recording_autostart_mode_all">සියලු ඇමතුම්</string>
+    <string name="call_recording_autostart_mode_saved_contacts">සුරැකි සම්බන්ධතා</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">නොදන්නා අංක (සුරැකී නැත)</string>
+    <string name="disable_proximity_sensor_title">ආසන්නතා සංවේදකය අක්‍රිය කරන්න</string>
+    <string name="disable_proximity_sensor_summary">ඇමතුමකදී ආසන්නතා සංවේදකය මත පදනම්ව ස්පර්ශ තිරය සහ සංදර්ශකය නොනිවා තබන්න</string>
+    <string name="auto_answer_external_audio_title">බාහිර ශ්‍රව්‍ය මත ස්වයං-පිළිගැනීම</string>
+    <string name="auto_answer_external_audio_summary">Bluetooth, රැහැන් සහිත, හෝ USB ශ්‍රව්‍ය සම්බන්ධ වූ විට ඇතුළත් ඇමතුම් ස්වයංක්‍රීයව පිළිගන්න</string>
+    <string name="smart_category_title">"වෙනත් විකල්ප"</string>
+    <string name="smart_mute_title">ස්මාර්ට් නිශ්ශබ්ද කිරීම</string>
+    <string name="smart_mute_summary">උපාංගය පෙරළීමෙන් ඇතුළත් ඇමතුම නිශ්ශබ්ද කරන්න</string>
+    <string name="fullscreen_caller_photo_title">පූර්ණ තිර ඇමතුම්කරු</string>
+    <string name="fullscreen_caller_photo_summary">ඇමතුම්කරුගේ සම්පූර්ණ තිර ඡායාරූපයක් හෝ අවතාරයක් භාවිතා කරන්න. ඇමතුම්කරුගේ නම සහ අංකය ඉහළින් වටකුරු අවතාරයක් පෙන්වීමට අක්‍රිය කරන්න.</string>
+    <string name="hide_call_status_bar_title">ඇමතුම් තිරයේ තත්ත්ව තීරුව සඟවන්න</string>
+    <string name="hide_call_status_bar_summary">ඇමතුම් අතරතුර තත්ත්ව තීරුව දෘශ්‍යමානව තබා ගැනීමට අක්‍රිය කරන්න</string>
+    <string name="enable_post_call_title">ඇමතුමෙන් පසු දැනුම්දීම් තීරුව</string>
+    <string name="enable_post_call_summary">තිරයේ පහළ කොටසේ ඇමතුමෙන් පසු දැනුම්දීම් සක්‍රිය කරන්න</string>
+</resources>

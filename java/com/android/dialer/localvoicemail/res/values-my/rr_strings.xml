@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>၁၀ စက္ကန့် (မူလ)</item>
+        <item>"၁၅ စက္ကန့်"</item>
+        <item>၂၀ စက္ကန့်</item>
+        <item>"စက္ကန့် ၃၀"</item>
+        <item>၄၅ စက္ကန့်</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"စက္ကန့် ၃၀"</item>
+        <item>၆၀ စက္ကန့် (မူလ)</item>
+        <item>၉၀ စက္ကန့်</item>
+        <item>၁၂၀ စက္ကန့်</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>ဝင်လာသော ခေါ်ဆိုမှုအားလုံး</item>
+        <item>သိမ်းထားသော အဆက်အသွယ်များသာ</item>
+        <item>မသိသော နံပါတ်များသာ</item>
+    </string-array>
+    <string name="local_voicemail_title">ဒေသတွင်း အသံမေးလ်</string>
+    <string name="local_voicemail_summary">ဝန်ဆောင်မှုဝင်ရောက်ခြင်းမရှိဘဲ သင့်စက်ပေါ်တွင် ဝင်လာသောခေါ်ဆိုမှုများကို ဒေသတွင်း ဖြေဆိုပါ</string>
+    <string name="local_voicemail_enable_title">စက်ပေါ်ရှိ အသံမေးလ်ကို ဖွင့်ရန်</string>
+    <string name="local_voicemail_enable_summary">ခဏနောက်ကျမှ ဝင်လာသောခေါ်ဆိုမှုများကို အလိုအလျောက်ဖြေပြီး ခေါ်ဆိုသူ၏ မက်ဆေ့ချ်ကို သိုလှောင်မှုသို့ တိုက်ရိုက်မှတ်တမ်းတင်ပါ</string>
+    <string name="local_voicemail_ring_delay_title">မဖြေမီ ခေါ်ဆိုမှု နှောင့်နှေးချိန်</string>
+    <string name="local_voicemail_ring_delay_summary">%s။ သင့်ဝန်ဆောင်မှုပေးသူ၏ ဖြေမရသော ခေါ်ဆိုမှု အချိန်ကန့်သတ်ချက်ထက် တိုသော နှောင့်နှေးချိန်ကို ရွေးပါ။</string>
+    <string name="local_voicemail_save_pending">အသံမေးလ်ကို သင့် inbox သို့ ထည့်၍မရပါ။ ပြန်ကြိုးစားရန် အသံဖိုင်ကို သိမ်းထားပါသည်။</string>
+    <string name="local_voicemail_max_duration_title">အများဆုံး အသံဖမ်းချိန်</string>
+    <string name="local_voicemail_filter_title">ဤသူများထံမှ ခေါ်ဆိုမှုများကို ဖြေရန်</string>
+    <string name="local_voicemail_greeting_title">အသံမေးလ် နှုတ်ခွန်းဆက်သမှု</string>
+    <string name="local_voicemail_greeting_summary">ခေါ်ဆိုသူများထံ နှုတ်ဆက်စာသားကို ဖွင့်ပြရန်</string>
+    <string name="local_voicemail_greeting_play">မူလနှုတ်ဆက်စာသားကို နားထောင်ရန်</string>
+    <string name="local_voicemail_greeting_record">စိတ်ကြိုက် နှုတ်ဆက်စာသားကို အသံဖမ်းရန်</string>
+    <string name="local_voicemail_greeting_reset">မူလနှုတ်ဆက်စာသားသို့ ပြန်သတ်မှတ်ရန်</string>
+    <string name="local_voicemail_greeting_recorded_toast">စိတ်ကြိုက် နှုတ်ဆက်စာသားကို သိမ်းပြီးပါပြီ</string>
+    <string name="local_voicemail_send_to_voicemail">"အသံမေးလ်သို့ ပို့ရန်"</string>
+    <string name="local_voicemail_recording_notification_title">ဒေသတွင်း အသံမေးလ် မှတ်တမ်းတင်နေသည်</string>
+    <string name="local_voicemail_recording_notification_text">ခေါ်ဆိုသူက မက်ဆေ့ချ် ထားခဲ့နေသည်</string>
+    <string name="local_voicemail_notification_channel_name">ဒေသတွင်း အသံမေးလ်</string>
+    <string name="local_voicemail_pick_up">ကောက်ယူရန်</string>
+    <string name="local_voicemail_ending_call">အသံမေးလ် ခေါ်ဆိုမှုကို အဆုံးသတ်နေသည်</string>
+    <string name="local_voicemail_playing_greeting">အသံမေးလ် နှုတ်ဆက်စာသားကို ဖွင့်နေသည်</string>
+    <string name="local_voicemail_failed">ဒေသတွင်း အသံမေးလ်သည် ခေါ်ဆိုမှုအသံကို ဝင်ရောက်၍ မရပါ</string>
+    <string name="local_voicemail_unsupported">ဒေသတွင်း အသံမေးလ်အတွက် ထောက်ပံ့သော ဆဲလ်လူလင်ခေါ်ဆိုမှုအသံနှင့် မိုက်ခရိုဖုန်းခွင့်ပြုချက် လိုအပ်ပါသည်။ ပြင်ဆင်ရန် သင့်ဖုန်းကို လော့ခ်ဖွင့်ပါ။</string>
+    <string name="local_voicemail_greeting_recording">နှုတ်ဆက်စာသား မှတ်တမ်းတင်နေသည်…</string>
+    <string name="local_voicemail_greeting_recording_body">နှုတ်ဆက်စာသားကို ပြောပြီး သိမ်းပါ။ စက္ကန့် ၃၀ ပြည့်လျှင် မှတ်တမ်းရပ်မည်။ ခေါ်ဆိုသူများအတွက် အသံချက်တစ်ခု ထည့်ပေးပါမည်။</string>
+    <string name="local_voicemail_greeting_record_failed">နှုတ်ဆက်စာသားကို မှတ်တမ်းတင်၍ မရပါ</string>
+    <string name="local_voicemail_greeting_save">နှုတ်ဆက်စာသားကို သိမ်းရန်</string>
+    <string name="local_voicemail_greeting_reset_done">မူလနှုတ်ဆက်စာသားကို ပြန်ထားပြီးပါပြီ</string>
+</resources>

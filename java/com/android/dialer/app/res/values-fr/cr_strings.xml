@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Autres paramètres"</string>
+    <string name="call_recording_autostart_title">Démarrage automatique de l\'enregistrement des appels</string>
+    <string name="call_recording_autostart_mode_title">Mode d\'enregistrement automatique</string>
+    <string name="call_recording_autostart_mode_summary">%s. Les paramètres propres à chaque contact sont prioritaires.</string>
+    <string name="call_recording_autostart_mode_all">Tous les appels</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Contacts enregistrés</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Numéros inconnus (non enregistrés)</string>
+    <string name="disable_proximity_sensor_title">Désactiver le capteur de proximité</string>
+    <string name="disable_proximity_sensor_summary">Ne pas éteindre l\'écran tactile et l\'affichage en cours d\'appels en fonction de la proximité</string>
+    <string name="auto_answer_external_audio_title">Réponse automatique sur audio externe</string>
+    <string name="auto_answer_external_audio_summary">Répondre automatiquement aux appels entrants lorsqu\'un audio Bluetooth, filaire ou USB est connecté</string>
+    <string name="smart_category_title">"Autres options"</string>
+    <string name="smart_mute_title">Muet intelligent</string>
+    <string name="smart_mute_summary">Couper le son de l\'appel entrant en retournant l\'appareil</string>
+    <string name="fullscreen_caller_photo_title">Mode plein écran</string>
+    <string name="fullscreen_caller_photo_summary">Afficher la photo en plein écran pour les appels entrants et sortants</string>
+    <string name="hide_call_status_bar_title">Masquer la barre d\'état sur l\'écran d\'appel</string>
+    <string name="hide_call_status_bar_summary">Désactivez pour garder la barre d\'état visible pendant les appels</string>
+    <string name="enable_post_call_title">Notifications après un appel</string>
+    <string name="enable_post_call_summary">Activer les notifications de rappel au bas de l\'écran</string>
+</resources>

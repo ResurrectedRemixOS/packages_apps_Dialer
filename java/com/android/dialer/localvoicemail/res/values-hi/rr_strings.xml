@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 सेकंड (डिफ़ॉल्ट)</item>
+        <item>"15 सेकंड"</item>
+        <item>20 सेकंड</item>
+        <item>"30 सेकंड"</item>
+        <item>45 सेकंड</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 सेकंड"</item>
+        <item>60 सेकंड (डिफ़ॉल्ट)</item>
+        <item>90 सेकंड</item>
+        <item>120 सेकंड</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>सभी आने वाली कॉल</item>
+        <item>केवल सेव किए गए संपर्क</item>
+        <item>केवल अज्ञात नंबर</item>
+    </string-array>
+    <string name="local_voicemail_title">लोकल वॉइसमेल</string>
+    <string name="local_voicemail_summary">कैरियर सेवाओं के बिना आने वाली कॉल अपने डिवाइस पर ही स्थानीय रूप से उठाएं</string>
+    <string name="local_voicemail_enable_title">डिवाइस पर वॉइसमेल चालू करें</string>
+    <string name="local_voicemail_enable_summary">आने वाली कॉल का विलंब के बाद अपने-आप जवाब देता है और कॉलर के संदेश सीधे स्टोरेज में रिकॉर्ड करता है</string>
+    <string name="local_voicemail_ring_delay_title">जवाब देने से पहले रिंग विलंब</string>
+    <string name="local_voicemail_ring_delay_summary">%s. अपने कैरियर के अनुत्तरित-कॉल समय सीमा से छोटा विलंब चुनें।</string>
+    <string name="local_voicemail_save_pending">वॉइसमेल आपके इनबॉक्स में नहीं जोड़ा जा सका। दोबारा प्रयास के लिए रिकॉर्डिंग रखी गई है।</string>
+    <string name="local_voicemail_max_duration_title">अधिकतम रिकॉर्डिंग अवधि</string>
+    <string name="local_voicemail_filter_title">इन लोगों की कॉल का जवाब दें</string>
+    <string name="local_voicemail_greeting_title">वॉइसमेल अभिवादन</string>
+    <string name="local_voicemail_greeting_summary">कॉलर को स्वागत संदेश सुनाएं</string>
+    <string name="local_voicemail_greeting_play">डिफ़ॉल्ट स्वागत संदेश सुनें</string>
+    <string name="local_voicemail_greeting_record">कस्टम स्वागत संदेश रिकॉर्ड करें</string>
+    <string name="local_voicemail_greeting_reset">डिफ़ॉल्ट स्वागत संदेश पर वापस जाएं</string>
+    <string name="local_voicemail_greeting_recorded_toast">कस्टम स्वागत संदेश सेव हो गया</string>
+    <string name="local_voicemail_send_to_voicemail">"वॉइसमेल पर भेजें"</string>
+    <string name="local_voicemail_recording_notification_title">लोकल वॉइसमेल रिकॉर्ड हो रहा है</string>
+    <string name="local_voicemail_recording_notification_text">कॉलर संदेश छोड़ रहा है</string>
+    <string name="local_voicemail_notification_channel_name">लोकल वॉइसमेल</string>
+    <string name="local_voicemail_pick_up">उठाएं</string>
+    <string name="local_voicemail_ending_call">वॉइसमेल कॉल समाप्त हो रही है</string>
+    <string name="local_voicemail_playing_greeting">वॉइसमेल अभिवादन चल रहा है</string>
+    <string name="local_voicemail_failed">लोकल वॉइसमेल कॉल ऑडियो तक नहीं पहुंच सका</string>
+    <string name="local_voicemail_unsupported">लोकल वॉइसमेल के लिए समर्थित सेल्युलर कॉल ऑडियो और माइक्रोफ़ोन अनुमति ज़रूरी है। इसे सेट करने के लिए फ़ोन अनलॉक करें।</string>
+    <string name="local_voicemail_greeting_recording">अभिवादन रिकॉर्ड हो रहा है…</string>
+    <string name="local_voicemail_greeting_recording_body">अपना अभिवादन बोलें, फिर सेव करें। 30 सेकंड बाद रिकॉर्डिंग रुक जाएगी। कॉलर के लिए एक बीप जोड़ा जाएगा।</string>
+    <string name="local_voicemail_greeting_record_failed">आपका अभिवादन रिकॉर्ड नहीं हो सका</string>
+    <string name="local_voicemail_greeting_save">अभिवादन सेव करें</string>
+    <string name="local_voicemail_greeting_reset_done">डिफ़ॉल्ट अभिवादन बहाल हो गया</string>
+</resources>

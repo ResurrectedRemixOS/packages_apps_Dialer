@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Helistaja ekraani stiil</string>
+    <string name="caller_screen_style_fullscreen">"Täisekraan"</string>
+    <string name="caller_screen_style_cookie">Küpsis</string>
+    <string name="caller_screen_style_hyperos">HyperOS-i stiil</string>
+    <string name="rounded_call_screen_controls_title">Kõneekraani juhtimise kasutajaliides</string>
+    <string name="rounded_call_screen_controls_summary">Kasuta ümmargusi juhtnuppe ja klaviatuuri mistahes helistaja ekraani stiiliga.</string>
+    <string name="caller_name_announcement_title">Helistaja nime teatamine</string>
+    <string name="caller_name_announcement_summary">Loe saabuvate helistajate nimed valjusti ette. Vaikne, vibreeri ja Mitte segada režiimid jäävad arvesse.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Kasuta salvestatud kontakti nime</string>
+    <string name="caller_name_announcement_use_contact_name_summary">Teata kontaktide rakenduses salvestatud nimi võrgu edastatud helistaja nime asemel.</string>
+    <string name="caller_announcement_incoming">Saabuv kõne numbrilt %1$s</string>
+    <string name="caller_announcement_unknown">Saabuv kõne tundmatult helistajalt</string>
+    <string name="caller_announcement_private">Saabuv kõne varjatud numbrilt</string>
+    <string name="call_history_backup_title">Kõnelogi varundamine</string>
+    <string name="call_history_backup_summary">Impordi või ekspordi kõnelogi ilma kontakte muutmata</string>
+    <string name="export_call_history_title">Ekspordi kõnelogi</string>
+    <string name="export_call_history_summary">Salvesta hiljutised kõned JSON-varundusfaili</string>
+    <string name="import_call_history_title">Impordi kõnelogi</string>
+    <string name="import_call_history_summary">Taasta kõned JSON-varundusest ilma kontakte loomata</string>
+    <string name="call_history_permission_required">Kõnelogi luba on vajalik</string>
+    <string name="call_history_export_complete">Kõnelogi eksporditud</string>
+    <string name="call_history_export_failed">Kõnelogi ekspordi ebaõnnestus</string>
+    <string name="call_history_import_complete">Imporditud %1$d kõne</string>
+    <string name="call_history_import_failed">Kõnelogi importimine ebaõnnestus</string>
+    <string name="compact_floating_bar_title">Kompaktne ujuv navigeerimisriba</string>
+    <string name="compact_floating_bar_summary">Kuva ujuvas navigeerimisribas ainult ikoonid</string>
+    <string name="hidden_nav_items_title">Peida navigeerimisriba ikoonid</string>
+    <string name="hidden_nav_items_summary">Vali kuni 2 ikooni, mis navigeerimisribalt peita</string>
+    <string name="hidden_nav_items_max_limit_toast">Saad peita kõige rohkem 2 ikooni</string>
+    <string name="hide_keyboard_on_scroll_title">Peida klaviatuur kerimisel</string>
+    <string name="hide_keyboard_on_scroll_summary">Peida otsingu klaviatuur tulemusi sirvides automaatselt</string>
+    <string name="group_contacts_by_name_title">Rühmita kontaktid nime järgi</string>
+    <string name="group_contacts_by_name_summary">Kuva sama nimega kontaktid koos kõigi nende telefoninumbritega</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"ការកំណត់​ផ្សេងទៀត"</string>
+    <string name="call_recording_autostart_title">ថតការហៅដោយស្វ័យប្រវត្តិ</string>
+    <string name="call_recording_autostart_mode_title">របៀបថតស្វ័យប្រវត្តិ</string>
+    <string name="call_recording_autostart_mode_summary">%s។ ការកំណត់ក្នុងមួយទំនាក់ទំនងមានអាទិភាពលើសគេ។</string>
+    <string name="call_recording_autostart_mode_all">ការហៅទាំងអស់</string>
+    <string name="call_recording_autostart_mode_saved_contacts">ទំនាក់ទំនងដែលបានរក្សាទុក</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">លេខដែលមិនស្គាល់ (មិនបានរក្សាទុក)</string>
+    <string name="disable_proximity_sensor_title">បិទឧបករណ៍ចាប់ចម្ងាយ</string>
+    <string name="disable_proximity_sensor_summary">កុំបិទផ្ទាំងប៉ះ និងអេក្រង់ក្នុងការហៅ ដោយផ្អែកលើឧបករណ៍ចាប់ចម្ងាយ</string>
+    <string name="auto_answer_external_audio_title">ឆ្លើយដោយស្វ័យប្រវត្តិលើសំឡេងខាងក្រៅ</string>
+    <string name="auto_answer_external_audio_summary">ហៅចូលដោយស្វ័យប្រវត្តិ នៅពេលភ្ជាប់ Bluetooth ខ្សែ ឬ USB audio</string>
+    <string name="smart_category_title">"ជម្រើស​ផ្សេង​ៗ"</string>
+    <string name="smart_mute_title">បិទសំឡេងឆ្លាតវៃ</string>
+    <string name="smart_mute_summary">បិទសំឡេងការហៅចូលដោយបង្វិលឧបករណ៍</string>
+    <string name="fullscreen_caller_photo_title">អេក្រង់ពេញសម្រាប់អ្នកហៅ</string>
+    <string name="fullscreen_caller_photo_summary">ប្រើរូបថតអ្នកហៅ ឬ អាវតារ​ពេញអេក្រង់។ បិទដើម្បីបង្ហាញអាវតារមូលពីលើឈ្មោះ និងលេខអ្នកហៅ។</string>
+    <string name="hide_call_status_bar_title">លាក់របារស្ថានភាពនៅអេក្រង់ហៅ</string>
+    <string name="hide_call_status_bar_summary">បិទដើម្បីបន្តបង្ហាញ​របារស្ថានភាពអំឡុងពេលហៅ</string>
+    <string name="enable_post_call_title">របារ​បន្ទាប់ពីហៅ</string>
+    <string name="enable_post_call_summary">បើកការជូនដំណឹងបន្ទាប់ពីហៅនៅផ្នែកខាងក្រោមអេក្រង់</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"အခြားဆက်တင်များ"</string>
+    <string name="call_recording_autostart_title">ခေါ်ဆိုမှု အသံသွင်းခြင်း အလိုအလျောက်စတင်ရန်</string>
+    <string name="call_recording_autostart_mode_title">အလိုအလျောက်မှတ်တမ်းတင်မုဒ်</string>
+    <string name="call_recording_autostart_mode_summary">%s။ အဆက်အသွယ်တစ်ခုချင်းစီ၏ ဆက်တင်များကို ဦးစားပေးပါမည်။</string>
+    <string name="call_recording_autostart_mode_all">ခေါ်ဆိုမှုအားလုံး</string>
+    <string name="call_recording_autostart_mode_saved_contacts">သိမ်းထားသော အဆက်အသွယ်များ</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">မသိသော နံပါတ်များ (မသိမ်းထားသော)</string>
+    <string name="disable_proximity_sensor_title">အနီးကပ်အာရုံခံကိရိယာကို ပိတ်ရန်</string>
+    <string name="disable_proximity_sensor_summary">အနီးကပ်အာရုံခံကိရိယာအပေါ် အခြေခံ၍ ခေါ်ဆိုမှုအတွင်း တို့ထိမျက်နှာပြင်နှင့် ဖန်သားပြင်ကို မပိတ်ပါနှင့်</string>
+    <string name="auto_answer_external_audio_title">ပြင်ပအသံဖြင့် အလိုအလျောက်ဖြေရန်</string>
+    <string name="auto_answer_external_audio_summary">Bluetooth၊ ကြိုးတပ်၊ သို့မဟုတ် USB အသံ ချိတ်ဆက်ထားသောအခါ ဝင်လာသော ခေါ်ဆိုမှုများကို အလိုအလျောက် ဖြေပါ</string>
+    <string name="smart_category_title">"အခြား ရွှေးစရာများ"</string>
+    <string name="smart_mute_title">စမတ် အသံတိတ်ရန်</string>
+    <string name="smart_mute_summary">စက်ကို လှန်ခြင်းဖြင့် ဝင်လာသော ခေါ်ဆိုမှုကို အသံတိတ်ပါ</string>
+    <string name="fullscreen_caller_photo_title">မျက်နှာပြင်အပြည့် ခေါ်ဆိုသူ</string>
+    <string name="fullscreen_caller_photo_summary">မျက်နှာပြင်အပြည့် ခေါ်ဆိုသူဓာတ်ပုံ သို့မဟုတ် ကိုယ်စားပြုပုံကို သုံးပါ။ ပိတ်ထားလျှင် ခေါ်ဆိုသူအမည်နှင့် နံပါတ်အပေါ်တွင် အဝိုင်းကိုယ်စားပြုပုံကို ပြပါမည်။</string>
+    <string name="hide_call_status_bar_title">ခေါ်ဆိုမှုမျက်နှာပြင်တွင် အခြေအနေပြနေရာကို ဝှက်ရန်</string>
+    <string name="hide_call_status_bar_summary">ခေါ်ဆိုမှုအတွင်း အခြေအနေပြနေရာကို မြင်နေစေရန် ပိတ်ထားပါ</string>
+    <string name="enable_post_call_title">ခေါ်ဆိုမှုပြီးနောက် snackbar</string>
+    <string name="enable_post_call_summary">မျက်နှာပြင်အောက်ခြေတွင် ခေါ်ဆိုမှုပြီးနောက် အကြောင်းကြားချက်များကို ဖွင့်ပါ</string>
+</resources>

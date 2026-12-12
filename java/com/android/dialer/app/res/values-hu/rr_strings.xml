@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">Hívóképernyő stílusa</string>
+    <string name="caller_screen_style_fullscreen">"Teljes képernyő"</string>
+    <string name="caller_screen_style_cookie">Süti</string>
+    <string name="caller_screen_style_hyperos">HyperOS stílus</string>
+    <string name="rounded_call_screen_controls_title">Hívásképernyő-vezérlés</string>
+    <string name="rounded_call_screen_controls_summary">Kerekített vezérlők és billentyűzet bármelyik hívóképernyő-stílussal.</string>
+    <string name="caller_name_announcement_title">Hívó neve bemondása</string>
+    <string name="caller_name_announcement_summary">Bejövő hívók nevének felolvasása. A némítás, rezgés és a Ne zavarjanak mód figyelembe van véve.</string>
+    <string name="caller_name_announcement_use_contact_name_title">Mentett névjegynév használata</string>
+    <string name="caller_name_announcement_use_contact_name_summary">A Névjegyekben mentett nevet mondja be a hálózat által küldött hívónév helyett.</string>
+    <string name="caller_announcement_incoming">Bejövő hívás: %1$s</string>
+    <string name="caller_announcement_unknown">Bejövő hívás ismeretlen számtól</string>
+    <string name="caller_announcement_private">Bejövő hívás rejtett számtól</string>
+    <string name="call_history_backup_title">Hívásnapló biztonsági mentése</string>
+    <string name="call_history_backup_summary">Hívásnapló importálása vagy exportálása a névjegyek módosítása nélkül</string>
+    <string name="export_call_history_title">Hívásnapló exportálása</string>
+    <string name="export_call_history_summary">Legutóbbi hívások mentése JSON biztonsági mentési fájlba</string>
+    <string name="import_call_history_title">Hívásnapló importálása</string>
+    <string name="import_call_history_summary">Hívások visszaállítása JSON biztonsági mentésből, névjegyek létrehozása nélkül</string>
+    <string name="call_history_permission_required">A hívásnapló engedélye szükséges</string>
+    <string name="call_history_export_complete">Hívásnapló exportálva</string>
+    <string name="call_history_export_failed">A hívásnaplót nem sikerült exportálni</string>
+    <string name="call_history_import_complete">%1$d hívás importálva</string>
+    <string name="call_history_import_failed">A hívásnaplót nem sikerült importálni</string>
+    <string name="compact_floating_bar_title">Kompakt lebegő navigációs sáv</string>
+    <string name="compact_floating_bar_summary">Csak ikonok megjelenítése a lebegő navigációs sávban</string>
+    <string name="hidden_nav_items_title">Navigációs sáv ikonjainak elrejtése</string>
+    <string name="hidden_nav_items_summary">Legfeljebb 2 ikon elrejthető a navigációs sávról</string>
+    <string name="hidden_nav_items_max_limit_toast">Legfeljebb 2 ikon rejthető el</string>
+    <string name="hide_keyboard_on_scroll_title">Billentyűzet elrejtése görgetéskor</string>
+    <string name="hide_keyboard_on_scroll_summary">A keresési billentyűzet automatikus elrejtése eredmények böngészésekor</string>
+    <string name="group_contacts_by_name_title">Névjegyek csoportosítása név szerint</string>
+    <string name="group_contacts_by_name_summary">Az azonos nevű névjegyek minden telefonszámukkal együtt jelenjenek meg</string>
+</resources>

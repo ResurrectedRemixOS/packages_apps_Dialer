@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 секунд (за замовчуванням)</item>
+        <item>"15 секунд"</item>
+        <item>20 секунд</item>
+        <item>"30 секунд"</item>
+        <item>45 секунд</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 секунд"</item>
+        <item>60 секунд (за замовчуванням)</item>
+        <item>90 секунд</item>
+        <item>120 секунд</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Усі вхідні дзвінки</item>
+        <item>Лише збережені контакти</item>
+        <item>Лише невідомі номери</item>
+    </string-array>
+    <string name="local_voicemail_title">Локальна голосова пошта</string>
+    <string name="local_voicemail_summary">Відповідати на вхідні дзвінки локально на пристрої без послуг оператора</string>
+    <string name="local_voicemail_enable_title">Увімкнути голосову пошту на пристрої</string>
+    <string name="local_voicemail_enable_summary">Автоматично відповідає на вхідні дзвінки після затримки та записує повідомлення абонентів безпосередньо в сховище</string>
+    <string name="local_voicemail_ring_delay_title">Затримка дзвінка перед відповіддю</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Оберіть затримку коротшу, ніж тайм-аут оператора для пропущених дзвінків.</string>
+    <string name="local_voicemail_save_pending">Не вдалося додати голосову пошту до вхідних. Запис збережено для повторної спроби.</string>
+    <string name="local_voicemail_max_duration_title">Максимальна тривалість запису</string>
+    <string name="local_voicemail_filter_title">Відповідати на дзвінки від</string>
+    <string name="local_voicemail_greeting_title">Привітання в голосовій пошті</string>
+    <string name="local_voicemail_greeting_summary">Відтворювати абонентам підказку з привітанням</string>
+    <string name="local_voicemail_greeting_play">Переглянути стандартне привітання</string>
+    <string name="local_voicemail_greeting_record">Записати власне привітання</string>
+    <string name="local_voicemail_greeting_reset">Повернути стандартне привітання</string>
+    <string name="local_voicemail_greeting_recorded_toast">Власне привітання збережено</string>
+    <string name="local_voicemail_send_to_voicemail">"Переспрямувати на голосову пошту"</string>
+    <string name="local_voicemail_recording_notification_title">Запис локальної голосової пошти</string>
+    <string name="local_voicemail_recording_notification_text">Абонент залишає повідомлення</string>
+    <string name="local_voicemail_notification_channel_name">Локальна голосова пошта</string>
+    <string name="local_voicemail_pick_up">Прийняти</string>
+    <string name="local_voicemail_ending_call">Завершення дзвінка голосової пошти</string>
+    <string name="local_voicemail_playing_greeting">Відтворення привітання голосової пошти</string>
+    <string name="local_voicemail_failed">Локальна голосова пошта не має доступу до аудіо дзвінка</string>
+    <string name="local_voicemail_unsupported">Локальна голосова пошта потребує підтримуваного аудіо мобільного дзвінка та дозволу на мікрофон. Розблокуйте телефон, щоб налаштувати її.</string>
+    <string name="local_voicemail_greeting_recording">Запис привітання…</string>
+    <string name="local_voicemail_greeting_recording_body">Продиктуйте привітання й збережіть його. Запис зупиняється через 30 секунд. Для абонентів додається сигнал.</string>
+    <string name="local_voicemail_greeting_record_failed">Не вдалося записати привітання</string>
+    <string name="local_voicemail_greeting_save">Зберегти привітання</string>
+    <string name="local_voicemail_greeting_reset_done">Стандартне привітання відновлено</string>
+</resources>

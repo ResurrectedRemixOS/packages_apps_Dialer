@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Druge nastavitve"</string>
+    <string name="call_recording_autostart_title">Samodejno začni snemanje klicev</string>
+    <string name="call_recording_autostart_mode_title">Način samodejnega snemanja</string>
+    <string name="call_recording_autostart_mode_summary">%s. Nastavitve posameznega stika imajo prednost.</string>
+    <string name="call_recording_autostart_mode_all">Vsi klici</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Shranjeni stiki</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Neznane številke (niso shranjene)</string>
+    <string name="disable_proximity_sensor_title">Onemogoči senzor bližine</string>
+    <string name="disable_proximity_sensor_summary">Ne izklapljaj zaslona na dotik in zaslona med klicem na podlagi senzorja bližine</string>
+    <string name="auto_answer_external_audio_title">Samodejno sprejmi ob zunanjem zvoku</string>
+    <string name="auto_answer_external_audio_summary">Samodejno sprejmi dohodne klice, ko je priključen zvok Bluetooth, žični ali USB</string>
+    <string name="smart_category_title">"Druge možnosti"</string>
+    <string name="smart_mute_title">Pametno utišanje</string>
+    <string name="smart_mute_summary">Utišaj dohodni klic z obračanjem naprave</string>
+    <string name="fullscreen_caller_photo_title">Fullscreen photo</string>
+    <string name="fullscreen_caller_photo_summary">Display full-screen photo for incoming and outgoing calls</string>
+    <string name="hide_call_status_bar_title">Skrij vrstico stanja na zaslonu klica</string>
+    <string name="hide_call_status_bar_summary">Izklopite, če želite med klici ohraniti vidno vrstico stanja</string>
+    <string name="enable_post_call_title">Obvestilo po klicu</string>
+    <string name="enable_post_call_summary">Omogoči obvestila po klicu na dnu zaslona</string>
+</resources>

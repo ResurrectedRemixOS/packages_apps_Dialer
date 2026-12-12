@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 segundos (predeterminado)</item>
+        <item>"15 segundos"</item>
+        <item>20 segundos</item>
+        <item>"30 segundos"</item>
+        <item>45 segundos</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 segundos"</item>
+        <item>60 segundos (predeterminado)</item>
+        <item>90 segundos</item>
+        <item>120 segundos</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Todas as chamadas entrantes</item>
+        <item>Só contactos gardados</item>
+        <item>Só números descoñecidos</item>
+    </string-array>
+    <string name="local_voicemail_title">Correo de voz local</string>
+    <string name="local_voicemail_summary">Responder as chamadas entrantes localmente no dispositivo sen servizos da operadora</string>
+    <string name="local_voicemail_enable_title">Activar correo de voz no dispositivo</string>
+    <string name="local_voicemail_enable_summary">Responde automaticamente as chamadas entrantes despois dun atraso e grava as mensaxes dos chamantes directamente no almacenamento</string>
+    <string name="local_voicemail_ring_delay_title">Atraso antes de responder</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Escolle un atraso menor que o tempo de espera de chamadas sen resposta da túa operadora.</string>
+    <string name="local_voicemail_save_pending">Non se puido engadir o correo de voz á túa bandexa de entrada. A gravación consérvase para reintentar.</string>
+    <string name="local_voicemail_max_duration_title">Duración máxima da gravación</string>
+    <string name="local_voicemail_filter_title">Responder chamadas de</string>
+    <string name="local_voicemail_greeting_title">Saúdo do correo de voz</string>
+    <string name="local_voicemail_greeting_summary">Reproducir mensaxe de benvida aos chamantes</string>
+    <string name="local_voicemail_greeting_play">Previsualizar a mensaxe predeterminada</string>
+    <string name="local_voicemail_greeting_record">Gravar mensaxe personalizada</string>
+    <string name="local_voicemail_greeting_reset">Restaurar mensaxe predeterminada</string>
+    <string name="local_voicemail_greeting_recorded_toast">Mensaxe personalizada gardada</string>
+    <string name="local_voicemail_send_to_voicemail">"Enviar ao correo de voz"</string>
+    <string name="local_voicemail_recording_notification_title">Gravando correo de voz local</string>
+    <string name="local_voicemail_recording_notification_text">O chamante está deixando unha mensaxe</string>
+    <string name="local_voicemail_notification_channel_name">Correo de voz local</string>
+    <string name="local_voicemail_pick_up">Coller</string>
+    <string name="local_voicemail_ending_call">Rematando a chamada de correo de voz</string>
+    <string name="local_voicemail_playing_greeting">Reproducindo a mensaxe de benvida do correo de voz</string>
+    <string name="local_voicemail_failed">O correo de voz local non puido acceder ao audio da chamada</string>
+    <string name="local_voicemail_unsupported">O correo de voz local require audio de chamada móbil compatible e permiso de micrófono. Desbloquea o teléfono para configuralo.</string>
+    <string name="local_voicemail_greeting_recording">Gravando mensaxe de benvida…</string>
+    <string name="local_voicemail_greeting_recording_body">Fala a túa mensaxe de benvida e despois gárdaa. A gravación para ao cabo de 30 segundos. Engádese un pitido para os chamantes.</string>
+    <string name="local_voicemail_greeting_record_failed">Non se puido gravar a mensaxe de benvida</string>
+    <string name="local_voicemail_greeting_save">Gardar mensaxe de benvida</string>
+    <string name="local_voicemail_greeting_reset_done">Mensaxe predeterminada restaurada</string>
+</resources>

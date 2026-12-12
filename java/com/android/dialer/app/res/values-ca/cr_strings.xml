@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="other_settings_label">"Altres opcions de configuració"</string>
+    <string name="call_recording_autostart_title">Inicia automàticament l\'enregistrament de trucades</string>
+    <string name="call_recording_autostart_mode_title">Mode d\'enregistrament automàtic</string>
+    <string name="call_recording_autostart_mode_summary">%s. La configuració per contacte té prioritat.</string>
+    <string name="call_recording_autostart_mode_all">Totes les trucades</string>
+    <string name="call_recording_autostart_mode_saved_contacts">Contactes desats</string>
+    <string name="call_recording_autostart_mode_unknown_numbers">Números desconeguts (no desats)</string>
+    <string name="disable_proximity_sensor_title">Desactiva el sensor de proximitat</string>
+    <string name="disable_proximity_sensor_summary">No apaguis la pantalla tàctil durant la trucada en funció del sensor de proximitat</string>
+    <string name="auto_answer_external_audio_title">Respon automàticament amb àudio extern</string>
+    <string name="auto_answer_external_audio_summary">Respon automàticament les trucades entrants quan hi hagi àudio Bluetooth, amb cable o USB connectat</string>
+    <string name="smart_category_title">"Altres opcions"</string>
+    <string name="smart_mute_title">Silenci intel·ligent</string>
+    <string name="smart_mute_summary">Silencia les trucades entrants capgirant el dispositiu</string>
+    <string name="fullscreen_caller_photo_title">Foto a pantalla completa</string>
+    <string name="fullscreen_caller_photo_summary">Mostra la fotografia a pantalla completa en les trucades entrants i sortints</string>
+    <string name="hide_call_status_bar_title">Amaga la barra d\'estat a la pantalla de trucada</string>
+    <string name="hide_call_status_bar_summary">Desactiva-ho per mantenir la barra d\'estat visible durant les trucades</string>
+    <string name="enable_post_call_title">Notificació emergent després de la trucada</string>
+    <string name="enable_post_call_summary">Habilita les notificacions de després de la trucada a la part inferior de la pantalla</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>১০ সেকেন্ড (ডিফল্ট)</item>
+        <item>"১৫ সেকেন্ড"</item>
+        <item>২০ সেকেন্ড</item>
+        <item>"৩০ সেকেন্ড"</item>
+        <item>৪৫ সেকেন্ড</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"৩০ সেকেন্ড"</item>
+        <item>৬০ সেকেন্ড (ডিফল্ট)</item>
+        <item>৯০ সেকেন্ড</item>
+        <item>১২০ সেকেন্ড</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>সব আসা কল</item>
+        <item>শুধু সংরক্ষিত কন্টাক্ট</item>
+        <item>শুধু অজানা নম্বর</item>
+    </string-array>
+    <string name="local_voicemail_title">লোকাল ভয়েসমেইল</string>
+    <string name="local_voicemail_summary">ক্যারিয়ার সার্ভিস ছাড়াই আপনার ডিভাইসে আসা কল স্থানীয়ভাবে ধরুন</string>
+    <string name="local_voicemail_enable_title">ডিভাইসে ভয়েসমেইল চালু করুন</string>
+    <string name="local_voicemail_enable_summary">নির্দিষ্ট বিলম্বের পর আসা কল স্বয়ংক্রিয়ভাবে ধরে কলারের বার্তা সরাসরি স্টোরেজে রেকর্ড করুন</string>
+    <string name="local_voicemail_ring_delay_title">ধরার আগে রিং বিলম্ব</string>
+    <string name="local_voicemail_ring_delay_summary">%s। আপনার ক্যারিয়ারের উত্তরহীন-কল সময়সীমার চেয়ে কম বিলম্ব বেছে নিন।</string>
+    <string name="local_voicemail_save_pending">ভয়েসমেইল আপনার ইনবক্সে যোগ করা যায়নি। পুনরায় চেষ্টার জন্য রেকর্ডিং রাখা হয়েছে।</string>
+    <string name="local_voicemail_max_duration_title">সর্বোচ্চ রেকর্ডিং সময়কাল</string>
+    <string name="local_voicemail_filter_title">এই থেকে আসা কলে সাড়া দিন</string>
+    <string name="local_voicemail_greeting_title">ভয়েসমেলের অভিবাদন</string>
+    <string name="local_voicemail_greeting_summary">কলারকে গ্রিটিং প্রম্পট চালান</string>
+    <string name="local_voicemail_greeting_play">ডিফল্ট গ্রিটিং শুনুন</string>
+    <string name="local_voicemail_greeting_record">কাস্টম গ্রিটিং রেকর্ড করুন</string>
+    <string name="local_voicemail_greeting_reset">ডিফল্ট গ্রিটিংয়ে ফিরুন</string>
+    <string name="local_voicemail_greeting_recorded_toast">কাস্টম গ্রিটিং সংরক্ষিত হয়েছে</string>
+    <string name="local_voicemail_send_to_voicemail">"ভয়েসমেলে পাঠান"</string>
+    <string name="local_voicemail_recording_notification_title">লোকাল ভয়েসমেইল রেকর্ড হচ্ছে</string>
+    <string name="local_voicemail_recording_notification_text">কলার একটি বার্তা রেখে যাচ্ছেন</string>
+    <string name="local_voicemail_notification_channel_name">লোকাল ভয়েসমেইল</string>
+    <string name="local_voicemail_pick_up">ধরুন</string>
+    <string name="local_voicemail_ending_call">ভয়েসমেইল কল শেষ হচ্ছে</string>
+    <string name="local_voicemail_playing_greeting">ভয়েসমেইল গ্রিটিং চলছে</string>
+    <string name="local_voicemail_failed">লোকাল ভয়েসমেইল কলের অডিওতে প্রবেশ করতে পারেনি</string>
+    <string name="local_voicemail_unsupported">লোকাল ভয়েসমেইলের জন্য সমর্থিত সেলুলার কল অডিও ও মাইক্রোফোনের অনুমতি প্রয়োজন। কনফিগার করতে ফোন আনলক করুন।</string>
+    <string name="local_voicemail_greeting_recording">গ্রিটিং রেকর্ড হচ্ছে…</string>
+    <string name="local_voicemail_greeting_recording_body">আপনার গ্রিটিং বলুন, তারপর সংরক্ষণ করুন। ৩০ সেকেন্ড পরে রেকর্ডিং থামবে। কলারদের জন্য একটি বিপ যোগ করা হবে।</string>
+    <string name="local_voicemail_greeting_record_failed">আপনার গ্রিটিং রেকর্ড করা যায়নি</string>
+    <string name="local_voicemail_greeting_save">গ্রিটিং সংরক্ষণ করুন</string>
+    <string name="local_voicemail_greeting_reset_done">ডিফল্ট গ্রিটিং ফিরিয়ে আনা হয়েছে</string>
+</resources>

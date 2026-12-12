@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 sekundes (noklusējums)</item>
+        <item>"15 sekundes"</item>
+        <item>20 sekundes</item>
+        <item>"30 sekundes"</item>
+        <item>45 sekundes</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 sekundes"</item>
+        <item>60 sekundes (noklusējums)</item>
+        <item>90 sekundes</item>
+        <item>120 sekundes</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Visi ienākošie zvani</item>
+        <item>Tikai saglabātie kontakti</item>
+        <item>Tikai nezināmi numuri</item>
+    </string-array>
+    <string name="local_voicemail_title">Vietējais balss pasts</string>
+    <string name="local_voicemail_summary">Atbildēt uz ienākošajiem zvaniem lokāli ierīcē bez operatora pakalpojumiem</string>
+    <string name="local_voicemail_enable_title">Iespējot ierīces balss pastu</string>
+    <string name="local_voicemail_enable_summary">Automātiski atbild uz ienākošajiem zvaniem pēc aizkavēšanās un ieraksta zvanītāju ziņas tieši krātuvē</string>
+    <string name="local_voicemail_ring_delay_title">Zvana aizkavēšana pirms atbildes</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Izvēlieties aizkavi, kas ir īsāka par operatora neatbildēto zvanu noilgumu.</string>
+    <string name="local_voicemail_save_pending">Balss ziņojumu nevarēja pievienot jūsu iesūtnei. Ieraksts saglabāts, lai mēģinātu vēlreiz.</string>
+    <string name="local_voicemail_max_duration_title">Maksimālais ieraksta ilgums</string>
+    <string name="local_voicemail_filter_title">Atbildēt uz zvaniem no</string>
+    <string name="local_voicemail_greeting_title">Balss pasta sveiciens</string>
+    <string name="local_voicemail_greeting_summary">Atskaņot zvanītājiem sveiciena uzvedni</string>
+    <string name="local_voicemail_greeting_play">Priekšskatīt noklusējuma sveicienu</string>
+    <string name="local_voicemail_greeting_record">Ierakstīt pielāgotu sveicienu</string>
+    <string name="local_voicemail_greeting_reset">Atiestatīt uz noklusējuma sveicienu</string>
+    <string name="local_voicemail_greeting_recorded_toast">Pielāgotais sveiciens saglabāts</string>
+    <string name="local_voicemail_send_to_voicemail">"Nosūtīt uz balss pastu"</string>
+    <string name="local_voicemail_recording_notification_title">Ieraksta vietējo balss pastu</string>
+    <string name="local_voicemail_recording_notification_text">Zvanītājs atstāj ziņu</string>
+    <string name="local_voicemail_notification_channel_name">Vietējais balss pasts</string>
+    <string name="local_voicemail_pick_up">Pacelt</string>
+    <string name="local_voicemail_ending_call">Beidz balss pasta zvanu</string>
+    <string name="local_voicemail_playing_greeting">Atskaņo balss pasta sveicienu</string>
+    <string name="local_voicemail_failed">Vietējais balss pasts nevarēja piekļūt zvana audio</string>
+    <string name="local_voicemail_unsupported">Vietējam balss pastam nepieciešams atbalstīts mobilā zvana audio un mikrofona atļauja. Atbloķējiet tālruni, lai to konfigurētu.</string>
+    <string name="local_voicemail_greeting_recording">Ieraksta sveicienu…</string>
+    <string name="local_voicemail_greeting_recording_body">Runājiet sveicienu un saglabājiet to. Ierakstīšana beidzas pēc 30 sekundēm. Zvanītājiem tiek pievienots signāls.</string>
+    <string name="local_voicemail_greeting_record_failed">Nevarēja ierakstīt sveicienu</string>
+    <string name="local_voicemail_greeting_save">Saglabāt sveicienu</string>
+    <string name="local_voicemail_greeting_reset_done">Noklusējuma sveiciens atjaunots</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 segundo (Default)</item>
+        <item>"15 segundo"</item>
+        <item>20 segundo</item>
+        <item>"30 segundo"</item>
+        <item>45 segundo</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 segundo"</item>
+        <item>60 segundo (Default)</item>
+        <item>90 segundo</item>
+        <item>120 segundo</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Lahat ng papasok na tawag</item>
+        <item>Mga naka-save na contact lang</item>
+        <item>Mga hindi kilalang numero lang</item>
+    </string-array>
+    <string name="local_voicemail_title">Lokal na Voicemail</string>
+    <string name="local_voicemail_summary">Sagutin ang mga papasok na tawag sa device mo nang walang serbisyo ng carrier</string>
+    <string name="local_voicemail_enable_title">I-enable ang voicemail sa device</string>
+    <string name="local_voicemail_enable_summary">Awtomatikong sinasagot ang papasok na tawag pagkatapos ng delay at direktang sine-save sa storage ang mensahe ng tumatawag</string>
+    <string name="local_voicemail_ring_delay_title">Delay ng ring bago sagutin</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Pumili ng delay na mas maikli kaysa sa unanswered-call timeout ng carrier mo.</string>
+    <string name="local_voicemail_save_pending">Hindi naidagdag ang voicemail sa inbox mo. Nananatili ang recording para subukan muli.</string>
+    <string name="local_voicemail_max_duration_title">Pinakamahabang tagal ng recording</string>
+    <string name="local_voicemail_filter_title">Sumagot sa mga tawag mula sa</string>
+    <string name="local_voicemail_greeting_title">Pambating voicemail</string>
+    <string name="local_voicemail_greeting_summary">Patugtugin ang pambati sa mga tumatawag</string>
+    <string name="local_voicemail_greeting_play">I-preview ang default na pambati</string>
+    <string name="local_voicemail_greeting_record">I-record ang custom na pambati</string>
+    <string name="local_voicemail_greeting_reset">Ibalik sa default na pambati</string>
+    <string name="local_voicemail_greeting_recorded_toast">Na-save ang custom na pambati</string>
+    <string name="local_voicemail_send_to_voicemail">"Ipadala sa Voicemail"</string>
+    <string name="local_voicemail_recording_notification_title">Nire-record ang lokal na voicemail</string>
+    <string name="local_voicemail_recording_notification_text">Nag-iiwan ng mensahe ang tumatawag</string>
+    <string name="local_voicemail_notification_channel_name">Lokal na Voicemail</string>
+    <string name="local_voicemail_pick_up">Sagutin</string>
+    <string name="local_voicemail_ending_call">Tinatapos ang voicemail call</string>
+    <string name="local_voicemail_playing_greeting">Pinapatugtog ang pambating voicemail</string>
+    <string name="local_voicemail_failed">Hindi ma-access ng lokal na voicemail ang audio ng tawag</string>
+    <string name="local_voicemail_unsupported">Kailangan ng lokal na voicemail ang suportadong cellular call audio at pahintulot sa mikropono. I-unlock ang telepono mo para i-configure ito.</string>
+    <string name="local_voicemail_greeting_recording">Nire-record ang pambati…</string>
+    <string name="local_voicemail_greeting_recording_body">Magsalita para sa pambati mo, saka i-save. Hihinto ang recording pagkalipas ng 30 segundo. May beep na idinadagdag para sa mga tumatawag.</string>
+    <string name="local_voicemail_greeting_record_failed">Hindi na-record ang pambati mo</string>
+    <string name="local_voicemail_greeting_save">I-save ang pambati</string>
+    <string name="local_voicemail_greeting_reset_done">Naibalik ang default na pambati</string>
+</resources>

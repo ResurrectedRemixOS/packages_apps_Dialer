@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="local_voicemail_ring_delay_entries">
+        <item>10 segons (per defecte)</item>
+        <item>"15 segons"</item>
+        <item>20 segons</item>
+        <item>"30 segons"</item>
+        <item>45 segons</item>
+    </string-array>
+    <string-array name="local_voicemail_max_duration_entries">
+        <item>"30 segons"</item>
+        <item>60 segons (per defecte)</item>
+        <item>90 segons</item>
+        <item>120 segons</item>
+    </string-array>
+    <string-array name="local_voicemail_filter_entries">
+        <item>Totes les trucades entrants</item>
+        <item>Només contactes desats</item>
+        <item>Només números desconeguts</item>
+    </string-array>
+    <string name="local_voicemail_title">Contestador local</string>
+    <string name="local_voicemail_summary">Respon les trucades entrants al dispositiu sense serveis de l\'operadora</string>
+    <string name="local_voicemail_enable_title">Activa el correu de veu al dispositiu</string>
+    <string name="local_voicemail_enable_summary">Respon automàticament les trucades entrants després d\'un retard i desa els missatges del trucant directament a l\'emmagatzematge</string>
+    <string name="local_voicemail_ring_delay_title">Retard de to abans de respondre</string>
+    <string name="local_voicemail_ring_delay_summary">%s. Tria un retard més curt que el temps d\'espera de trucades sense resposta de l\'operadora.</string>
+    <string name="local_voicemail_save_pending">No s\'ha pogut afegir el correu de veu a la safata d\'entrada. La gravació es conserva per tornar-ho a intentar.</string>
+    <string name="local_voicemail_max_duration_title">Durada màxima de la gravació</string>
+    <string name="local_voicemail_filter_title">Respon a les trucades de</string>
+    <string name="local_voicemail_greeting_title">Salutació de la bústia de veu</string>
+    <string name="local_voicemail_greeting_summary">Reprodueix la salutació als qui truquen</string>
+    <string name="local_voicemail_greeting_play">Previsualitza la salutació predeterminada</string>
+    <string name="local_voicemail_greeting_record">Grava una salutació personalitzada</string>
+    <string name="local_voicemail_greeting_reset">Restableix la salutació predeterminada</string>
+    <string name="local_voicemail_greeting_recorded_toast">Salutació personalitzada desada</string>
+    <string name="local_voicemail_send_to_voicemail">"Envia a la bústia de veu"</string>
+    <string name="local_voicemail_recording_notification_title">Gravant el correu de veu local</string>
+    <string name="local_voicemail_recording_notification_text">El trucant deixa un missatge</string>
+    <string name="local_voicemail_notification_channel_name">Contestador local</string>
+    <string name="local_voicemail_pick_up">Contesta</string>
+    <string name="local_voicemail_ending_call">Finalitzant la trucada de correu de veu</string>
+    <string name="local_voicemail_playing_greeting">Reproduint la salutació del correu de veu</string>
+    <string name="local_voicemail_failed">El contestador local no ha pogut accedir a l\'àudio de la trucada</string>
+    <string name="local_voicemail_unsupported">El contestador local requereix àudio de trucada mòbil compatible i permís del micròfon. Desbloqueja el telèfon per configurar-lo.</string>
+    <string name="local_voicemail_greeting_recording">Gravant la salutació…</string>
+    <string name="local_voicemail_greeting_recording_body">Digues la teva salutació i desa-la. La gravació s\'atura després de 30 segons. Se n\'afegeix un senyal sonor per als trucants.</string>
+    <string name="local_voicemail_greeting_record_failed">No s\'ha pogut gravar la salutació</string>
+    <string name="local_voicemail_greeting_save">Desa la salutació</string>
+    <string name="local_voicemail_greeting_reset_done">S\'ha restaurat la salutació per defecte</string>
+</resources>

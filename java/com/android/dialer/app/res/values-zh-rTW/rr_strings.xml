@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="caller_screen_style_title">來電介面樣式</string>
+    <string name="caller_screen_style_fullscreen">"全螢幕"</string>
+    <string name="caller_screen_style_cookie">Cookie</string>
+    <string name="caller_screen_style_hyperos">HyperOS 風格</string>
+    <string name="rounded_call_screen_controls_title">來電介面控制元件樣式</string>
+    <string name="rounded_call_screen_controls_summary">無論選擇哪種來電介面樣式，均使用圓角控制元件和撥號鍵盤。</string>
+    <string name="caller_name_announcement_title">來電者姓名播報</string>
+    <string name="caller_name_announcement_summary">朗讀來電者姓名。靜音、振動和零打擾模式下會遵從相應設定。</string>
+    <string name="caller_name_announcement_use_contact_name_title">使用已儲存的聯絡人姓名</string>
+    <string name="caller_name_announcement_use_contact_name_summary">播報通訊錄中儲存的姓名，而不是網路提供的來電者名稱。</string>
+    <string name="caller_announcement_incoming">來自 %1$s 的來電</string>
+    <string name="caller_announcement_unknown">來自未知來電者的來電</string>
+    <string name="caller_announcement_private">來自隱藏號碼的來電</string>
+    <string name="call_history_backup_title">通話記錄備份</string>
+    <string name="call_history_backup_summary">匯入或匯出通話記錄，不會更改聯絡人</string>
+    <string name="export_call_history_title">匯出通話記錄</string>
+    <string name="export_call_history_summary">將最近的通話儲存為 JSON 備份檔案</string>
+    <string name="import_call_history_title">匯入通話記錄</string>
+    <string name="import_call_history_summary">從 JSON 備份恢復通話記錄，不會建立聯絡人</string>
+    <string name="call_history_permission_required">需要通話記錄許可權</string>
+    <string name="call_history_export_complete">通話記錄已匯出</string>
+    <string name="call_history_export_failed">無法匯出通話記錄</string>
+    <string name="call_history_import_complete">已匯入 %1$d 條通話記錄</string>
+    <string name="call_history_import_failed">無法匯入通話記錄</string>
+    <string name="compact_floating_bar_title">緊湊型懸浮導航欄</string>
+    <string name="compact_floating_bar_summary">懸浮導航欄中僅顯示圖示</string>
+    <string name="hidden_nav_items_title">隱藏導航欄圖示</string>
+    <string name="hidden_nav_items_summary">最多選擇 2 個圖示從導航欄中隱藏</string>
+    <string name="hidden_nav_items_max_limit_toast">最多隻能隱藏 2 個圖示</string>
+    <string name="hide_keyboard_on_scroll_title">滾動時隱藏鍵盤</string>
+    <string name="hide_keyboard_on_scroll_summary">瀏覽結果時自動隱藏搜尋鍵盤</string>
+    <string name="group_contacts_by_name_title">按名稱分組聯絡人</string>
+    <string name="group_contacts_by_name_summary">將同名聯絡人及其全部電話號碼顯示在一起</string>
+</resources>
