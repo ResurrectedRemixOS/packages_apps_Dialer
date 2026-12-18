@@ -19,6 +19,7 @@ package com.android.dialer.storage;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.os.UserManager;
 
 import com.android.dialer.inject.HasRootComponent;
 import com.android.dialer.inject.IncludeInDialerRoot;
@@ -43,6 +44,18 @@ public abstract class StorageComponent {
     return ((StorageComponent.HasComponent)
             ((HasRootComponent) context.getApplicationContext()).component())
         .storageComponent();
+  }
+
+  /**
+   * Returns {@code base}'s shared preferences, or the device protected copy until the user's first
+   * unlock: the credential encrypted ones throw before that, and the in-call UI runs in direct boot.
+   */
+  public static SharedPreferences lockSafeSharedPrefs(Context base, String name, int mode) {
+    if (base.isDeviceProtectedStorage()
+        || base.getSystemService(UserManager.class).isUserUnlocked()) {
+      return base.getSharedPreferences(name, mode);
+    }
+    return base.createDeviceProtectedStorageContext().getSharedPreferences(name, mode);
   }
 
   /** Used to refer to the root application component. */

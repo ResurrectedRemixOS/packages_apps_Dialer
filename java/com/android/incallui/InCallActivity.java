@@ -26,6 +26,7 @@ import android.app.Dialog;
 import android.app.KeyguardManager;
 import android.content.Context;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.GradientDrawable.Orientation;
@@ -71,6 +72,7 @@ import com.android.dialer.preferredsim.PreferredAccountRecorder;
 import com.android.dialer.preferredsim.PreferredAccountWorker;
 import com.android.dialer.preferredsim.PreferredAccountWorker.Result;
 import com.android.dialer.preferredsim.PreferredSimComponent;
+import com.android.dialer.storage.StorageComponent;
 import com.android.dialer.util.ViewUtil;
 import com.android.incallui.answer.bindings.AnswerBindings;
 import com.android.incallui.answer.protocol.AnswerScreen;
@@ -176,6 +178,11 @@ public class InCallActivity extends TransactionSafeFragmentActivity
     if (needDismissPendingDialogs) {
       dismissPendingDialogs();
     }
+  }
+
+  @Override
+  public SharedPreferences getSharedPreferences(String name, int mode) {
+    return StorageComponent.lockSafeSharedPrefs(getBaseContext(), name, mode);
   }
 
   @Override
